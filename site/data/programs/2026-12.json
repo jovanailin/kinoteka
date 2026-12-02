@@ -1,0 +1,2710 @@
+{
+ "title": "ЈУГОСЛОВЕНСКА КИНОТЕКА – ДЕЦЕМБАР 2026.",
+ "venue": "УЗУН МИРКОВА 1",
+ "intro": [],
+ "days": [
+  {
+   "date": "2026-12-02",
+   "notes": [],
+   "slots": [
+    {
+     "id": "2026-12-02-1900-gluva",
+     "times": [
+      "19:00"
+     ],
+     "end": null,
+     "section": "ГАУДИ – ЦИКЛУС КАТАЛОНСКОГ ФИЛМА",
+     "label": null,
+     "notes": [],
+     "credits": [],
+     "films": [
+      {
+       "title": "ГЛУВА",
+       "original_title": "Sorda",
+       "countries": [
+        "ШПА"
+       ],
+       "year": 2025,
+       "kind": null,
+       "cast": "Миријам Гарло (Miriam Garlo), Алваро Сервантес (Álvaro Cervantes)",
+       "director": "Ева Либертад (Eva Libertad)",
+       "credits": [],
+       "extra": [],
+       "imdb": {
+        "id": "tt26923797",
+        "title": "Deaf",
+        "year": 2025,
+        "poster": "https://m.media-amazon.com/images/M/MV5BOGI5OGJkOTAtZDQ5YS00YzQ4LWJiYTUtMTEwOWYzYTMzODA4XkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+        "rating": 7.3,
+        "votes": 3132
+       }
+      }
+     ]
+    },
+    {
+     "id": "2026-12-02-2100-matador",
+     "times": [
+      "21:00"
+     ],
+     "end": null,
+     "section": "40 ГОДИНА ОД ПРЕМИЈЕРЕ",
+     "label": null,
+     "notes": [],
+     "credits": [],
+     "films": [
+      {
+       "title": "МАТАДОР",
+       "original_title": "Matador",
+       "countries": [
+        "ШПА"
+       ],
+       "year": 1986,
+       "kind": null,
+       "cast": "Антонио Бандерас (Antonio Banderas), Асумпта Серна (Assumpta Serna)",
+       "director": "Педро Алмодовар (Pedro Almodóvar)",
+       "credits": [],
+       "extra": [],
+       "imdb": {
+        "id": "tt0091495",
+        "title": "Matador",
+        "year": 1986,
+        "poster": "https://m.media-amazon.com/images/M/MV5BMmMxNzUyZmUtMDUwZC00MzBhLThjNDktZDNlMThiMDcyNGY4XkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+        "rating": 6.9,
+        "votes": 14389
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-03",
+   "notes": [],
+   "slots": [
+    {
+     "id": "2026-12-03-1700-ubice",
+     "times": [
+      "17:00"
+     ],
+     "end": null,
+     "section": "80 ГОДИНА ОД ПРЕМИЈЕРЕ",
+     "label": null,
+     "notes": [],
+     "credits": [],
+     "films": [
+      {
+       "title": "УБИЦЕ",
+       "original_title": "The Killers",
+       "countries": [
+        "САД"
+       ],
+       "year": 1946,
+       "kind": null,
+       "cast": "Берт Ланкастер (Burt Lancaster), Ава Гарднер (Ava Gardner)",
+       "director": "Роберт Сиодмак (Robert Siodmak)",
+       "credits": [],
+       "extra": [],
+       "imdb": {
+        "id": "tt0038669",
+        "title": "The Killers",
+        "year": 1946,
+        "poster": "https://m.media-amazon.com/images/M/MV5BMTIzNzIzMmEtNzFiNi00YTkzLWJlMWQtMGQ1OTFkYmE0YmY3XkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+        "rating": 7.7,
+        "votes": 26731
+       }
+      }
+     ]
+    },
+    {
+     "id": "2026-12-03-1900-zene-cekaju",
+     "times": [
+      "19:00"
+     ],
+     "end": null,
+     "section": "ИНГМАР БЕРГМАН",
+     "label": null,
+     "notes": [],
+     "credits": [],
+     "films": [
+      {
+       "title": "ЖЕНЕ ЧЕКАЈУ",
+       "original_title": "Kvinnors väntan",
+       "countries": [
+        "ШВЕ"
+       ],
+       "year": 1952,
+       "kind": null,
+       "cast": "Анита Бјерк (Anita Björk), Ева Далбек (Eva Dahlbeck)",
+       "director": "Ингмар Бергман (Ingmar Bergman)",
+       "credits": [],
+       "extra": [],
+       "imdb": {
+        "id": "tt0044811",
+        "title": "Secrets of Women",
+        "year": 1952,
+        "poster": "https://m.media-amazon.com/images/M/MV5BYTEwOGQzZDgtMDM4Ni00YzI0LTk3ZGMtNTkzYTMxNzY4MmE3XkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+        "rating": 7.0,
+        "votes": 3401
+       }
+      }
+     ]
+    },
+    {
+     "id": "2026-12-03-2100-leto-sa-monikom",
+     "times": [
+      "21:00"
+     ],
+     "end": null,
+     "section": "ИНГМАР БЕРГМАН",
+     "label": null,
+     "notes": [],
+     "credits": [],
+     "films": [
+      {
+       "title": "ЛЕТО СА МОНИКОМ",
+       "original_title": "Sommaren med Monika",
+       "countries": [
+        "ШВЕ"
+       ],
+       "year": 1953,
+       "kind": null,
+       "cast": "Харијет Андерсон (Harriet Andersson), Ларс Екборг (Lars Ekborg)",
+       "director": "Ингмар Бергман (Ingmar Bergman)",
+       "credits": [],
+       "extra": [],
+       "imdb": {
+        "id": "tt0046345",
+        "title": "Summer with Monika",
+        "year": 1953,
+        "poster": "https://m.media-amazon.com/images/M/MV5BOTRkYmVkM2EtYjVjMi00MDJjLWFhYzQtZTk4NjE4MmE0NWJhXkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+        "rating": 7.5,
+        "votes": 18211
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-04",
+   "notes": [],
+   "slots": [
+    {
+     "id": "2026-12-04-1700-osmeh-letnje-noci",
+     "times": [
+      "17:00"
+     ],
+     "end": null,
+     "section": "ИНГМАР БЕРГМАН",
+     "label": null,
+     "notes": [],
+     "credits": [],
+     "films": [
+      {
+       "title": "ОСМЕХ ЛЕТЊЕ НОЋИ",
+       "original_title": "Sommarnattens leende",
+       "countries": [
+        "ШВЕ"
+       ],
+       "year": 1955,
+       "kind": null,
+       "cast": "Ула Јакобсон (Ulla Jacobsson), Ева Далбек (Eva Dahlbeck)",
+       "director": "Ингмар Бергман (Ingmar Bergman)",
+       "credits": [],
+       "extra": [],
+       "imdb": {
+        "id": "tt0048641",
+        "title": "Smiles of a Summer Night",
+        "year": 1955,
+        "poster": "https://m.media-amazon.com/images/M/MV5BMGU0MmI5OTAtZGZjZi00ODhjLTkzNDctZjY5MjllODUxOWNlXkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+        "rating": 7.7,
+        "votes": 15972
+       }
+      }
+     ]
+    },
+    {
+     "id": "2026-12-04-1900-sedmi-pecat",
+     "times": [
+      "19:00"
+     ],
+     "end": null,
+     "section": "ИНГМАР БЕРГМАН",
+     "label": null,
+     "notes": [],
+     "credits": [],
+     "films": [
+      {
+       "title": "СЕДМИ ПЕЧАТ",
+       "original_title": "Det sjunde inseglet",
+       "countries": [
+        "ШВЕ"
+       ],
+       "year": 1957,
+       "kind": null,
+       "cast": "Макс фон Сидов (Max von Sidow), Гунар Бјернстранд (Gunnar Björnstrand)",
+       "director": "Ингмар Бергман (Ingmar Bergman)",
+       "credits": [],
+       "extra": [],
+       "imdb": {
+        "id": "tt0050976",
+        "title": "The Seventh Seal",
+        "year": 1957,
+        "poster": "https://m.media-amazon.com/images/M/MV5BZDlmYTkzOWUtODQ0MS00MmM4LWE3ZjMtYTEwNGUwMmJkYzIxXkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+        "rating": 8.1,
+        "votes": 219516
+       }
+      }
+     ]
+    },
+    {
+     "id": "2026-12-04-2100-divlje-jagode",
+     "times": [
+      "21:00"
+     ],
+     "end": null,
+     "section": "ИНГМАР БЕРГМАН",
+     "label": null,
+     "notes": [],
+     "credits": [],
+     "films": [
+      {
+       "title": "ДИВЉЕ ЈАГОДЕ",
+       "original_title": "Smultronstället",
+       "countries": [
+        "ШВЕ"
+       ],
+       "year": 1957,
+       "kind": null,
+       "cast": "Биби Андерсон (Bibi Andersson), Виктор Шестрем (Victor Sjöström)",
+       "director": "Ингмар Бергман (Ingmar Bergman)",
+       "credits": [],
+       "extra": [],
+       "imdb": {
+        "id": "tt0050986",
+        "title": "Wild Strawberries",
+        "year": 1957,
+        "poster": "https://m.media-amazon.com/images/M/MV5BNWNiMjQ1M2YtZjQyMi00MmY5LTk3OGUtZDhiMjUxZmJjODE2XkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+        "rating": 8.1,
+        "votes": 126594
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-05",
+   "notes": [],
+   "slots": [
+    {
+     "id": "2026-12-05-1700-devicanski-izvor",
+     "times": [
+      "17:00"
+     ],
+     "end": null,
+     "section": "ИНГМАР БЕРГМАН",
+     "label": null,
+     "notes": [],
+     "credits": [],
+     "films": [
+      {
+       "title": "ДЕВИЧАНСКИ ИЗВОР",
+       "original_title": "Jungfrukällan",
+       "countries": [
+        "ШВЕ"
+       ],
+       "year": 1960,
+       "kind": null,
+       "cast": "Макс фон Сидов (Max von Sydow), Бригита Валберг (Birgitta Valberg)",
+       "director": "Ингмар Бергман (Ingmar Bergman)",
+       "credits": [],
+       "extra": [],
+       "imdb": {
+        "id": "tt0053976",
+        "title": "The Virgin Spring",
+        "year": 1960,
+        "poster": "https://m.media-amazon.com/images/M/MV5BZWM2NzYyOGItZTU1Ni00MWY1LTlkZTMtZmI4MzZlYjdjNzc5XkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+        "rating": 8.0,
+        "votes": 34361
+       }
+      }
+     ]
+    },
+    {
+     "id": "2026-12-05-1900-djavolje-oko",
+     "times": [
+      "19:00"
+     ],
+     "end": null,
+     "section": "ИНГМАР БЕРГМАН",
+     "label": null,
+     "notes": [],
+     "credits": [],
+     "films": [
+      {
+       "title": "ЂАВОЉЕ ОКО",
+       "original_title": "Djävulens öga",
+       "countries": [
+        "ШВЕ"
+       ],
+       "year": 1960,
+       "kind": null,
+       "cast": "Биби Андерсон (Bibi Andersson), Јарл Куле (Jarl Kulle)",
+       "director": "Ингмар Бергман (Ingmar Bergman)",
+       "credits": [],
+       "extra": [],
+       "imdb": {
+        "id": "tt0053772",
+        "title": "The Devil's Eye",
+        "year": 1960,
+        "poster": "https://m.media-amazon.com/images/M/MV5BNDQzYzhkNzEtNGMwZS00YjUyLWE1OTMtMzM3ZjAyODkxMmY5XkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+        "rating": 7.1,
+        "votes": 5213
+       }
+      }
+     ]
+    },
+    {
+     "id": "2026-12-05-2100-cutanje",
+     "times": [
+      "21:00"
+     ],
+     "end": null,
+     "section": "ИНГМАР БЕРГМАН",
+     "label": null,
+     "notes": [],
+     "credits": [],
+     "films": [
+      {
+       "title": "ЋУТАЊЕ",
+       "original_title": "Tystnaden",
+       "countries": [
+        "ШВЕ"
+       ],
+       "year": 1963,
+       "kind": null,
+       "cast": "Ингрид Тулин (Ingrid Thulin), Гунел Линдблом (Gunnel Lindblom)",
+       "director": "Ингмар Бергман (Ingmar Bergman)",
+       "credits": [],
+       "extra": [],
+       "imdb": {
+        "id": "tt0057611",
+        "title": "The Silence",
+        "year": 1963,
+        "poster": "https://m.media-amazon.com/images/M/MV5BMThjMDQ2YTMtZjdmNy00NmI2LTliY2EtMTcxM2RjM2JjOGZmXkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+        "rating": 7.7,
+        "votes": 23049
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-06",
+   "notes": [],
+   "slots": [
+    {
+     "id": "2026-12-06-1700-persona",
+     "times": [
+      "17:00"
+     ],
+     "end": null,
+     "section": "ИНГМАР БЕРГМАН",
+     "label": null,
+     "notes": [],
+     "credits": [],
+     "films": [
+      {
+       "title": "ПЕРСОНА",
+       "original_title": "Persona",
+       "countries": [
+        "ШВЕ"
+       ],
+       "year": 1966,
+       "kind": null,
+       "cast": "Биби Андерсон (Bibi Andersson), Лив Улман (Liv Ullmann)",
+       "director": "Ингмар Бергман (Ingmar Bergman)",
+       "credits": [],
+       "extra": [],
+       "imdb": {
+        "id": "tt0060827",
+        "title": "Persona",
+        "year": 1966,
+        "poster": "https://m.media-amazon.com/images/M/MV5BYTRhNzkzMDktZDNlNi00MDIwLWFiNjAtNTlmYjZjYWZlMTEzXkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+        "rating": 8.0,
+        "votes": 143165
+       }
+      }
+     ]
+    },
+    {
+     "id": "2026-12-06-1900-sramota",
+     "times": [
+      "19:00"
+     ],
+     "end": null,
+     "section": "ИНГМАР БЕРГМАН",
+     "label": null,
+     "notes": [],
+     "credits": [],
+     "films": [
+      {
+       "title": "СРАМОТА",
+       "original_title": "Skammen",
+       "countries": [
+        "ШВЕ"
+       ],
+       "year": 1968,
+       "kind": null,
+       "cast": "Лив Улман (Liv Ullmann), Макс фон Сидов (Max von Sidow)",
+       "director": "Ингмар Бергман (Ingmar Bergman)",
+       "credits": [],
+       "extra": [],
+       "imdb": {
+        "id": "tt0063611",
+        "title": "Shame",
+        "year": 1968,
+        "poster": "https://m.media-amazon.com/images/M/MV5BY2ZkYTU2YzAtODE0Zi00MjRkLTlhN2MtMDhkMWI4NjllMDgzXkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+        "rating": 8.0,
+        "votes": 16875
+       }
+      }
+     ]
+    },
+    {
+     "id": "2026-12-06-2100-strast",
+     "times": [
+      "21:00"
+     ],
+     "end": null,
+     "section": "ИНГМАР БЕРГМАН",
+     "label": null,
+     "notes": [],
+     "credits": [],
+     "films": [
+      {
+       "title": "СТРАСТ",
+       "original_title": "En passion",
+       "countries": [
+        "ШВЕ"
+       ],
+       "year": 1969,
+       "kind": null,
+       "cast": "Макс фон Сидов (Max von Sydow), Лив Улман (Liv Ullmann)",
+       "director": "Ингмар Бергман (Ingmar Bergman)",
+       "credits": [],
+       "extra": [],
+       "imdb": {
+        "id": "tt0064793",
+        "title": "The Passion of Anna",
+        "year": 1969,
+        "poster": "https://m.media-amazon.com/images/M/MV5BMWU1NTI5OTAtZjg4NC00ZDI3LTlmMjAtNWMzY2JlYjJlNDI0XkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+        "rating": 7.5,
+        "votes": 11530
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-07",
+   "notes": [],
+   "slots": [
+    {
+     "id": "2026-12-07-1700-krici-i-saputanja",
+     "times": [
+      "17:00"
+     ],
+     "end": null,
+     "section": "ИНГМАР БЕРГМАН",
+     "label": null,
+     "notes": [],
+     "credits": [],
+     "films": [
+      {
+       "title": "КРИЦИ И ШАПУТАЊА",
+       "original_title": "Viskningar och rop",
+       "countries": [
+        "ШВЕ"
+       ],
+       "year": 1972,
+       "kind": null,
+       "cast": "Лив Улман (Liv Ullmann), Ингрид Тулин (Ingrid Thulin)",
+       "director": "Ингмар Бергман (Ingmar Bergman)",
+       "credits": [],
+       "extra": [],
+       "imdb": {
+        "id": "tt0069467",
+        "title": "Cries & Whispers",
+        "year": 1972,
+        "poster": "https://m.media-amazon.com/images/M/MV5BZGJkMWJiZjYtZTZiMC00MDJmLWIxMDEtZDkxMzYzYTAyODZkXkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+        "rating": 7.9,
+        "votes": 40536
+       }
+      }
+     ]
+    },
+    {
+     "id": "2026-12-07-1900-licem-u-lice",
+     "times": [
+      "19:00"
+     ],
+     "end": null,
+     "section": "ИНГМАР БЕРГМАН",
+     "label": null,
+     "notes": [],
+     "credits": [],
+     "films": [
+      {
+       "title": "ЛИЦЕМ У ЛИЦЕ",
+       "original_title": "Ansikte mot ansikte",
+       "countries": [
+        "ШВЕ",
+        "САД"
+       ],
+       "year": 1976,
+       "kind": null,
+       "cast": "Лив Улман (Liv Ullmann), Ерланд Јозефсон (Erland Josephson)",
+       "director": "Ингмар Бергман (Ingmar Bergman)",
+       "credits": [],
+       "extra": [],
+       "imdb": {
+        "id": "tt0074147",
+        "title": "Face to Face",
+        "year": 1976,
+        "poster": "https://m.media-amazon.com/images/M/MV5BNWQ1MzZlYzQtYTJlMy00M2Y5LTgyZDUtMzFmMjhhYzE5ZWMyXkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+        "rating": 7.5,
+        "votes": 6775
+       }
+      }
+     ]
+    },
+    {
+     "id": "2026-12-07-2100-prizori-iz-bracnog-zivota",
+     "times": [
+      "21:00"
+     ],
+     "end": null,
+     "section": "ИНГМАР БЕРГМАН",
+     "label": null,
+     "notes": [],
+     "credits": [],
+     "films": [
+      {
+       "title": "ПРИЗОРИ ИЗ БРАЧНОГ ЖИВОТА",
+       "original_title": "Scener ur ett äktenskap",
+       "countries": [
+        "ШВЕ"
+       ],
+       "year": 1974,
+       "kind": null,
+       "cast": "Лив Улман (Liv Ullmann), Ерланд Јозефсон (Erland Josephson)",
+       "director": "Ингмар Бергман (Ingmar Bergman)",
+       "credits": [],
+       "extra": [],
+       "imdb": {
+        "id": "tt6725014",
+        "title": "Scenes from a Marriage",
+        "year": 1974,
+        "poster": "https://m.media-amazon.com/images/M/MV5BYThlOTg4MjctMWRlOC00MGVkLWJmMGMtNWRjYWI5ZTg4MWIwXkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+        "rating": 8.3,
+        "votes": 10823
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "notes": [],
+   "slots": [
+    {
+     "id": "2026-12-08-1930-otvaranje-izlozbe-stevo-zigon-10",
+     "times": [
+      "19:30"
+     ],
+     "end": null,
+     "section": null,
+     "label": "ОТВАРАЊЕ ИЗЛОЖБЕ „СТЕВО ЖИГОН – 100 ГОДИНА ОД РОЂЕЊА”",
+     "notes": [],
+     "credits": [],
+     "films": []
+    },
+    {
+     "id": "2026-12-08-2030-stevo-zigon-to-je-bilo-to",
+     "times": [
+      "20:30"
+     ],
+     "end": null,
+     "section": "СТЕВО ЖИГОН – 100 година од рођења",
+     "label": null,
+     "notes": [],
+     "credits": [],
+     "films": [
+      {
+       "title": "СТЕВО ЖИГОН: ТО ЈЕ БИЛО ТО",
+       "original_title": null,
+       "countries": [
+        "СРЈ"
+       ],
+       "year": 1996,
+       "kind": "документарни филм",
+       "cast": null,
+       "director": "Драган Кресоја",
+       "credits": [],
+       "extra": [],
+       "imdb": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-09",
+   "notes": [],
+   "slots": [
+    {
+     "id": "2026-12-09-1700-vraticu-se",
+     "times": [
+      "17:00"
+     ],
+     "end": null,
+     "section": "СТЕВО ЖИГОН – 100 година од рођења",
+     "label": null,
+     "notes": [],
+     "credits": [],
+     "films": [
+      {
+       "title": "ВРАТИЋУ СЕ",
+       "original_title": null,
+       "countries": [
+        "ЈУГ"
+       ],
+       "year": 1957,
+       "kind": null,
+       "cast": "Стево Жигон, Ирена Колесар",
+       "director": "Јоже Гале",
+       "credits": [],
+       "extra": [],
+       "imdb": {
+        "id": "tt0180294",
+        "title": "I'll Be Back",
+        "year": 1957,
+        "poster": "https://m.media-amazon.com/images/M/MV5BMjZhMjhkOTYtYTZkNS00MWQ4LWE4YzYtZDQ1NDJhZjAwZTkzXkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+        "rating": 6.5,
+        "votes": 22
+       }
+      }
+     ]
+    },
+    {
+     "id": "2026-12-09-1900-pet-minuta-raja",
+     "times": [
+      "19:00"
+     ],
+     "end": null,
+     "section": "СТЕВО ЖИГОН – 100 година од рођења",
+     "label": null,
+     "notes": [],
+     "credits": [],
+     "films": [
+      {
+       "title": "ПЕТ МИНУТА РАЈА",
+       "original_title": null,
+       "countries": [
+        "ЈУГ"
+       ],
+       "year": 1959,
+       "kind": null,
+       "cast": "Лојзе Розман, Стево Жигон",
+       "director": "Игор Претнар",
+       "credits": [],
+       "extra": [],
+       "imdb": {
+        "id": "tt0053165",
+        "title": "Five Minutes of Paradise",
+        "year": 1959,
+        "poster": "https://m.media-amazon.com/images/M/MV5BZGYxYTllYzMtODNjNy00NzU3LWE3MWMtZDljYjRjYTViNTE5XkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+        "rating": 6.5,
+        "votes": 29
+       }
+      }
+     ]
+    },
+    {
+     "id": "2026-12-09-2100-zmijsko-jaje",
+     "times": [
+      "21:00"
+     ],
+     "end": null,
+     "section": "ИНГМАР БЕРГМАН",
+     "label": null,
+     "notes": [],
+     "credits": [],
+     "films": [
+      {
+       "title": "ЗМИЈСКО ЈАЈЕ",
+       "original_title": "The Serpent's Egg",
+       "countries": [
+        "САД",
+        "СРН"
+       ],
+       "year": 1977,
+       "kind": null,
+       "cast": "Лив Улман (Liv Ullmann), Дејвид Карадин (David Carradine)",
+       "director": "Ингмар Бергман (Ingmar Bergman)",
+       "credits": [],
+       "extra": [],
+       "imdb": {
+        "id": "tt0076686",
+        "title": "The Serpent's Egg",
+        "year": 1977,
+        "poster": "https://m.media-amazon.com/images/M/MV5BOGUzMjc5YTUtOWI0NS00Yzg0LTliZjAtNTkwNjQzMDBlMzkxXkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+        "rating": 6.6,
+        "votes": 7007
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-10",
+   "notes": [],
+   "slots": [
+    {
+     "id": "2026-12-10-1700-sluzbeni-polozaj",
+     "times": [
+      "17:00"
+     ],
+     "end": null,
+     "section": "СТЕВО ЖИГОН – 100 година од рођења",
+     "label": null,
+     "notes": [],
+     "credits": [],
+     "films": [
+      {
+       "title": "СЛУЖБЕНИ ПОЛОЖАЈ",
+       "original_title": null,
+       "countries": [
+        "ЈУГ"
+       ],
+       "year": 1964,
+       "kind": null,
+       "cast": "Оливера Марковић, Стево Жигон",
+       "director": "Фадил Хаџић",
+       "credits": [],
+       "extra": [],
+       "imdb": {
+        "id": "tt0171753",
+        "title": "Sluzbeni polozaj",
+        "year": 1964,
+        "poster": "https://m.media-amazon.com/images/M/MV5BMTJhZmU3OWMtYWUzNC00M2FiLTg4NDktZjVlMjM1N2U0OWExXkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+        "rating": 7.6,
+        "votes": 86
+       }
+      }
+     ]
+    },
+    {
+     "id": "2026-12-10-1900-promocija-celokupnih-dela-branka",
+     "times": [
+      "19:00"
+     ],
+     "end": null,
+     "section": "СТЕВО ЖИГОН – 100 година од рођења",
+     "label": "ПРОМОЦИЈА ЦЕЛОКУПНИХ ДЕЛА БРАНКА ВУЧИЋЕВИЋА У ИЗДАЊУ ФИЛМСКОГ ЦЕНТРА СРБИЈЕ",
+     "notes": [],
+     "credits": [],
+     "films": []
+    },
+    {
+     "id": "2026-12-10-2100-jesenja-sonata",
+     "times": [
+      "21:00"
+     ],
+     "end": null,
+     "section": "ИНГМАР БЕРГМАН",
+     "label": null,
+     "notes": [],
+     "credits": [],
+     "films": [
+      {
+       "title": "ЈЕСЕЊА СОНАТА",
+       "original_title": "Höstsonaten",
+       "countries": [
+        "ФРА",
+        "СРН",
+        "ШВЕ",
+        "ВБ"
+       ],
+       "year": 1978,
+       "kind": null,
+       "cast": "Ингрид Бергман (Ingrid Bergman), Лив Улман (Liv Ullmann)",
+       "director": "Ингмар Бергман (Ingmar Bergman)",
+       "credits": [],
+       "extra": [],
+       "imdb": {
+        "id": "tt0077711",
+        "title": "Autumn Sonata",
+        "year": 1978,
+        "poster": "https://m.media-amazon.com/images/M/MV5BNTg1MzJiNTYtZjcyNS00NDE5LWE0N2ItMGIxM2Y2ZDMyYjJjXkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+        "rating": 8.1,
+        "votes": 44143
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "notes": [],
+   "slots": [
+    {
+     "id": "2026-12-11-1700-rondo",
+     "times": [
+      "17:00"
+     ],
+     "end": null,
+     "section": "СТЕВО ЖИГОН – 100 година од рођења",
+     "label": null,
+     "notes": [],
+     "credits": [],
+     "films": [
+      {
+       "title": "РОНДО",
+       "original_title": null,
+       "countries": [
+        "ЈУГ"
+       ],
+       "year": 1966,
+       "kind": null,
+       "cast": "Милена Дравић, Стево Жигон",
+       "director": "Звонимир Берковић",
+       "credits": [],
+       "extra": [],
+       "imdb": {
+        "id": "tt0060912",
+        "title": "Roundabout",
+        "year": 1966,
+        "poster": "https://m.media-amazon.com/images/M/MV5BODlkOWFjMzItNTZjMS00MDIxLWFiOGItNzkwNmE4ZWM0OGU5XkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+        "rating": 7.9,
+        "votes": 744
+       }
+      }
+     ]
+    },
+    {
+     "id": "2026-12-11-1900-oksigen",
+     "times": [
+      "19:00"
+     ],
+     "end": null,
+     "section": "СТЕВО ЖИГОН – 100 година од рођења",
+     "label": null,
+     "notes": [],
+     "credits": [],
+     "films": [
+      {
+       "title": "ОКСИГЕН",
+       "original_title": "Oxygen",
+       "countries": [
+        "ЈУГ"
+       ],
+       "year": 1970,
+       "kind": null,
+       "cast": "Стево Жигон, Малгожата Браунек (Malgorzata Braunek)",
+       "director": "Матјаж Клопчич",
+       "credits": [],
+       "extra": [],
+       "imdb": {
+        "id": "tt0172934",
+        "title": "Oxygen",
+        "year": 1970,
+        "poster": "https://m.media-amazon.com/images/M/MV5BMzc0ZDRmNzQtZmQ5Yy00YTU1LTgzZTItNjE5MmVkMWFjYjI0XkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+        "rating": 5.2,
+        "votes": 39
+       }
+      }
+     ]
+    },
+    {
+     "id": "2026-12-11-2100-fani-i-aleksander",
+     "times": [
+      "21:00"
+     ],
+     "end": null,
+     "section": "ИНГМАР БЕРГМАН",
+     "label": null,
+     "notes": [],
+     "credits": [],
+     "films": [
+      {
+       "title": "ФАНИ И АЛЕКСАНДЕР",
+       "original_title": "Fanny och Alexander",
+       "countries": [
+        "ШВЕ",
+        "ФРА",
+        "СРН"
+       ],
+       "year": 1982,
+       "kind": null,
+       "cast": "Бертил Гуве (Bertil Guve), Пернила Алвин (Pernilla Allwin)",
+       "director": "Ингмар Бергман (Ingmar Bergman)",
+       "credits": [],
+       "extra": [],
+       "imdb": {
+        "id": "tt0083922",
+        "title": "Fanny and Alexander",
+        "year": 1982,
+        "poster": "https://m.media-amazon.com/images/M/MV5BNjIwMzRhZWUtOTA0YS00MmFmLWI4ZjgtNjNlZmU3M2Q1Y2NhXkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+        "rating": 8.1,
+        "votes": 72205
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-12",
+   "notes": [],
+   "slots": [
+    {
+     "id": "2026-12-12-1700-parlog",
+     "times": [
+      "17:00"
+     ],
+     "end": null,
+     "section": "СТЕВО ЖИГОН – 100 година од рођења",
+     "label": null,
+     "notes": [],
+     "credits": [],
+     "films": [
+      {
+       "title": "ПАРЛОГ",
+       "original_title": null,
+       "countries": [
+        "ЈУГ"
+       ],
+       "year": 1974,
+       "kind": null,
+       "cast": "Стево Жигон, Берталан Шолти (Bertalan Solti)",
+       "director": "Карољ Вичек",
+       "credits": [],
+       "extra": [],
+       "imdb": {
+        "id": "tt0180899",
+        "title": "Parlog",
+        "year": 1974,
+        "poster": "https://m.media-amazon.com/images/M/MV5BZjhkOTNlZDctYjczNS00OGU4LTljYTYtNTNhNjA1Y2RhNDVmXkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+        "rating": 5.4,
+        "votes": 14
+       }
+      }
+     ]
+    },
+    {
+     "id": "2026-12-12-1900-okupacija-u-26-slika",
+     "times": [
+      "19:00"
+     ],
+     "end": null,
+     "section": "СТЕВО ЖИГОН – 100 година од рођења",
+     "label": null,
+     "notes": [],
+     "credits": [],
+     "films": [
+      {
+       "title": "ОКУПАЦИЈА У 26 СЛИКА",
+       "original_title": null,
+       "countries": [
+        "ЈУГ"
+       ],
+       "year": 1978,
+       "kind": null,
+       "cast": "Франо Ласић, Стево Жигон",
+       "director": "Лордан Зафрановић",
+       "credits": [],
+       "extra": [],
+       "imdb": {
+        "id": "tt0079659",
+        "title": "Occupation in 26 Pictures",
+        "year": 1978,
+        "poster": "https://m.media-amazon.com/images/M/MV5BNTQ3MDQxNjAtMWE0My00MjEzLTkyMzYtMmM1Y2Q3ZTk1NWJhXkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+        "rating": 7.5,
+        "votes": 1225
+       }
+      }
+     ]
+    },
+    {
+     "id": "2026-12-12-2100-povratak-otpisanih",
+     "times": [
+      "21:00"
+     ],
+     "end": null,
+     "section": "СТЕВО ЖИГОН – 100 година од рођења",
+     "label": null,
+     "notes": [],
+     "credits": [],
+     "films": [
+      {
+       "title": "ПОВРАТАК ОТПИСАНИХ",
+       "original_title": null,
+       "countries": [
+        "ЈУГ"
+       ],
+       "year": 1976,
+       "kind": null,
+       "cast": "Павле Вуисић, Стево Жигон",
+       "director": "Александар Ђорђевић",
+       "credits": [],
+       "extra": [],
+       "imdb": {
+        "id": "tt0075094",
+        "title": "The Written Off Return",
+        "year": 1976,
+        "poster": "https://m.media-amazon.com/images/M/MV5BN2MxMzhiNzUtYmIwMS00MzJlLWFiZmMtMGZmMGM3ZWIxYTY2XkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+        "rating": 8.1,
+        "votes": 1300
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-13",
+   "notes": [],
+   "slots": [
+    {
+     "id": "2026-12-13-1500-u-stvari-ljubav",
+     "times": [
+      "15:00"
+     ],
+     "end": null,
+     "section": "БЕБИ-БИОСКОП",
+     "label": null,
+     "notes": [],
+     "credits": [],
+     "films": [
+      {
+       "title": "У СТВАРИ ЉУБАВ",
+       "original_title": "Love Actually",
+       "countries": [
+        "ВБ",
+        "ФРА",
+        "САД"
+       ],
+       "year": 2003,
+       "kind": null,
+       "cast": "Хју Грант (Hugh Grant), Лијам Нисон (Liam Neeson)",
+       "director": "Ричард Кертис (Richard Curtis)",
+       "credits": [],
+       "extra": [],
+       "imdb": {
+        "id": "tt0314331",
+        "title": "Love Actually",
+        "year": 2003,
+        "poster": "https://m.media-amazon.com/images/M/MV5BYWRlZjcwYTgtYWJkOS00MGYwLTk3Y2ItNmU4NTg5Nzg2YTQ2XkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+        "rating": 7.5,
+        "votes": 587700
+       }
+      }
+     ]
+    },
+    {
+     "id": "2026-12-13-1700-sesta-brzina",
+     "times": [
+      "17:00"
+     ],
+     "end": null,
+     "section": "СТЕВО ЖИГОН – 100 година од рођења",
+     "label": null,
+     "notes": [],
+     "credits": [],
+     "films": [
+      {
+       "title": "ШЕСТА БРЗИНА",
+       "original_title": null,
+       "countries": [
+        "ЈУГ"
+       ],
+       "year": 1981,
+       "kind": null,
+       "cast": "Зоран Радмиловић, Стево Жигон",
+       "director": "Здравко Шотра",
+       "credits": [],
+       "extra": [],
+       "imdb": {
+        "id": "tt0180139",
+        "title": "Sesta brzina",
+        "year": 1981,
+        "poster": "https://m.media-amazon.com/images/M/MV5BZGMxMjFkZjgtMTQ0NC00MDlhLTgyMTgtNjI2Mjc5YmUzOTlhXkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+        "rating": 8.0,
+        "votes": 815
+       }
+      }
+     ]
+    },
+    {
+     "id": "2026-12-13-1900-zabana",
+     "times": [
+      "19:00"
+     ],
+     "end": null,
+     "section": "НЕДЕЉА АЛЖИРСКОГ ФИЛМА",
+     "label": null,
+     "notes": [],
+     "credits": [],
+     "films": [
+      {
+       "title": "ЗАБАНА!",
+       "original_title": "Zabana!",
+       "countries": [
+        "АЛЖ"
+       ],
+       "year": 2012,
+       "kind": null,
+       "cast": "Имад Беншени (Imad Benchenni), Халид Бенаиса (Khaled Benaïssa)",
+       "director": "Саид Оулд Келифа (Saïd Ould Khelifa)",
+       "credits": [],
+       "extra": [],
+       "imdb": {
+        "id": "tt2379344",
+        "title": "Zabana!",
+        "year": 2012,
+        "poster": "https://m.media-amazon.com/images/M/MV5BYjAzY2M1NDMtZWFkNS00MmY5LWFmMDEtMzUwZjkzYzM5YTIzXkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+        "rating": 5.9,
+        "votes": 66
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-14",
+   "notes": [],
+   "slots": [
+    {
+     "id": "2026-12-14-1700-kako-sam-sistematski-unisten-od",
+     "times": [
+      "17:00"
+     ],
+     "end": null,
+     "section": "СТЕВО ЖИГОН – 100 година од рођења",
+     "label": null,
+     "notes": [],
+     "credits": [],
+     "films": [
+      {
+       "title": "КАКО САМ СИСТЕМАТСКИ УНИШТЕН ОД ИДИОТА",
+       "original_title": null,
+       "countries": [
+        "ЈУГ"
+       ],
+       "year": 1983,
+       "kind": null,
+       "cast": "Данило Бата Стојковић, Стево Жигон",
+       "director": "Слободан Шијан",
+       "credits": [],
+       "extra": [],
+       "imdb": {
+        "id": "tt0085769",
+        "title": "How I Was Systematically Destroyed by an Idiot",
+        "year": 1983,
+        "poster": "https://m.media-amazon.com/images/M/MV5BNmY2NTY5NGYtNzlkNC00ZWVkLWE4YzktNzI3NDIzNzJlYjAzXkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+        "rating": 7.4,
+        "votes": 1223
+       }
+      }
+     ]
+    },
+    {
+     "id": "2026-12-14-1900-bitka-za-alzir",
+     "times": [
+      "19:00"
+     ],
+     "end": null,
+     "section": "НЕДЕЉА АЛЖИРСКОГ ФИЛМА",
+     "label": null,
+     "notes": [],
+     "credits": [],
+     "films": [
+      {
+       "title": "БИТКА ЗА АЛЖИР",
+       "original_title": "La battaglia di Algeri",
+       "countries": [
+        "ИТА",
+        "АЛЖ"
+       ],
+       "year": 1966,
+       "kind": null,
+       "cast": "Жан Мартен (Jean Martin), Сади Јацеф (Saadi Yacef)",
+       "director": "Ђило Понтекорво (Gillo Pontecorvo)",
+       "credits": [],
+       "extra": [],
+       "imdb": {
+        "id": "tt0058946",
+        "title": "The Battle of Algiers",
+        "year": 1966,
+        "poster": "https://m.media-amazon.com/images/M/MV5BMTY2Mjk0OGEtYTM3Yy00ZWZiLWFhNjAtNGExMjEzNGVmMDMxXkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+        "rating": 8.1,
+        "votes": 77779
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-15",
+   "notes": [],
+   "slots": [
+    {
+     "id": "2026-12-15-1730-slucaj-harms",
+     "times": [
+      "17:30"
+     ],
+     "end": null,
+     "section": "СТЕВО ЖИГОН – 100 година од рођења",
+     "label": null,
+     "notes": [],
+     "credits": [],
+     "films": [
+      {
+       "title": "СЛУЧАЈ ХАРМС",
+       "original_title": null,
+       "countries": [
+        "ЈУГ"
+       ],
+       "year": 1987,
+       "kind": null,
+       "cast": "Франо Ласић, Стево Жигон",
+       "director": "Слободан Д. Пешић",
+       "credits": [],
+       "extra": [],
+       "imdb": {
+        "id": "tt0140100",
+        "title": "The Harms Case",
+        "year": 1987,
+        "poster": "https://m.media-amazon.com/images/M/MV5BOTdjNGUzODUtNDZlOC00Njk1LTk0NjAtN2I0NTdlMWQwNzU5XkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+        "rating": 6.7,
+        "votes": 155
+       }
+      }
+     ]
+    },
+    {
+     "id": "2026-12-15-1900-zabranjena-zona",
+     "times": [
+      "19:00"
+     ],
+     "end": null,
+     "section": "НЕДЕЉА АЛЖИРСКОГ ФИЛМА",
+     "label": null,
+     "notes": [],
+     "credits": [],
+     "films": [
+      {
+       "title": "ЗАБРАЊЕНА ЗОНА",
+       "original_title": "Zone interdite / Al-mintaqa al-muharrama",
+       "countries": [
+        "АЛЖ"
+       ],
+       "year": 1974,
+       "kind": null,
+       "cast": "Сид Ахмед Агуми (Sid Ahmed Agoumi), Таха ел Амири (Taha El Amiri)",
+       "director": "Ахмед Лалем (Ahmed Lallem)",
+       "credits": [],
+       "extra": [],
+       "imdb": {
+        "id": "tt0856287",
+        "title": "Zone interdite",
+        "year": 1974,
+        "poster": "https://m.media-amazon.com/images/M/MV5BM2ZhYjAyMTUtNzAyMi00YzIxLWIyYzUtZTcwODFmMjRjZTg0XkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+        "rating": null,
+        "votes": null
+       }
+      }
+     ]
+    },
+    {
+     "id": "2026-12-15-2100-bunar",
+     "times": [
+      "21:00"
+     ],
+     "end": null,
+     "section": "НЕДЕЉА АЛЖИРСКОГ ФИЛМА",
+     "label": null,
+     "notes": [],
+     "credits": [],
+     "films": [
+      {
+       "title": "БУНАР",
+       "original_title": "al-Bi'r? / Le puits",
+       "countries": [
+        "АЛЖ"
+       ],
+       "year": 2015,
+       "kind": null,
+       "cast": "Надија Каци (Nadia Kaci), Лоран Морел (Laurent Maurel)",
+       "director": "Лотфи Бушуши (Lotfi Bouchouchi)",
+       "credits": [],
+       "extra": [],
+       "imdb": {
+        "id": "tt3552960",
+        "title": "Le puits",
+        "year": 2015,
+        "poster": "https://m.media-amazon.com/images/M/MV5BMmNhNjFjMmUtZDlhMC00NmQwLWFlYjItZDk2NDZkYzZjMzZjXkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+        "rating": 7.0,
+        "votes": 443
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "notes": [],
+   "slots": [
+    {
+     "id": "2026-12-16-1700-bracna-putovanja",
+     "times": [
+      "17:00"
+     ],
+     "end": null,
+     "section": "СТЕВО ЖИГОН – 100 година од рођења",
+     "label": null,
+     "notes": [],
+     "credits": [],
+     "films": [
+      {
+       "title": "БРАЧНА ПУТОВАЊА",
+       "original_title": null,
+       "countries": [
+        "ЈУГ"
+       ],
+       "year": 1991,
+       "kind": null,
+       "cast": "Велимир Бата Живојиновић, Стево Жигон",
+       "director": "Ратко Орозовић",
+       "credits": [],
+       "extra": [],
+       "imdb": {
+        "id": "tt0346648",
+        "title": "Bracna putovanja",
+        "year": 1991,
+        "poster": "https://m.media-amazon.com/images/M/MV5BOWM1MDU0YTAtOWE5Ny00MjcwLWFkY2EtMmVkNTQzMGE4NjdjXkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+        "rating": 5.2,
+        "votes": 44
+       }
+      }
+     ]
+    },
+    {
+     "id": "2026-12-16-1900-bili-eliot",
+     "times": [
+      "19:00"
+     ],
+     "end": null,
+     "section": "ЦИКЛУС ФИЛМОВА И ДИСКУСИЈА О МЕНТАЛНОМ ЗДРАВЉУ",
+     "label": null,
+     "notes": [
+      "Разговор након пројекције филма"
+     ],
+     "credits": [],
+     "films": [
+      {
+       "title": "БИЛИ ЕЛИОТ",
+       "original_title": "Billy Elliot",
+       "countries": [
+        "ВБ",
+        "ФРА"
+       ],
+       "year": 2000,
+       "kind": null,
+       "cast": "Џејми Бел (Jamie Bell), Џули Волтерс (Julie Walters)",
+       "director": "Стивен Далдри (Stephen Daldry)",
+       "credits": [],
+       "extra": [],
+       "imdb": {
+        "id": "tt0249462",
+        "title": "Billy Elliot",
+        "year": 2000,
+        "poster": "https://m.media-amazon.com/images/M/MV5BZThiYjczMmItNjBhZC00NzcwLTkyZjUtZGRiM2FiOGRiNDQ0XkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+        "rating": 7.7,
+        "votes": 154803
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "notes": [],
+   "slots": [
+    {
+     "id": "2026-12-17-1700-kazi-zasto-me-ostavi",
+     "times": [
+      "17:00"
+     ],
+     "end": null,
+     "section": "СТЕВО ЖИГОН – 100 година од рођења",
+     "label": null,
+     "notes": [],
+     "credits": [],
+     "films": [
+      {
+       "title": "КАЖИ ЗАШТО МЕ ОСТАВИ",
+       "original_title": null,
+       "countries": [
+        "СРЈ"
+       ],
+       "year": 1993,
+       "kind": null,
+       "cast": "Жарко Лаушевић, Стево Жигон",
+       "director": "Олег Новковић",
+       "credits": [],
+       "extra": [],
+       "imdb": {
+        "id": "tt0180780",
+        "title": "Say Why Have You Left Me",
+        "year": 1993,
+        "poster": "https://m.media-amazon.com/images/M/MV5BODU5OTVkZTItMzlhNC00MmRkLWFjMWYtZTFjZjM5ZDJlY2U0XkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+        "rating": 7.2,
+        "votes": 552
+       }
+      }
+     ]
+    },
+    {
+     "id": "2026-12-17-1900-solaris",
+     "times": [
+      "19:00"
+     ],
+     "end": null,
+     "section": "СТЕВО ЖИГОН – 100 година од рођења",
+     "label": "ПРОМОЦИЈА ТЕМАТСКОГ БРОЈА „ВЕШТАЧКА ИНТЕЛИГЕНЦИЈА” ЧАСОПИСА „ГРАДАЦ”",
+     "notes": [
+      "ВЕШТАЧКА КИНЕМАТОГРАФИЈА"
+     ],
+     "credits": [],
+     "films": [
+      {
+       "title": "СОЛАРИС",
+       "original_title": "Солярис",
+       "countries": [
+        "СССР"
+       ],
+       "year": 1972,
+       "kind": null,
+       "cast": "Донатас Банионис (Донатас Банионис), Наталија Бондарчук (Наталья Бондарчук)",
+       "director": "Андреј Тарковски (Андрей Тарковский)",
+       "credits": [],
+       "extra": [],
+       "imdb": {
+        "id": "tt0069293",
+        "title": "Solaris",
+        "year": 1972,
+        "poster": "https://m.media-amazon.com/images/M/MV5BMzE0MWZjZGEtMTBiNC00Mjk4LTkxN2UtNmNhNjdmNzUyYzJhXkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+        "rating": 7.9,
+        "votes": 105912
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "notes": [],
+   "slots": [
+    {
+     "id": "2026-12-18-1700-barbarela",
+     "times": [
+      "17:00"
+     ],
+     "end": null,
+     "section": "ВЕШТАЧКА КИНЕМАТОГРАФИЈА",
+     "label": null,
+     "notes": [],
+     "credits": [],
+     "films": [
+      {
+       "title": "БАРБАРЕЛА",
+       "original_title": "Barbarella",
+       "countries": [
+        "ФРА",
+        "ИТА"
+       ],
+       "year": 1968,
+       "kind": null,
+       "cast": "Џејн Фонда (Jane Fonda), Џон Филип Ло (John Phillip Law)",
+       "director": "Роже Вадим (Roger Vadim)",
+       "credits": [],
+       "extra": [],
+       "imdb": {
+        "id": "tt0062711",
+        "title": "Barbarella",
+        "year": 1968,
+        "poster": "https://m.media-amazon.com/images/M/MV5BMjExMzcwMjU4OV5BMl5BanBnXkFtZTgwNzYzMjU2MTE@._V1_QL75_UX300_.jpg",
+        "rating": 5.9,
+        "votes": 41538
+       }
+      }
+     ]
+    },
+    {
+     "id": "2026-12-18-1900-treci-covek",
+     "times": [
+      "19:00"
+     ],
+     "end": null,
+     "section": "ВЕШТАЧКА КИНЕМАТОГРАФИЈА",
+     "label": null,
+     "notes": [],
+     "credits": [],
+     "films": [
+      {
+       "title": "ТРЕЋИ ЧОВЕК",
+       "original_title": "The Third Man",
+       "countries": [
+        "ВБ"
+       ],
+       "year": 1949,
+       "kind": null,
+       "cast": "Орсон Велс (Orson Welles), Џозеф Котен (Joseph Cotten)",
+       "director": "Керол Рид (Carol Reed)",
+       "credits": [],
+       "extra": [],
+       "imdb": {
+        "id": "tt0041959",
+        "title": "The Third Man",
+        "year": 1949,
+        "poster": "https://m.media-amazon.com/images/M/MV5BNGVjMTMxZTQtMmVlNy00YmI0LWJjMDUtYTgyZWU1Njg5ZGRiXkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+        "rating": 8.1,
+        "votes": 198545
+       }
+      }
+     ]
+    },
+    {
+     "id": "2026-12-18-2100-odiseja-u-svemiru-2001",
+     "times": [
+      "21:00"
+     ],
+     "end": null,
+     "section": "ВЕШТАЧКА КИНЕМАТОГРАФИЈА",
+     "label": null,
+     "notes": [],
+     "credits": [],
+     "films": [
+      {
+       "title": "ОДИСЕЈА У СВЕМИРУ 2001",
+       "original_title": "2001: A Space Odyssey",
+       "countries": [
+        "ВБ",
+        "САД"
+       ],
+       "year": 1968,
+       "kind": null,
+       "cast": "Кир Дјулеј (Keir Dullea), Гари Локвуд (Gary Lockwood)",
+       "director": "Стенли Кјубрик (Stanley Kubrick)",
+       "credits": [],
+       "extra": [],
+       "imdb": {
+        "id": "tt0062622",
+        "title": "2001: A Space Odyssey",
+        "year": 1968,
+        "poster": "https://m.media-amazon.com/images/M/MV5BNjU0NDFkMTQtZWY5OS00MmZhLTg3Y2QtZmJhMzMzMWYyYjc2XkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+        "rating": 8.3,
+        "votes": 798524
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-19",
+   "notes": [],
+   "slots": [
+    {
+     "id": "2026-12-19-1700-tragaci",
+     "times": [
+      "17:00"
+     ],
+     "end": null,
+     "section": "70 ГОДИНА ОД ПРЕМИЈЕРЕ",
+     "label": null,
+     "notes": [],
+     "credits": [],
+     "films": [
+      {
+       "title": "ТРАГАЧИ",
+       "original_title": "The Searchers",
+       "countries": [
+        "САД"
+       ],
+       "year": 1956,
+       "kind": null,
+       "cast": "Џон Вејн (John Wayne), Џефри Хантер (Jeffrey Hunter)",
+       "director": "Џон Форд (John Ford)",
+       "credits": [],
+       "extra": [],
+       "imdb": {
+        "id": "tt0049730",
+        "title": "The Searchers",
+        "year": 1956,
+        "poster": "https://m.media-amazon.com/images/M/MV5BMTQ4YWI0MTItMTE4YS00ZTNjLWE3ZTQtN2E2MTlhYWQxNDNmXkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+        "rating": 7.8,
+        "votes": 104585
+       }
+      }
+     ]
+    },
+    {
+     "id": "2026-12-19-1900-farenhajt-451",
+     "times": [
+      "19:00"
+     ],
+     "end": null,
+     "section": "60 ГОДИНА ОД ПРЕМИЈЕРЕ",
+     "label": null,
+     "notes": [],
+     "credits": [],
+     "films": [
+      {
+       "title": "ФАРЕНХАЈТ 451",
+       "original_title": "Fahrenheit 451",
+       "countries": [
+        "ВБ"
+       ],
+       "year": 1966,
+       "kind": null,
+       "cast": "Џули Кристи (Julie Christie), Оскар Вернер (Oscar Werner)",
+       "director": "Франсоа Трифо (François Truffaut)",
+       "credits": [],
+       "extra": [],
+       "imdb": {
+        "id": "tt0060390",
+        "title": "Fahrenheit 451",
+        "year": 1966,
+        "poster": "https://m.media-amazon.com/images/M/MV5BMDA3ZjIxY2UtMzVmMS00NTkwLTljMzktNzk2ZWMxYzZkNGE3XkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+        "rating": 7.2,
+        "votes": 48076
+       }
+      }
+     ]
+    },
+    {
+     "id": "2026-12-19-2100-zvezda-je-rodjena",
+     "times": [
+      "21:00"
+     ],
+     "end": null,
+     "section": "50 ГОДИНА ОД ПРЕМИЈЕРЕ",
+     "label": null,
+     "notes": [],
+     "credits": [],
+     "films": [
+      {
+       "title": "ЗВЕЗДА ЈЕ РОЂЕНА",
+       "original_title": "A Star Is Born",
+       "countries": [
+        "САД"
+       ],
+       "year": 1976,
+       "kind": null,
+       "cast": "Барбра Страјсенд (Barbra Streisand), Крис Кристоферсон (Kris Kristofferson)",
+       "director": "Френк Пирсон (Frank Pierson)",
+       "credits": [],
+       "extra": [],
+       "imdb": {
+        "id": "tt0075265",
+        "title": "A Star Is Born",
+        "year": 1976,
+        "poster": "https://m.media-amazon.com/images/M/MV5BYWY4YmE0ODctODFhMy00YzE4LTkyODctZTgzMmVlNmE4NDIzXkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+        "rating": 6.1,
+        "votes": 14703
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-20",
+   "notes": [],
+   "slots": [
+    {
+     "id": "2026-12-20-1700-uzaludna-pljacka-ubistvo",
+     "times": [
+      "17:00"
+     ],
+     "end": null,
+     "section": "70 ГОДИНА ОД ПРЕМИЈЕРЕ",
+     "label": null,
+     "notes": [],
+     "credits": [],
+     "films": [
+      {
+       "title": "УЗАЛУДНА ПЉАЧКА / УБИСТВО",
+       "original_title": "The Killing",
+       "countries": [
+        "САД"
+       ],
+       "year": 1956,
+       "kind": null,
+       "cast": "Стерлинг Хејден (Sterling Hayden), Колин Греј (Coleen Gray)",
+       "director": "Стенли Кјубрик (Stanley Kubrick)",
+       "credits": [],
+       "extra": [],
+       "imdb": {
+        "id": "tt0049406",
+        "title": "The Killing",
+        "year": 1956,
+        "poster": "https://m.media-amazon.com/images/M/MV5BNGNhNTNiZjMtM2U1Yy00MTYwLWJhZGMtM2E1ZWU0NWFlYWMxXkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+        "rating": 7.9,
+        "votes": 108368
+       }
+      }
+     ]
+    },
+    {
+     "id": "2026-12-20-1900-uvecanje",
+     "times": [
+      "19:00"
+     ],
+     "end": null,
+     "section": "60 ГОДИНА ОД ПРЕМИЈЕРЕ",
+     "label": null,
+     "notes": [],
+     "credits": [],
+     "films": [
+      {
+       "title": "УВЕЋАЊЕ",
+       "original_title": "Blow Up",
+       "countries": [
+        "ВБ",
+        "ИТА",
+        "САД"
+       ],
+       "year": 1966,
+       "kind": null,
+       "cast": "Дејвид Хемингс (David Hemmings), Ванеса Редгрејв (Vanessa Redgrave)",
+       "director": "Микеланђело Антониони (Michelangelo Antonioni)",
+       "credits": [],
+       "extra": [],
+       "imdb": {
+        "id": "tt0060176",
+        "title": "Blow-Up",
+        "year": 1966,
+        "poster": "https://m.media-amazon.com/images/M/MV5BOGFlNzlhYWMtZmZkZi00YmYyLWJiZjgtNmQ1MzkyOGQ5NDdjXkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+        "rating": 7.4,
+        "votes": 73865
+       }
+      }
+     ]
+    },
+    {
+     "id": "2026-12-20-2100-felinijev-kazanova",
+     "times": [
+      "21:00"
+     ],
+     "end": null,
+     "section": "50 ГОДИНА ОД ПРЕМИЈЕРЕ",
+     "label": null,
+     "notes": [],
+     "credits": [],
+     "films": [
+      {
+       "title": "ФЕЛИНИЈЕВ КАЗАНОВА",
+       "original_title": "Il Casanova di Federico Fellini",
+       "countries": [
+        "ИТА",
+        "САД"
+       ],
+       "year": 1976,
+       "kind": null,
+       "cast": "Доналд Садерланд (Donald Sutherland), Сисели Браун (Cicely Browne)",
+       "director": "Федерико Фелини (Federico Fellini)",
+       "credits": [],
+       "extra": [],
+       "imdb": {
+        "id": "tt0074291",
+        "title": "Fellini's Casanova",
+        "year": 1976,
+        "poster": "https://m.media-amazon.com/images/M/MV5BMjJjMTQyZGMtNmU1My00MzNjLWExY2ItYmZmN2YzNmJlOTM3XkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+        "rating": 7.0,
+        "votes": 9745
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-21",
+   "notes": [
+    "резервисан термин"
+   ],
+   "slots": []
+  },
+  {
+   "date": "2026-12-22",
+   "notes": [],
+   "slots": [
+    {
+     "id": "2026-12-22-1700-diverzanti",
+     "times": [
+      "17:00"
+     ],
+     "end": null,
+     "section": "ХАЈРУДИН ШИБА КРВАВАЦ – 100 година од рођења",
+     "label": null,
+     "notes": [],
+     "credits": [],
+     "films": [
+      {
+       "title": "ДИВЕРЗАНТИ",
+       "original_title": null,
+       "countries": [
+        "ЈУГ"
+       ],
+       "year": 1967,
+       "kind": null,
+       "cast": "Раде Марковић, Велимир Бата Живојиновић",
+       "director": "Хајрудин Шиба Крвавац",
+       "credits": [],
+       "extra": [],
+       "imdb": {
+        "id": "tt0172329",
+        "title": "Diverzanti",
+        "year": 1967,
+        "poster": "https://m.media-amazon.com/images/M/MV5BOTBiNmQ0ZjAtNWUzNS00NzY4LTk3ZWQtNmM5Yzk0ZGI3NWJiXkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+        "rating": 7.1,
+        "votes": 275
+       }
+      }
+     ]
+    },
+    {
+     "id": "2026-12-22-1900-most",
+     "times": [
+      "19:00"
+     ],
+     "end": null,
+     "section": "ХАЈРУДИН ШИБА КРВАВАЦ – 100 година од рођења",
+     "label": null,
+     "notes": [],
+     "credits": [],
+     "films": [
+      {
+       "title": "МОСТ",
+       "original_title": null,
+       "countries": [
+        "ЈУГ"
+       ],
+       "year": 1969,
+       "kind": null,
+       "cast": "Велимир Бата Живојиновић, Слободан Цица Перовић",
+       "director": "Хајрудин Шиба Крвавац",
+       "credits": [],
+       "extra": [],
+       "imdb": {
+        "id": "tt0074921",
+        "title": "Most",
+        "year": 1969,
+        "poster": "https://m.media-amazon.com/images/M/MV5BZmUxNjU0MzItMTQ2Ny00MGE0LTlmNzAtNjI0ZWVkYjQ0MmMxXkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+        "rating": 7.5,
+        "votes": 1462
+       }
+      }
+     ]
+    },
+    {
+     "id": "2026-12-22-2100-valter-brani-sarajevo",
+     "times": [
+      "21:00"
+     ],
+     "end": null,
+     "section": "ХАЈРУДИН ШИБА КРВАВАЦ – 100 година од рођења",
+     "label": null,
+     "notes": [],
+     "credits": [],
+     "films": [
+      {
+       "title": "ВАЛТЕР БРАНИ САРАЈЕВО",
+       "original_title": null,
+       "countries": [
+        "ЈУГ"
+       ],
+       "year": 1972,
+       "kind": null,
+       "cast": "Велимир Бата Живојиновић, Раде Марковић",
+       "director": "Хајрудин Шиба Крвавац",
+       "credits": [],
+       "extra": [],
+       "imdb": {
+        "id": "tt0069452",
+        "title": "Walter Defends Sarajevo",
+        "year": 1972,
+        "poster": "https://m.media-amazon.com/images/M/MV5BOGY5YmRjOWQtNzZmYS00ODk2LTg1YzMtMTQ5MGRjYjM5MTFmXkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+        "rating": 8.1,
+        "votes": 3330
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "notes": [],
+   "slots": [
+    {
+     "id": "2026-12-23-1700-masakr-u-velikom-kanjonu",
+     "times": [
+      "17:00"
+     ],
+     "end": null,
+     "section": "СЕРЂО КОРБУЧИ – 100 година од рођења",
+     "label": null,
+     "notes": [],
+     "credits": [],
+     "films": [
+      {
+       "title": "МАСАКР У ВЕЛИКОМ КАЊОНУ",
+       "original_title": "Massacro al Grande Canyon",
+       "countries": [
+        "ИТА"
+       ],
+       "year": 1964,
+       "kind": null,
+       "cast": "Џејмс Мичам (James Mitchum), Габријела Палота (Gabriella Pallotta)",
+       "director": "Серђо Корбучи (Sergio Corbucci)",
+       "credits": [],
+       "extra": [],
+       "imdb": {
+        "id": "tt0059434",
+        "title": "Massacre at Grand Canyon",
+        "year": 1964,
+        "poster": "https://m.media-amazon.com/images/M/MV5BZjEyMjRjYmMtYzE5Zi00NjViLWE1ZDQtNjU1YTNmZGJjZTFiXkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+        "rating": 4.8,
+        "votes": 357
+       }
+      }
+     ]
+    },
+    {
+     "id": "2026-12-23-1900-revolveras-klej",
+     "times": [
+      "19:00"
+     ],
+     "end": null,
+     "section": "СЕРЂО КОРБУЧИ – 100 година од рођења",
+     "label": null,
+     "notes": [],
+     "credits": [],
+     "films": [
+      {
+       "title": "РЕВОЛВЕРАШ КЛЕЈ",
+       "original_title": "Minnesota Clay",
+       "countries": [
+        "ИТА",
+        "ФРА",
+        "ШПА"
+       ],
+       "year": 1964,
+       "kind": null,
+       "cast": "Камерон Мичел (Cameron Mitchell), Жорж Ривјер (Georges Riviére)",
+       "director": "Серђо Корбучи (Sergio Corbucci)",
+       "credits": [],
+       "extra": [],
+       "imdb": {
+        "id": "tt0058202",
+        "title": "Minnesota Clay",
+        "year": 1964,
+        "poster": "https://m.media-amazon.com/images/M/MV5BYzU3NDMyMGItNTU5YS00YzhjLTllNjMtNDQ4MmQ4YjMzMjllXkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+        "rating": 6.0,
+        "votes": 1129
+       }
+      }
+     ]
+    },
+    {
+     "id": "2026-12-23-2100-dzo-iz-havane",
+     "times": [
+      "21:00"
+     ],
+     "end": null,
+     "section": "СЕРЂО КОРБУЧИ – 100 година од рођења",
+     "label": null,
+     "notes": [],
+     "credits": [],
+     "films": [
+      {
+       "title": "ЏО ИЗ ХАВАНЕ",
+       "original_title": "Navajo Joe",
+       "countries": [
+        "ИТА",
+        "ШПА"
+       ],
+       "year": 1966,
+       "kind": null,
+       "cast": "Берт Рејнолдс (Burt Reynolds), Николета Макијавели (Nicoletta Machiavelli)",
+       "director": "Серђо Корбучи (Sergio Corbucci)",
+       "credits": [],
+       "extra": [],
+       "imdb": {
+        "id": "tt0061587",
+        "title": "Navajo Joe",
+        "year": 1966,
+        "poster": "https://m.media-amazon.com/images/M/MV5BOGVmMTgwYjAtMjRkZS00NWJjLTgzOTctOTc1MjIxZTQyNzE5XkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+        "rating": 6.3,
+        "votes": 5247
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "notes": [],
+   "slots": [
+    {
+     "id": "2026-12-24-1700-pokretna-meta",
+     "times": [
+      "17:00"
+     ],
+     "end": null,
+     "section": "СЕРЂО КОРБУЧИ – 100 година од рођења",
+     "label": null,
+     "notes": [],
+     "credits": [],
+     "films": [
+      {
+       "title": "ПОКРЕТНА МЕТА",
+       "original_title": "Bersaglio mobile",
+       "countries": [
+        "ИТА",
+        "САД"
+       ],
+       "year": 1967,
+       "kind": null,
+       "cast": "Тај Хардин (Ty Hardin), Гордон Мичел (Gordon Mitchell)",
+       "director": "Серђо Корбучи (Sergio Corbucci)",
+       "credits": [],
+       "extra": [],
+       "imdb": {
+        "id": "tt0061397",
+        "title": "Death on the Run",
+        "year": 1967,
+        "poster": "https://m.media-amazon.com/images/M/MV5BMDlkNjJhMzQtNDEyYi00ZDgxLWIwYjQtZDI3MTM2NDM0YmM3XkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+        "rating": 5.7,
+        "votes": 229
+       }
+      }
+     ]
+    },
+    {
+     "id": "2026-12-24-1900-kompanjerosi",
+     "times": [
+      "19:00"
+     ],
+     "end": null,
+     "section": "СЕРЂО КОРБУЧИ – 100 година од рођења",
+     "label": null,
+     "notes": [],
+     "credits": [],
+     "films": [
+      {
+       "title": "КОМПАЊЕРОСИ",
+       "original_title": "Vamos a Matar, Companeros!",
+       "countries": [
+        "ИТА",
+        "ШПА",
+        "СРН"
+       ],
+       "year": 1970,
+       "kind": null,
+       "cast": "Франко Неро (Franco Nero), Томас Милијан (Tomas Milian)",
+       "director": "Серђо Корбучи (Sergio Corbucci)",
+       "credits": [],
+       "extra": [],
+       "imdb": {
+        "id": "tt0066612",
+        "title": "Compañeros",
+        "year": 1970,
+        "poster": "https://m.media-amazon.com/images/M/MV5BNWI5MjFkMWYtM2Y5NS00M2RkLTliYzQtMWU5NjdkNDJkMjI5XkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+        "rating": 7.2,
+        "votes": 5613
+       }
+      }
+     ]
+    },
+    {
+     "id": "2026-12-24-2100-kriminalisticka-hronika-sa-divlj",
+     "times": [
+      "21:00"
+     ],
+     "end": null,
+     "section": "СЕРЂО КОРБУЧИ – 100 година од рођења",
+     "label": null,
+     "notes": [],
+     "credits": [],
+     "films": [
+      {
+       "title": "КРИМИНАЛИСТИЧКА ХРОНИКА СА ДИВЉЕГ ЗАПАДА",
+       "original_title": "La banda J. &amp; S. – Cronaca criminale del Far West",
+       "countries": [
+        "ИТА",
+        "ШПА"
+       ],
+       "year": 1966,
+       "kind": null,
+       "cast": "Томас Милијан (Tomas Milian), Тели Савалас (Telly Savalas)",
+       "director": "Серђо Корбучи (Sergio Corbucci)",
+       "credits": [],
+       "extra": [],
+       "imdb": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-25",
+   "notes": [],
+   "slots": [
+    {
+     "id": "2026-12-25-1700-neobuzdane-strasti",
+     "times": [
+      "17:00"
+     ],
+     "end": null,
+     "section": "СЕРЂО КОРБУЧИ – 100 година од рођења",
+     "label": null,
+     "notes": [],
+     "credits": [],
+     "films": [
+      {
+       "title": "НЕОБУЗДАНЕ СТРАСТИ",
+       "original_title": "Tre tigri contro tre tigri",
+       "countries": [
+        "ИТА"
+       ],
+       "year": 1977,
+       "kind": null,
+       "cast": "Ренато Поцето (Renato Pozzetto), Енрико Монтезано (Enrico Montesano)",
+       "director": "Серђо Корбучи (Sergio Corbucci)",
+       "credits": [],
+       "extra": [],
+       "imdb": {
+        "id": "tt0076839",
+        "title": "Tre tigri contro tre tigri",
+        "year": 1977,
+        "poster": "https://m.media-amazon.com/images/M/MV5BMzYxMTVhMjEtZTdjMS00NWIxLThhZmUtZmM4YmI4NDQyNTg0XkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+        "rating": 5.5,
+        "votes": 394
+       }
+      }
+     ]
+    },
+    {
+     "id": "2026-12-25-1900-kad-kum-placa",
+     "times": [
+      "19:00"
+     ],
+     "end": null,
+     "section": "СЕРЂО КОРБУЧИ – 100 година од рођења",
+     "label": null,
+     "notes": [],
+     "credits": [],
+     "films": [
+      {
+       "title": "КАД КУМ ПЛАЋА",
+       "original_title": "La mazzetta",
+       "countries": [
+        "ИТА"
+       ],
+       "year": 1978,
+       "kind": null,
+       "cast": "Нино Манфреди (Nino Manfredi), Мариза Лаурито (Marisa Laurito)",
+       "director": "Серђо Корбучи (Sergio Corbucci)",
+       "credits": [],
+       "extra": [],
+       "imdb": {
+        "id": "tt0077918",
+        "title": "La mazzetta",
+        "year": 1978,
+        "poster": "https://m.media-amazon.com/images/M/MV5BZGU0ZjkzZmItODNmYS00NjVkLTgyNTYtNGRkNjk4YWM2OWY2XkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+        "rating": 6.9,
+        "votes": 232
+       }
+      }
+     ]
+    },
+    {
+     "id": "2026-12-25-2100-otimaci-izgubljenog-blaga",
+     "times": [
+      "21:00"
+     ],
+     "end": null,
+     "section": "СЕРЂО КОРБУЧИ – 100 година од рођења",
+     "label": null,
+     "notes": [],
+     "credits": [],
+     "films": [
+      {
+       "title": "ОТИМАЧИ ИЗГУБЉЕНОГ БЛАГА",
+       "original_title": "Chi trova un amico trova un tesoro",
+       "countries": [
+        "ИТА",
+        "ШПА"
+       ],
+       "year": 1981,
+       "kind": null,
+       "cast": "Теренс Хил (Terence Hill), Бад Спенсер (Bud Spencer)",
+       "director": "Серђо Корбучи (Sergio Corbucci)",
+       "credits": [],
+       "extra": [],
+       "imdb": {
+        "id": "tt0085327",
+        "title": "Who Finds a Friend Finds a Treasure",
+        "year": 1981,
+        "poster": "https://m.media-amazon.com/images/M/MV5BOGE4MmY0MjAtNGI4Yi00ZTQ3LWI5OTgtYTllZTg2YzdhMTYzXkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+        "rating": 7.1,
+        "votes": 14505
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-26",
+   "notes": [],
+   "slots": [
+    {
+     "id": "2026-12-26-1700-29-medjunarodni-festival-podvodn",
+     "times": [
+      "17:00",
+      "19:00"
+     ],
+     "end": null,
+     "section": null,
+     "label": "29. МЕЂУНАРОДНИ ФЕСТИВАЛ ПОДВОДНОГ ФИЛМА",
+     "notes": [],
+     "credits": [],
+     "films": []
+    },
+    {
+     "id": "2026-12-26-2100-montekarlo-raj-za-bogate",
+     "times": [
+      "21:00"
+     ],
+     "end": null,
+     "section": "СЕРЂО КОРБУЧИ – 100 година од рођења",
+     "label": null,
+     "notes": [],
+     "credits": [],
+     "films": [
+      {
+       "title": "МОНТЕКАРЛО, РАЈ ЗА БОГАТЕ",
+       "original_title": "Roba da ricchi",
+       "countries": [
+        "ИТА",
+        "ШПА"
+       ],
+       "year": 1987,
+       "kind": null,
+       "cast": "Лино Банфи (Lino Banfi), Лаура Антонели (Laura Antonelli)",
+       "director": "Серђо Корбучи (Sergio Corbucci)",
+       "credits": [],
+       "extra": [],
+       "imdb": {
+        "id": "tt0093869",
+        "title": "Roba da ricchi",
+        "year": 1987,
+        "poster": "https://m.media-amazon.com/images/M/MV5BZjA4ZWRlNjctOTFhMC00M2YyLWIyZDAtYzQ4MjM3MDM0NzUyXkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+        "rating": 5.0,
+        "votes": 616
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-27",
+   "notes": [],
+   "slots": [
+    {
+     "id": "2026-12-27-1500-polarni-ekspres",
+     "times": [
+      "15:00"
+     ],
+     "end": null,
+     "section": "БЕБИ-БИОСКОП",
+     "label": null,
+     "notes": [],
+     "credits": [],
+     "films": [
+      {
+       "title": "ПОЛАРНИ ЕКСПРЕС",
+       "original_title": "The Polar Express",
+       "countries": [
+        "САД",
+        "АУС"
+       ],
+       "year": 2004,
+       "kind": null,
+       "cast": "Том Хенкс (Tom Hanks), Крис Копола (Chris Coppola)",
+       "director": "Роберт Земекис (Robert Zemeckis)",
+       "credits": [],
+       "extra": [],
+       "imdb": {
+        "id": "tt0338348",
+        "title": "The Polar Express",
+        "year": 2004,
+        "poster": "https://m.media-amazon.com/images/M/MV5BMTM1NTU0NTE4MV5BMl5BanBnXkFtZTcwMTQ0MjEzMw@@._V1_QL75_UX300_.jpg",
+        "rating": 6.6,
+        "votes": 276420
+       }
+      }
+     ]
+    },
+    {
+     "id": "2026-12-27-1700-29-medjunarodni-festival-podvodn",
+     "times": [
+      "17:00",
+      "19:00"
+     ],
+     "end": null,
+     "section": "БЕБИ-БИОСКОП",
+     "label": "29. МЕЂУНАРОДНИ ФЕСТИВАЛ ПОДВОДНОГ ФИЛМА",
+     "notes": [],
+     "credits": [],
+     "films": []
+    },
+    {
+     "id": "2026-12-27-2100-pravilo-igre",
+     "times": [
+      "21:00"
+     ],
+     "end": null,
+     "section": "БЕБИ-БИОСКОП",
+     "label": null,
+     "notes": [],
+     "credits": [],
+     "films": [
+      {
+       "title": "ПРАВИЛО ИГРЕ",
+       "original_title": "La règle du jeu",
+       "countries": [
+        "ФРА"
+       ],
+       "year": 1939,
+       "kind": null,
+       "cast": "Марсел Далио (Marcel Dalio), Нора Грегор (Nora Grégor)",
+       "director": "Жан Реноар (Jean Renoir)",
+       "credits": [],
+       "extra": [],
+       "imdb": {
+        "id": "tt0031885",
+        "title": "The Rules of the Game",
+        "year": 1939,
+        "poster": "https://m.media-amazon.com/images/M/MV5BNzlmNmM0MGMtNzlkYS00OTMzLTgwMTktZTA3ZWMyYWFlYmQ3XkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+        "rating": 7.9,
+        "votes": 33881
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-28",
+   "notes": [],
+   "slots": [
+    {
+     "id": "2026-12-28-1700-secerna-vodica",
+     "times": [
+      "17:00",
+      "19:00"
+     ],
+     "end": null,
+     "section": "А1 КИНОТЕКА",
+     "label": null,
+     "notes": [
+      "Премијера дигитално рестаурисане копије филма",
+      "Бесплатне пројекције"
+     ],
+     "credits": [],
+     "films": [
+      {
+       "title": "ШЕЋЕРНА ВОДИЦА",
+       "original_title": null,
+       "countries": [
+        "ЈУГ"
+       ],
+       "year": 1983,
+       "kind": null,
+       "cast": "Соња Савић, Светислав Гонцић",
+       "director": "Светислав Бата Прелић",
+       "credits": [],
+       "extra": [],
+       "imdb": {
+        "id": "tt0088070",
+        "title": "Secerna vodica",
+        "year": 1983,
+        "poster": "https://m.media-amazon.com/images/M/MV5BZTA2YWEzZDgtMjE5Ny00MjA0LThlZWEtYjlkYzQ2MzBlZGNmXkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+        "rating": 7.0,
+        "votes": 794
+       }
+      }
+     ]
+    },
+    {
+     "id": "2026-12-28-2100-cutanje-je-zlato",
+     "times": [
+      "21:00"
+     ],
+     "end": null,
+     "section": "131 ГОДИНА ОД ПРВЕ ФИЛМСКЕ ПРОЈЕКЦИЈЕ",
+     "label": null,
+     "notes": [],
+     "credits": [],
+     "films": [
+      {
+       "title": "ЋУТАЊЕ ЈЕ ЗЛАТО",
+       "original_title": "Le silence est d'or",
+       "countries": [
+        "ФРА",
+        "САД"
+       ],
+       "year": 1947,
+       "kind": null,
+       "cast": "Морис Шевалије (Maurice Chevalier), Франсоа Перје (François Périer)",
+       "director": "Рене Клер (René Clair)",
+       "credits": [],
+       "extra": [],
+       "imdb": {
+        "id": "tt0039823",
+        "title": "Man About Town",
+        "year": 1947,
+        "poster": "https://m.media-amazon.com/images/M/MV5BMzA1ZjkxOTktN2UwMi00OTQyLTk5NzktMGZkNjdhMjBhMTFlXkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+        "rating": 7.1,
+        "votes": 637
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "notes": [],
+   "slots": [
+    {
+     "id": "2026-12-29-1700-keri",
+     "times": [
+      "17:00"
+     ],
+     "end": null,
+     "section": "50 ГОДИНА ОД ПРЕМИЈЕРЕ",
+     "label": null,
+     "notes": [],
+     "credits": [],
+     "films": [
+      {
+       "title": "КЕРИ",
+       "original_title": "Carrie",
+       "countries": [
+        "САД"
+       ],
+       "year": 1976,
+       "kind": null,
+       "cast": "Сиси Спејсек (Sissy Spacek), Пајпер Лори (Piper Laurie)",
+       "director": "Брајан де Палма (Brian de Palma)",
+       "credits": [],
+       "extra": [],
+       "imdb": {
+        "id": "tt0074285",
+        "title": "Carrie",
+        "year": 1976,
+        "poster": "https://m.media-amazon.com/images/M/MV5BNjMwMDVlZjYtMWRlZS00OTU1LTlmYTQtOGViNTdmYTE0ZjRlXkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+        "rating": 7.4,
+        "votes": 239386
+       }
+      }
+     ]
+    },
+    {
+     "id": "2026-12-29-1900-napad-na-policijsku-stanicu-13",
+     "times": [
+      "19:00"
+     ],
+     "end": null,
+     "section": "50 ГОДИНА ОД ПРЕМИЈЕРЕ",
+     "label": null,
+     "notes": [],
+     "credits": [],
+     "films": [
+      {
+       "title": "НАПАД НА ПОЛИЦИЈСКУ СТАНИЦУ 13",
+       "original_title": "Assault on Precinct 13",
+       "countries": [
+        "САД"
+       ],
+       "year": 1976,
+       "kind": null,
+       "cast": "Остин Стокер (Austin Stoker), Дарвин Џостон (Darwin Joston)",
+       "director": "Џон Карпентер (John Carpenter)",
+       "credits": [],
+       "extra": [],
+       "imdb": {
+        "id": "tt0074156",
+        "title": "Assault on Precinct 13",
+        "year": 1976,
+        "poster": "https://m.media-amazon.com/images/M/MV5BYWVjNzNkMGMtMmYwMi00ZGNlLThkMGMtODZkYWJmYmViNjdkXkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+        "rating": 7.3,
+        "votes": 62414
+       }
+      }
+     ]
+    },
+    {
+     "id": "2026-12-29-2100-covek-koji-je-dosao-na-zemlju",
+     "times": [
+      "21:00"
+     ],
+     "end": null,
+     "section": "50 ГОДИНА ОД ПРЕМИЈЕРЕ",
+     "label": null,
+     "notes": [],
+     "credits": [],
+     "films": [
+      {
+       "title": "ЧОВЕК КОЈИ ЈЕ ДОШАО НА ЗЕМЉУ",
+       "original_title": "The Man Who Fell to Earth",
+       "countries": [
+        "ВБ"
+       ],
+       "year": 1976,
+       "kind": null,
+       "cast": "Дејвид Боуи (David Bowie), Рип Торн (Rip Torn)",
+       "director": "Николас Роуг (Nicolas Roeg)",
+       "credits": [],
+       "extra": [],
+       "imdb": {
+        "id": "tt0074851",
+        "title": "The Man Who Fell to Earth",
+        "year": 1976,
+        "poster": "https://m.media-amazon.com/images/M/MV5BNzNlOTNiNTEtMmU2Zi00Y2M5LWE2OWMtNGRlOWJkNjZmMWExXkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+        "rating": 6.5,
+        "votes": 31863
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "notes": [],
+   "slots": [
+    {
+     "id": "2026-12-30-1700-xx-vek-i",
+     "times": [
+      "17:00"
+     ],
+     "end": null,
+     "section": "50 ГОДИНА ОД ПРЕМИЈЕРЕ",
+     "label": null,
+     "notes": [],
+     "credits": [],
+     "films": [
+      {
+       "title": "XX ВЕК I",
+       "original_title": "Novecento",
+       "countries": [
+        "ИТА",
+        "ФРА"
+       ],
+       "year": 1976,
+       "kind": null,
+       "cast": "Роберт де Ниро (Robert De Niro), Жерар Депардје (Gerard Depardieu)",
+       "director": "Бернардо Бертолучи (Bernardo Bertollucci)",
+       "credits": [],
+       "extra": [],
+       "imdb": {
+        "id": "tt0074084",
+        "title": "1900",
+        "year": 1976,
+        "poster": "https://m.media-amazon.com/images/M/MV5BMDQ5MjE4OTUtMDViMC00MzlhLTlmNzktYWNmODBjMDk3M2Q4XkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+        "rating": 7.6,
+        "votes": 28230
+       }
+      }
+     ]
+    },
+    {
+     "id": "2026-12-30-2000-xx-vek-ii",
+     "times": [
+      "20:00"
+     ],
+     "end": null,
+     "section": "50 ГОДИНА ОД ПРЕМИЈЕРЕ",
+     "label": null,
+     "notes": [],
+     "credits": [],
+     "films": [
+      {
+       "title": "XX ВЕК II",
+       "original_title": "Novecento",
+       "countries": [
+        "ИТА",
+        "ФРА"
+       ],
+       "year": 1976,
+       "kind": null,
+       "cast": "Роберт де Ниро (Robert De Niro), Жерар Депардје (Gerard Depardieu)",
+       "director": "Бернардо Бертолучи (Bernardo Bertollucci)",
+       "credits": [],
+       "extra": [],
+       "imdb": {
+        "id": "tt0074084",
+        "title": "1900",
+        "year": 1976,
+        "poster": "https://m.media-amazon.com/images/M/MV5BMDQ5MjE4OTUtMDViMC00MzlhLTlmNzktYWNmODBjMDk3M2Q4XkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+        "rating": 7.6,
+        "votes": 28230
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "first_date": "2026-12-02",
+ "last_date": "2026-12-30",
+ "id": "2026-12",
+ "source_pdf": "https://www.kinoteka.org.rs/wp-content/uploads/2026/12/KINOTEKA_DECEMBAR_2026_PROGRAM.pdf",
+ "source_page": "https://www.kinoteka.org.rs/repertoar-programi/",
+ "pdf_sha256": "354be275dbaf4feef2e8595267fb63b9fcbd5b0ddf278182401218adca84f61a",
+ "parsed_at": "2026-12-02T02:39:18+00:00"
+}

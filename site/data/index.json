@@ -44,6 +44,15 @@
    "file": "programs/2026-11.json",
    "source_pdf": "https://www.kinoteka.org.rs/wp-content/uploads/2026/11/KINOTEKA_NOVEMBAR_2026_PROGRAM.pdf",
    "parsed_at": "2026-11-12T11:17:49+00:00"
+  },
+  {
+   "id": "2026-12",
+   "title": "ЈУГОСЛОВЕНСКА КИНОТЕКА – ДЕЦЕМБАР 2026.",
+   "first_date": "2026-12-02",
+   "last_date": "2026-12-30",
+   "file": "programs/2026-12.json",
+   "source_pdf": "https://www.kinoteka.org.rs/wp-content/uploads/2026/12/KINOTEKA_DECEMBAR_2026_PROGRAM.pdf",
+   "parsed_at": "2026-12-02T02:39:18+00:00"
   }
  ]
 }

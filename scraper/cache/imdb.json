@@ -143,6 +143,14 @@
   "type": "movie",
   "year": 1966
  },
+ "barbarela|1968": {
+  "checked": "2026-12-02",
+  "id": "tt0062711",
+  "poster": "https://m.media-amazon.com/images/M/MV5BMjExMzcwMjU4OV5BMl5BanBnXkFtZTgwNzYzMjU2MTE@._V1_QL75_UX300_.jpg",
+  "title": "Barbarella",
+  "type": "movie",
+  "year": 1968
+ },
  "baruma|2025": {
   "checked": "2026-10-01",
   "id": null
@@ -179,6 +187,14 @@
   "type": "movie",
   "year": 1986
  },
+ "bili eliot|2000": {
+  "checked": "2026-12-02",
+  "id": "tt0249462",
+  "poster": "https://m.media-amazon.com/images/M/MV5BZThiYjczMmItNjBhZC00NzcwLTkyZjUtZGRiM2FiOGRiNDQ0XkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+  "title": "Billy Elliot",
+  "type": "movie",
+  "year": 2000
+ },
  "bin|1997": {
   "checked": "2026-10-01",
   "id": "tt0118689",
@@ -198,6 +214,14 @@
  "bitka na kosovu|1981": {
   "checked": "2026-10-01",
   "id": null
+ },
+ "bitka za alzir|1966": {
+  "checked": "2026-12-02",
+  "id": "tt0058946",
+  "poster": "https://m.media-amazon.com/images/M/MV5BMTY2Mjk0OGEtYTM3Yy00ZWZiLWFhNjAtNGExMjEzNGVmMDMxXkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+  "title": "The Battle of Algiers",
+  "type": "movie",
+  "year": 1966
  },
  "bo zest|1939": {
   "checked": "2026-10-01",
@@ -247,6 +271,14 @@
   "type": "movie",
   "year": 1976
  },
+ "bracna putovanja|1991": {
+  "checked": "2026-12-02",
+  "id": "tt0346648",
+  "poster": "https://m.media-amazon.com/images/M/MV5BOWM1MDU0YTAtOWE5Ny00MjcwLWFkY2EtMmVkNTQzMGE4NjdjXkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+  "title": "Bracna putovanja",
+  "type": "movie",
+  "year": 1991
+ },
  "briljantin|1978": {
   "checked": "2026-10-01",
   "id": "tt0077631",
@@ -254,6 +286,14 @@
   "title": "Grease",
   "type": "movie",
   "year": 1978
+ },
+ "bunar|2015": {
+  "checked": "2026-12-02",
+  "id": "tt3552960",
+  "poster": "https://m.media-amazon.com/images/M/MV5BMmNhNjFjMmUtZDlhMC00NmQwLWFlYjItZDk2NDZkYzZjMzZjXkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+  "title": "Le puits",
+  "type": "movie",
+  "year": 2015
  },
  "carlston za ognjenku|2008": {
   "checked": "2026-10-01",
@@ -282,6 +322,14 @@
  "covek iz hongkonga|1956": {
   "checked": "2026-10-01",
   "id": null
+ },
+ "covek koji je dosao na zemlju|1976": {
+  "checked": "2026-12-02",
+  "id": "tt0074851",
+  "poster": "https://m.media-amazon.com/images/M/MV5BNzNlOTNiNTEtMmU2Zi00Y2M5LWE2OWMtNGRlOWJkNjZmMWExXkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+  "title": "The Man Who Fell to Earth",
+  "type": "movie",
+  "year": 1976
  },
  "covek koji je prodao svoju kozu|2020": {
   "checked": "2026-10-01",
@@ -330,6 +378,22 @@
   "title": "Stranger Than Paradise",
   "type": "movie",
   "year": 1984
+ },
+ "cutanje je zlato|1947": {
+  "checked": "2026-12-02",
+  "id": "tt0039823",
+  "poster": "https://m.media-amazon.com/images/M/MV5BMzA1ZjkxOTktN2UwMi00OTQyLTk5NzktMGZkNjdhMjBhMTFlXkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+  "title": "Man About Town",
+  "type": "movie",
+  "year": 1947
+ },
+ "cutanje|1963": {
+  "checked": "2026-12-02",
+  "id": "tt0057611",
+  "poster": "https://m.media-amazon.com/images/M/MV5BMThjMDQ2YTMtZjdmNy00NmI2LTliY2EtMTcxM2RjM2JjOGZmXkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+  "title": "The Silence",
+  "type": "movie",
+  "year": 1963
  },
  "cuvari formule|2023": {
   "checked": "2026-10-01",
@@ -419,6 +483,14 @@
   "type": "movie",
   "year": 1963
  },
+ "devicanski izvor|1960": {
+  "checked": "2026-12-02",
+  "id": "tt0053976",
+  "poster": "https://m.media-amazon.com/images/M/MV5BZWM2NzYyOGItZTU1Ni00MWY1LTlkZTMtZmI4MzZlYjdjNzc5XkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+  "title": "The Virgin Spring",
+  "type": "movie",
+  "year": 1960
+ },
  "devojka mado|1976": {
   "checked": "2026-10-01",
   "id": "tt0074840",
@@ -463,6 +535,14 @@
   "type": "movie",
   "year": 1967
  },
+ "diverzanti|1967": {
+  "checked": "2026-12-02",
+  "id": "tt0172329",
+  "poster": "https://m.media-amazon.com/images/M/MV5BOTBiNmQ0ZjAtNWUzNS00NzY4LTk3ZWQtNmM5Yzk0ZGI3NWJiXkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+  "title": "Diverzanti",
+  "type": "movie",
+  "year": 1967
+ },
  "divljaci|2012": {
   "checked": "2026-10-01",
   "id": "tt1615065",
@@ -470,6 +550,14 @@
   "title": "Savages",
   "type": "movie",
   "year": 2012
+ },
+ "divlje jagode|1957": {
+  "checked": "2026-12-02",
+  "id": "tt0050986",
+  "poster": "https://m.media-amazon.com/images/M/MV5BNWNiMjQ1M2YtZjQyMi00MmY5LTk3OGUtZDhiMjUxZmJjODE2XkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+  "title": "Wild Strawberries",
+  "type": "movie",
+  "year": 1957
  },
  "divlji covek|1968": {
   "checked": "2026-10-31",
@@ -494,6 +582,14 @@
   "title": "Divlji",
   "type": "short",
   "year": 2026
+ },
+ "djavolje oko|1960": {
+  "checked": "2026-12-02",
+  "id": "tt0053772",
+  "poster": "https://m.media-amazon.com/images/M/MV5BNDQzYzhkNzEtNGMwZS00YjUyLWE1OTMtMzM3ZjAyODkxMmY5XkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+  "title": "The Devil's Eye",
+  "type": "movie",
+  "year": 1960
  },
  "do kraja dana|2026": {
   "checked": "2026-10-31",
@@ -679,6 +775,14 @@
   "type": "movie",
   "year": 1947
  },
+ "dzo iz havane|1966": {
+  "checked": "2026-12-02",
+  "id": "tt0061587",
+  "poster": "https://m.media-amazon.com/images/M/MV5BOGVmMTgwYjAtMjRkZS00NWJjLTgzOTctOTc1MjIxZTQyNzE5XkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+  "title": "Navajo Joe",
+  "type": "movie",
+  "year": 1966
+ },
  "emanuela|1974": {
   "checked": "2026-10-01",
   "id": "tt0071464",
@@ -703,6 +807,22 @@
   "type": "short",
   "year": 2025
  },
+ "fani i aleksander|1982": {
+  "checked": "2026-12-02",
+  "id": "tt0083922",
+  "poster": "https://m.media-amazon.com/images/M/MV5BNjIwMzRhZWUtOTA0YS00MmFmLWI4ZjgtNjNlZmU3M2Q1Y2NhXkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+  "title": "Fanny and Alexander",
+  "type": "movie",
+  "year": 1982
+ },
+ "farenhajt 451|1966": {
+  "checked": "2026-12-02",
+  "id": "tt0060390",
+  "poster": "https://m.media-amazon.com/images/M/MV5BMDA3ZjIxY2UtMzVmMS00NTkwLTljMzktNzk2ZWMxYzZkNGE3XkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+  "title": "Fahrenheit 451",
+  "type": "movie",
+  "year": 1966
+ },
  "fatalna privlacnost|1987": {
   "checked": "2026-10-01",
   "id": "tt0093010",
@@ -718,6 +838,14 @@
   "title": "Mirage",
   "type": "movie",
   "year": 1965
+ },
+ "felinijev kazanova|1976": {
+  "checked": "2026-12-02",
+  "id": "tt0074291",
+  "poster": "https://m.media-amazon.com/images/M/MV5BMjJjMTQyZGMtNmU1My00MzNjLWExY2ItYmZmN2YzNmJlOTM3XkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+  "title": "Fellini's Casanova",
+  "type": "movie",
+  "year": 1976
  },
  "frankofonija|2026": {
   "checked": "2026-10-01",
@@ -742,6 +870,14 @@
  "glasna tisina mog grada|2026": {
   "checked": "2026-10-01",
   "id": null
+ },
+ "gluva|2025": {
+  "checked": "2026-12-02",
+  "id": "tt26923797",
+  "poster": "https://m.media-amazon.com/images/M/MV5BOGI5OGJkOTAtZDQ5YS00YzQ4LWJiYTUtMTEwOWYzYTMzODA4XkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+  "title": "Deaf",
+  "type": "movie",
+  "year": 2025
  },
  "godina zmaja|1985": {
   "checked": "2026-10-01",
@@ -975,6 +1111,14 @@
   "type": "movie",
   "year": 1974
  },
+ "jesenja sonata|1978": {
+  "checked": "2026-12-02",
+  "id": "tt0077711",
+  "poster": "https://m.media-amazon.com/images/M/MV5BNTg1MzJiNTYtZjcyNS00NDE5LWE0N2ItMGIxM2Y2ZDMyYjJjXkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+  "title": "Autumn Sonata",
+  "type": "movie",
+  "year": 1978
+ },
  "jimmy somerville smalltown boy|": {
   "checked": "2026-10-01",
   "id": null
@@ -1027,6 +1171,14 @@
   "type": "movie",
   "year": 1989
  },
+ "kad kum placa|1978": {
+  "checked": "2026-12-02",
+  "id": "tt0077918",
+  "poster": "https://m.media-amazon.com/images/M/MV5BZGU0ZjkzZmItODNmYS00NjVkLTgyNTYtNGRkNjk4YWM2OWY2XkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+  "title": "La mazzetta",
+  "type": "movie",
+  "year": 1978
+ },
  "kako je ovde tako zeleno|2025": {
   "checked": "2026-10-01",
   "id": "tt29344915",
@@ -1034,6 +1186,14 @@
   "title": "How Come It's All Green Out Here?",
   "type": "movie",
   "year": 2025
+ },
+ "kako sam sistematski unisten od idiota|1983": {
+  "checked": "2026-12-02",
+  "id": "tt0085769",
+  "poster": "https://m.media-amazon.com/images/M/MV5BNmY2NTY5NGYtNzlkNC00ZWVkLWE4YzktNzI3NDIzNzJlYjAzXkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+  "title": "How I Was Systematically Destroyed by an Idiot",
+  "type": "movie",
+  "year": 1983
  },
  "kako se resiti sefa|1980": {
   "checked": "2026-10-01",
@@ -1082,6 +1242,22 @@
   "title": "The Cowboys",
   "type": "movie",
   "year": 1972
+ },
+ "kazi zasto me ostavi|1993": {
+  "checked": "2026-12-02",
+  "id": "tt0180780",
+  "poster": "https://m.media-amazon.com/images/M/MV5BODU5OTVkZTItMzlhNC00MmRkLWFjMWYtZTFjZjM5ZDJlY2U0XkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+  "title": "Say Why Have You Left Me",
+  "type": "movie",
+  "year": 1993
+ },
+ "keri|1976": {
+  "checked": "2026-12-02",
+  "id": "tt0074285",
+  "poster": "https://m.media-amazon.com/images/M/MV5BNjMwMDVlZjYtMWRlZS00OTU1LTlmYTQtOGViNTdmYTE0ZjRlXkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+  "title": "Carrie",
+  "type": "movie",
+  "year": 1976
  },
  "kicma|1975": {
   "checked": "2026-10-01",
@@ -1138,6 +1314,14 @@
   "title": "Who's Singin' Over There?",
   "type": "movie",
   "year": 1980
+ },
+ "kompanjerosi|1970": {
+  "checked": "2026-12-02",
+  "id": "tt0066612",
+  "poster": "https://m.media-amazon.com/images/M/MV5BNWI5MjFkMWYtM2Y5NS00M2RkLTliYzQtMWU5NjdkNDJkMjI5XkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+  "title": "Compañeros",
+  "type": "movie",
+  "year": 1970
  },
  "konacni horizont|1997": {
   "checked": "2026-10-01",
@@ -1214,6 +1398,18 @@
   "title": "The Prince and the Pauper",
   "type": "movie",
   "year": 1937
+ },
+ "krici i saputanja|1972": {
+  "checked": "2026-12-02",
+  "id": "tt0069467",
+  "poster": "https://m.media-amazon.com/images/M/MV5BZGJkMWJiZjYtZTZiMC00MDJmLWIxMDEtZDkxMzYzYTAyODZkXkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+  "title": "Cries & Whispers",
+  "type": "movie",
+  "year": 1972
+ },
+ "kriminalisticka hronika sa divljeg zapada|1966": {
+  "checked": "2026-12-02",
+  "id": null
  },
  "krvavi opijum|1972": {
   "checked": "2026-10-31",
@@ -1354,6 +1550,14 @@
   "title": "Scarface",
   "type": "movie",
   "year": 1983
+ },
+ "licem u lice|1976": {
+  "checked": "2026-12-02",
+  "id": "tt0074147",
+  "poster": "https://m.media-amazon.com/images/M/MV5BNWQ1MzZlYzQtYTJlMy00M2Y5LTgyZDUtMzFmMjhhYzE5ZWMyXkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+  "title": "Face to Face",
+  "type": "movie",
+  "year": 1976
  },
  "lisac|1967": {
   "checked": "2026-10-01",
@@ -1499,6 +1703,14 @@
   "type": "movie",
   "year": 2026
  },
+ "masakr u velikom kanjonu|1964": {
+  "checked": "2026-12-02",
+  "id": "tt0059434",
+  "poster": "https://m.media-amazon.com/images/M/MV5BZjEyMjRjYmMtYzE5Zi00NjViLWE1ZDQtNjU1YTNmZGJjZTFiXkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+  "title": "Massacre at Grand Canyon",
+  "type": "movie",
+  "year": 1964
+ },
  "maska|1994": {
   "checked": "2026-10-01",
   "id": "tt0110475",
@@ -1506,6 +1718,14 @@
   "title": "The Mask",
   "type": "movie",
   "year": 1994
+ },
+ "matador|1986": {
+  "checked": "2026-12-02",
+  "id": "tt0091495",
+  "poster": "https://m.media-amazon.com/images/M/MV5BMmMxNzUyZmUtMDUwZC00MzBhLThjNDktZDNlMThiMDcyNGY4XkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+  "title": "Matador",
+  "type": "movie",
+  "year": 1986
  },
  "mediteraneo|1991": {
   "checked": "2026-10-01",
@@ -1571,6 +1791,14 @@
   "type": "movie",
   "year": 1995
  },
+ "montekarlo raj za bogate|1987": {
+  "checked": "2026-12-02",
+  "id": "tt0093869",
+  "poster": "https://m.media-amazon.com/images/M/MV5BZjA4ZWRlNjctOTFhMC00M2YyLWIyZDAtYzQ4MjM3MDM0NzUyXkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+  "title": "Roba da ricchi",
+  "type": "movie",
+  "year": 1987
+ },
  "morski vukovi|1980": {
   "checked": "2026-10-01",
   "id": "tt0081470",
@@ -1578,6 +1806,14 @@
   "title": "The Sea Wolves",
   "type": "movie",
   "year": 1980
+ },
+ "most|1969": {
+  "checked": "2026-12-02",
+  "id": "tt0074921",
+  "poster": "https://m.media-amazon.com/images/M/MV5BZmUxNjU0MzItMTQ2Ny00MGE0LTlmNzAtNjI0ZWVkYjQ0MmMxXkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+  "title": "Most",
+  "type": "movie",
+  "year": 1969
  },
  "mozda cu jednog dana pitati|": {
   "checked": "2026-10-01",
@@ -1642,6 +1878,14 @@
   "title": "The Best Little Whorehouse in Texas",
   "type": "movie",
   "year": 1982
+ },
+ "napad na policijsku stanicu 13|1976": {
+  "checked": "2026-12-02",
+  "id": "tt0074156",
+  "poster": "https://m.media-amazon.com/images/M/MV5BYWVjNzNkMGMtMmYwMi00ZGNlLThkMGMtODZkYWJmYmViNjdkXkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+  "title": "Assault on Precinct 13",
+  "type": "movie",
+  "year": 1976
  },
  "narod protiv larija flinta|1996": {
   "checked": "2026-10-01",
@@ -1722,6 +1966,14 @@
   "title": "Behind Convent Walls",
   "type": "movie",
   "year": 1978
+ },
+ "neobuzdane strasti|1977": {
+  "checked": "2026-12-02",
+  "id": "tt0076839",
+  "poster": "https://m.media-amazon.com/images/M/MV5BMzYxMTVhMjEtZTdjMS00NWIxLThhZmUtZmM4YmI4NDQyNTg0XkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+  "title": "Tre tigri contro tre tigri",
+  "type": "movie",
+  "year": 1977
  },
  "nepoznata zena|1959": {
   "checked": "2026-10-31",
@@ -1875,6 +2127,14 @@
   "type": "movie",
   "year": 1981
  },
+ "odiseja u svemiru 2001|1968": {
+  "checked": "2026-12-02",
+  "id": "tt0062622",
+  "poster": "https://m.media-amazon.com/images/M/MV5BNjU0NDFkMTQtZWY5OS00MmZhLTg3Y2QtZmJhMzMzMWYyYjc2XkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+  "title": "2001: A Space Odyssey",
+  "type": "movie",
+  "year": 1968
+ },
  "oficir i dzentlmen|1982": {
   "checked": "2026-10-01",
   "id": "tt0084434",
@@ -1882,6 +2142,22 @@
   "title": "An Officer and a Gentleman",
   "type": "movie",
   "year": 1982
+ },
+ "oksigen|1970": {
+  "checked": "2026-12-02",
+  "id": "tt0172934",
+  "poster": "https://m.media-amazon.com/images/M/MV5BMzc0ZDRmNzQtZmQ5Yy00YTU1LTgzZTItNjE5MmVkMWFjYjI0XkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+  "title": "Oxygen",
+  "type": "movie",
+  "year": 1970
+ },
+ "okupacija u 26 slika|1978": {
+  "checked": "2026-12-02",
+  "id": "tt0079659",
+  "poster": "https://m.media-amazon.com/images/M/MV5BNTQ3MDQxNjAtMWE0My00MjEzLTkyMzYtMmM1Y2Q3ZTk1NWJhXkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+  "title": "Occupation in 26 Pictures",
+  "type": "movie",
+  "year": 1978
  },
  "opklada|1971": {
   "checked": "2026-10-01",
@@ -1955,6 +2231,14 @@
   "type": "movie",
   "year": 1985
  },
+ "otimaci izgubljenog blaga|1981": {
+  "checked": "2026-12-02",
+  "id": "tt0085327",
+  "poster": "https://m.media-amazon.com/images/M/MV5BOGE4MmY0MjAtNGI4Yi00ZTQ3LWI5OTgtYTllZTg2YzdhMTYzXkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+  "title": "Who Finds a Friend Finds a Treasure",
+  "type": "movie",
+  "year": 1981
+ },
  "otimaci izgubljenog kovcega|1981": {
   "checked": "2026-10-01",
   "id": "tt0082971",
@@ -2019,6 +2303,14 @@
   "type": "movie",
   "year": 2001
  },
+ "parlog|1974": {
+  "checked": "2026-12-02",
+  "id": "tt0180899",
+  "poster": "https://m.media-amazon.com/images/M/MV5BZjhkOTNlZDctYjczNS00OGU4LTljYTYtNTNhNjA1Y2RhNDVmXkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+  "title": "Parlog",
+  "type": "movie",
+  "year": 1974
+ },
  "parnjaca|1979": {
   "checked": "2026-10-31",
   "id": "tt0160641",
@@ -2071,6 +2363,14 @@
   "type": "movie",
   "year": 2025
  },
+ "persona|1966": {
+  "checked": "2026-12-02",
+  "id": "tt0060827",
+  "poster": "https://m.media-amazon.com/images/M/MV5BYTRhNzkzMDktZDNlNi00MDIwLWFiNjAtNTlmYjZjYWZlMTEzXkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+  "title": "Persona",
+  "type": "movie",
+  "year": 1966
+ },
  "pet lakih komada|1970": {
   "checked": "2026-10-01",
   "id": "tt0065724",
@@ -2078,6 +2378,14 @@
   "title": "Five Easy Pieces",
   "type": "movie",
   "year": 1970
+ },
+ "pet minuta raja|1959": {
+  "checked": "2026-12-02",
+  "id": "tt0053165",
+  "poster": "https://m.media-amazon.com/images/M/MV5BZGYxYTllYzMtODNjNy00NzU3LWE3MWMtZDljYjRjYTViNTE5XkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+  "title": "Five Minutes of Paradise",
+  "type": "movie",
+  "year": 1959
  },
  "plamen i strela|1950": {
   "checked": "2026-10-01",
@@ -2138,6 +2446,22 @@
   "title": "Pohod",
   "type": "movie",
   "year": 1968
+ },
+ "pokretna meta|1967": {
+  "checked": "2026-12-02",
+  "id": "tt0061397",
+  "poster": "https://m.media-amazon.com/images/M/MV5BMDlkNjJhMzQtNDEyYi00ZDgxLWIwYjQtZDI3MTM2NDM0YmM3XkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+  "title": "Death on the Run",
+  "type": "movie",
+  "year": 1967
+ },
+ "polarni ekspres|2004": {
+  "checked": "2026-12-02",
+  "id": "tt0338348",
+  "poster": "https://m.media-amazon.com/images/M/MV5BMTM1NTU0NTE4MV5BMl5BanBnXkFtZTcwMTQ0MjEzMw@@._V1_QL75_UX300_.jpg",
+  "title": "The Polar Express",
+  "type": "movie",
+  "year": 2004
  },
  "policajac sa beverli hilsa|1984": {
   "checked": "2026-10-01",
@@ -2268,6 +2592,14 @@
   "type": "movie",
   "year": 2006
  },
+ "pravilo igre|1939": {
+  "checked": "2026-12-02",
+  "id": "tt0031885",
+  "poster": "https://m.media-amazon.com/images/M/MV5BNzlmNmM0MGMtNzlkYS00OTMzLTgwMTktZTA3ZWMyYWFlYmQ3XkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+  "title": "The Rules of the Game",
+  "type": "movie",
+  "year": 1939
+ },
  "praznik u rimu|1953": {
   "checked": "2026-10-01",
   "id": "tt0046250",
@@ -2315,6 +2647,14 @@
  "preziveti mauthauzen|1975": {
   "checked": "2026-10-01",
   "id": null
+ },
+ "prizori iz bracnog zivota|1974": {
+  "checked": "2026-12-02",
+  "id": "tt6725014",
+  "poster": "https://m.media-amazon.com/images/M/MV5BYThlOTg4MjctMWRlOC00MGVkLWJmMGMtNWRjYWI5ZTg4MWIwXkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+  "title": "Scenes from a Marriage",
+  "type": "movie",
+  "year": 1974
  },
  "proglasenje katalonske republike|1931": {
   "checked": "2026-10-01",
@@ -2444,6 +2784,14 @@
   "type": "movie",
   "year": 2017
  },
+ "revolveras klej|1964": {
+  "checked": "2026-12-02",
+  "id": "tt0058202",
+  "poster": "https://m.media-amazon.com/images/M/MV5BYzU3NDMyMGItNTU5YS00YzhjLTllNjMtNDQ4MmQ4YjMzMjllXkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+  "title": "Minnesota Clay",
+  "type": "movie",
+  "year": 1964
+ },
  "robin hud|1938": {
   "checked": "2026-10-01",
   "id": "tt0029843",
@@ -2483,6 +2831,14 @@
   "title": "Romería",
   "type": "movie",
   "year": 2025
+ },
+ "rondo|1966": {
+  "checked": "2026-12-02",
+  "id": "tt0060912",
+  "poster": "https://m.media-amazon.com/images/M/MV5BODlkOWFjMzItNTZjMS00MDIxLWFiOGItNzkwNmE4ZWM0OGU5XkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+  "title": "Roundabout",
+  "type": "movie",
+  "year": 1966
  },
  "rusi dolaze|1966": {
   "checked": "2026-10-31",
@@ -2548,6 +2904,14 @@
   "type": "tvMiniSeries",
   "year": 2026
  },
+ "secerna vodica|1983": {
+  "checked": "2026-12-02",
+  "id": "tt0088070",
+  "poster": "https://m.media-amazon.com/images/M/MV5BZTA2YWEzZDgtMjE5Ny00MjA0LThlZWEtYjlkYzQ2MzBlZGNmXkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+  "title": "Secerna vodica",
+  "type": "movie",
+  "year": 1983
+ },
  "sedam godina vernosti|1955": {
   "checked": "2026-10-01",
   "id": "tt0048605",
@@ -2555,6 +2919,14 @@
   "title": "The Seven Year Itch",
   "type": "movie",
   "year": 1955
+ },
+ "sedmi pecat|1957": {
+  "checked": "2026-12-02",
+  "id": "tt0050976",
+  "poster": "https://m.media-amazon.com/images/M/MV5BZDlmYTkzOWUtODQ0MS00MmM4LWE3ZjMtYTEwNGUwMmJkYzIxXkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+  "title": "The Seventh Seal",
+  "type": "movie",
+  "year": 1957
  },
  "seljacka buna 1573|1975": {
   "checked": "2026-10-01",
@@ -2595,6 +2967,14 @@
   "title": "Sest dana juna",
   "type": "movie",
   "year": 1985
+ },
+ "sesta brzina|1981": {
+  "checked": "2026-12-02",
+  "id": "tt0180139",
+  "poster": "https://m.media-amazon.com/images/M/MV5BZGMxMjFkZjgtMTQ0NC00MDlhLTgyMTgtNjI2Mjc5YmUzOTlhXkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+  "title": "Sesta brzina",
+  "type": "movie",
+  "year": 1981
  },
  "sever severozapad|1959": {
   "checked": "2026-10-31",
@@ -2668,6 +3048,14 @@
   "type": "movie",
   "year": 1967
  },
+ "slucaj harms|1987": {
+  "checked": "2026-12-02",
+  "id": "tt0140100",
+  "poster": "https://m.media-amazon.com/images/M/MV5BOTdjNGUzODUtNDZlOC00Njk1LTk0NjAtN2I0NTdlMWQwNzU5XkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+  "title": "The Harms Case",
+  "type": "movie",
+  "year": 1987
+ },
  "slucaj paradin|1947": {
   "checked": "2026-10-01",
   "id": "tt0039694",
@@ -2675,6 +3063,14 @@
   "title": "The Paradine Case",
   "type": "movie",
   "year": 1947
+ },
+ "sluzbeni polozaj|1964": {
+  "checked": "2026-12-02",
+  "id": "tt0171753",
+  "poster": "https://m.media-amazon.com/images/M/MV5BMTJhZmU3OWMtYWUzNC00M2FiLTg4NDktZjVlMjM1N2U0OWExXkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+  "title": "Sluzbeni polozaj",
+  "type": "movie",
+  "year": 1964
  },
  "smaragdna suma|1985": {
   "checked": "2026-10-01",
@@ -2732,6 +3128,14 @@
   "type": "movie",
   "year": 1981
  },
+ "solaris|1972": {
+  "checked": "2026-12-02",
+  "id": "tt0069293",
+  "poster": "https://m.media-amazon.com/images/M/MV5BMzE0MWZjZGEtMTBiNC00Mjk4LTkxN2UtNmNhNjdmNzUyYzJhXkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+  "title": "Solaris",
+  "type": "movie",
+  "year": 1972
+ },
  "spasitelj|1998": {
   "checked": "2026-10-01",
   "id": "tt0120070",
@@ -2747,6 +3151,14 @@
   "title": "Special Education",
   "type": "movie",
   "year": 1977
+ },
+ "sramota|1968": {
+  "checked": "2026-12-02",
+  "id": "tt0063611",
+  "poster": "https://m.media-amazon.com/images/M/MV5BY2ZkYTU2YzAtODE0Zi00MjRkLTlhN2MtMDhkMWI4NjllMDgzXkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+  "title": "Shame",
+  "type": "movie",
+  "year": 1968
  },
  "srce kuca dva dva|2026": {
   "checked": "2026-10-01",
@@ -2780,6 +3192,10 @@
   "type": "movie",
   "year": 1962
  },
+ "stevo zigon to je bilo to|1996": {
+  "checked": "2026-12-02",
+  "id": null
+ },
  "stranac|1967": {
   "checked": "2026-10-01",
   "id": "tt0062310",
@@ -2795,6 +3211,14 @@
   "title": "Kwaidan",
   "type": "movie",
   "year": 1964
+ },
+ "strast|1969": {
+  "checked": "2026-12-02",
+  "id": "tt0064793",
+  "poster": "https://m.media-amazon.com/images/M/MV5BMWU1NTI5OTAtZjg4NC00ZDI3LTlmMjAtNWMzY2JlYjJlNDI0XkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+  "title": "The Passion of Anna",
+  "type": "movie",
+  "year": 1969
  },
  "strava u ulici brestova 3 ratnici snova|1987": {
   "checked": "2026-10-01",
@@ -3008,6 +3432,14 @@
   "type": "movie",
   "year": 1966
  },
+ "tragaci|1956": {
+  "checked": "2026-12-02",
+  "id": "tt0049730",
+  "poster": "https://m.media-amazon.com/images/M/MV5BMTQ4YWI0MTItMTE4YS00ZTNjLWE3ZTQtN2E2MTlhYWQxNDNmXkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+  "title": "The Searchers",
+  "type": "movie",
+  "year": 1956
+ },
  "tragovi crne devojke|1972": {
   "checked": "2026-10-01",
   "id": "tt0180258",
@@ -3027,6 +3459,14 @@
  "transfuzija krvi|1938": {
   "checked": "2026-10-01",
   "id": null
+ },
+ "treci covek|1949": {
+  "checked": "2026-12-02",
+  "id": "tt0041959",
+  "poster": "https://m.media-amazon.com/images/M/MV5BNGVjMTMxZTQtMmVlNy00YmI0LWJjMDUtYTgyZWU1Njg5ZGRiXkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+  "title": "The Third Man",
+  "type": "movie",
+  "year": 1949
  },
  "trejnspoting|1996": {
   "checked": "2026-10-01",
@@ -3072,6 +3512,14 @@
   "type": "movie",
   "year": 1976
  },
+ "u stvari ljubav|2003": {
+  "checked": "2026-12-02",
+  "id": "tt0314331",
+  "poster": "https://m.media-amazon.com/images/M/MV5BYWRlZjcwYTgtYWJkOS00MGYwLTk3Y2ItNmU4NTg5Nzg2YTQ2XkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+  "title": "Love Actually",
+  "type": "movie",
+  "year": 2003
+ },
  "u zenitu sunca|1960": {
   "checked": "2026-10-01",
   "id": "tt0054189",
@@ -3087,6 +3535,14 @@
   "title": "Sono stato io!",
   "type": "movie",
   "year": 1973
+ },
+ "ubice|1946": {
+  "checked": "2026-12-02",
+  "id": "tt0038669",
+  "poster": "https://m.media-amazon.com/images/M/MV5BMTIzNzIzMmEtNzFiNi00YTkzLWJlMWQtMGQ1OTFkYmE0YmY3XkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+  "title": "The Killers",
+  "type": "movie",
+  "year": 1946
  },
  "ubiti pticu rugalicu|1962": {
   "checked": "2026-10-01",
@@ -3132,6 +3588,22 @@
   "type": "movie",
   "year": 1979
  },
+ "uvecanje|1966": {
+  "checked": "2026-12-02",
+  "id": "tt0060176",
+  "poster": "https://m.media-amazon.com/images/M/MV5BOGFlNzlhYWMtZmZkZi00YmYyLWJiZjgtNmQ1MzkyOGQ5NDdjXkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+  "title": "Blow-Up",
+  "type": "movie",
+  "year": 1966
+ },
+ "uzaludna pljacka ubistvo|1956": {
+  "checked": "2026-12-02",
+  "id": "tt0049406",
+  "poster": "https://m.media-amazon.com/images/M/MV5BNGNhNTNiZjMtM2U1Yy00MTYwLWJhZGMtM2E1ZWU0NWFlYWMxXkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+  "title": "The Killing",
+  "type": "movie",
+  "year": 1956
+ },
  "uzrok smrti ne pominjati|1968": {
   "checked": "2026-10-01",
   "id": "tt0177326",
@@ -3139,6 +3611,14 @@
   "title": "Do Not Mention the Cause of Death",
   "type": "movie",
   "year": 1968
+ },
+ "valter brani sarajevo|1972": {
+  "checked": "2026-12-02",
+  "id": "tt0069452",
+  "poster": "https://m.media-amazon.com/images/M/MV5BOGY5YmRjOWQtNzZmYS00ODk2LTg1YzMtMTQ5MGRjYjM5MTFmXkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+  "title": "Walter Defends Sarajevo",
+  "type": "movie",
+  "year": 1972
  },
  "veoma daleko|2025": {
   "checked": "2026-10-01",
@@ -3216,6 +3696,14 @@
   "type": "movie",
   "year": 1987
  },
+ "vraticu se|1957": {
+  "checked": "2026-12-02",
+  "id": "tt0180294",
+  "poster": "https://m.media-amazon.com/images/M/MV5BMjZhMjhkOTYtYTZkNS00MWQ4LWE4YzYtZDQ1NDJhZjAwZTkzXkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+  "title": "I'll Be Back",
+  "type": "movie",
+  "year": 1957
+ },
  "vruca sedla|1974": {
   "checked": "2026-10-01",
   "id": "tt0071230",
@@ -3236,6 +3724,22 @@
   "checked": "2026-10-31",
   "id": null
  },
+ "xx vek ii|1976": {
+  "checked": "2026-12-02",
+  "id": "tt0074084",
+  "poster": "https://m.media-amazon.com/images/M/MV5BMDQ5MjE4OTUtMDViMC00MzlhLTlmNzktYWNmODBjMDk3M2Q4XkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+  "title": "1900",
+  "type": "movie",
+  "year": 1976
+ },
+ "xx vek i|1976": {
+  "checked": "2026-12-02",
+  "id": "tt0074084",
+  "poster": "https://m.media-amazon.com/images/M/MV5BMDQ5MjE4OTUtMDViMC00MzlhLTlmNzktYWNmODBjMDk3M2Q4XkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+  "title": "1900",
+  "type": "movie",
+  "year": 1976
+ },
  "za milion godina|2025": {
   "checked": "2026-10-01",
   "id": "tt44982437",
@@ -3243,6 +3747,22 @@
   "title": "Za milion godina",
   "type": "short",
   "year": 2025
+ },
+ "zabana|2012": {
+  "checked": "2026-12-02",
+  "id": "tt2379344",
+  "poster": "https://m.media-amazon.com/images/M/MV5BYjAzY2M1NDMtZWFkNS00MmY5LWFmMDEtMzUwZjkzYzM5YTIzXkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+  "title": "Zabana!",
+  "type": "movie",
+  "year": 2012
+ },
+ "zabranjena zona|1974": {
+  "checked": "2026-12-02",
+  "id": "tt0856287",
+  "poster": "https://m.media-amazon.com/images/M/MV5BM2ZhYjAyMTUtNzAyMi00YzIxLWIyYzUtZTcwODFmMjRjZTg0XkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+  "title": "Zone interdite",
+  "type": "movie",
+  "year": 1974
  },
  "zacaran|1945": {
   "checked": "2026-10-01",
@@ -3283,6 +3803,14 @@
   "title": "Conversation Piece",
   "type": "movie",
   "year": 1974
+ },
+ "zene cekaju|1952": {
+  "checked": "2026-12-02",
+  "id": "tt0044811",
+  "poster": "https://m.media-amazon.com/images/M/MV5BYTEwOGQzZDgtMDM4Ni00YzI0LTk3ZGMtNTkzYTMxNzY4MmE3XkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+  "title": "Secrets of Women",
+  "type": "movie",
+  "year": 1952
  },
  "zgodna zena|1990": {
   "checked": "2026-10-01",
@@ -3331,6 +3859,22 @@
   "title": "Crosswinds",
   "type": "movie",
   "year": 1951
+ },
+ "zmijsko jaje|1977": {
+  "checked": "2026-12-02",
+  "id": "tt0076686",
+  "poster": "https://m.media-amazon.com/images/M/MV5BOGUzMjc5YTUtOWI0NS00Yzg0LTliZjAtNTkwNjQzMDBlMzkxXkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+  "title": "The Serpent's Egg",
+  "type": "movie",
+  "year": 1977
+ },
+ "zvezda je rodjena|1976": {
+  "checked": "2026-12-02",
+  "id": "tt0075265",
+  "poster": "https://m.media-amazon.com/images/M/MV5BYWY4YmE0ODctODFhMy00YzE4LTkyODctZTgzMmVlNmE4NDIzXkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+  "title": "A Star Is Born",
+  "type": "movie",
+  "year": 1976
  },
  "zvezdana kapija|1994": {
   "checked": "2026-10-01",
