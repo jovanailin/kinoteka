@@ -55,6 +55,14 @@
   "type": "movie",
   "year": 2004
  },
+ "alfi|1966": {
+  "checked": "2026-12-04",
+  "id": "tt0060086",
+  "poster": "https://m.media-amazon.com/images/M/MV5BNjI1NGFmODQtNTUyNS00Yzk5LWE1MmMtOWZhODA3ZTY1YzAxXkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+  "title": "Alfie",
+  "type": "movie",
+  "year": 1966
+ },
  "alibi|2016": {
   "checked": "2026-10-01",
   "id": "tt5657028",
@@ -1007,6 +1015,14 @@
   "type": "movie",
   "year": 1988
  },
+ "hana i njene sestre|1986": {
+  "checked": "2026-12-04",
+  "id": "tt0091167",
+  "poster": "https://m.media-amazon.com/images/M/MV5BNTdmOWViYWMtMjVjNC00MDI5LTk3ZmEtM2MxMzFkMzQ5NzNjXkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+  "title": "Hannah and Her Sisters",
+  "type": "movie",
+  "year": 1986
+ },
  "hari poter i kamen mudrosti|2001": {
   "checked": "2026-10-01",
   "id": "tt0241527",
@@ -1410,6 +1426,14 @@
  "kriminalisticka hronika sa divljeg zapada|1966": {
   "checked": "2026-12-02",
   "id": null
+ },
+ "krv i vino|1996": {
+  "checked": "2026-12-04",
+  "id": "tt0115710",
+  "poster": "https://m.media-amazon.com/images/M/MV5BMDE2ZTE1MTctN2Y3Mi00MTgzLThjZmMtZDk4YTkyYmMzMGZjXkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+  "title": "Blood and Wine",
+  "type": "movie",
+  "year": 1996
  },
  "krvavi opijum|1972": {
   "checked": "2026-10-31",
@@ -2423,6 +2447,14 @@
   "type": "movie",
   "year": 2000
  },
+ "pocasni konzul|1983": {
+  "checked": "2026-12-04",
+  "id": "tt0085236",
+  "poster": "https://m.media-amazon.com/images/M/MV5BYzM0M2ZhNDktNzQ1OC00ZDZlLThkMGMtZmZmZjRkNWRhMzNlXkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+  "title": "Beyond the Limit",
+  "type": "movie",
+  "year": 1983
+ },
  "pocetak|2010": {
   "checked": "2026-10-01",
   "id": "tt1375666",
@@ -2644,6 +2676,14 @@
   "type": "movie",
   "year": 2006
  },
+ "prestiz|2006": {
+  "checked": "2026-12-04",
+  "id": "tt0482571",
+  "poster": "https://m.media-amazon.com/images/M/MV5BZWU0NWZhYzMtZmNlYy00MjA1LTgyZWEtYmNjNzdjYmRkOTkzXkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+  "title": "The Prestige",
+  "type": "movie",
+  "year": 2006
+ },
  "preziveti mauthauzen|1975": {
   "checked": "2026-10-01",
   "id": null
@@ -2655,6 +2695,14 @@
   "title": "Scenes from a Marriage",
   "type": "movie",
   "year": 1974
+ },
+ "prljava igra|1968": {
+  "checked": "2026-12-04",
+  "id": "tt0063443",
+  "poster": "https://m.media-amazon.com/images/M/MV5BOGY1M2Q3M2QtZmVmNi00ZWJmLWIyZTAtYTE2YTdhNDBiYjUyXkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+  "title": "Play Dirty",
+  "type": "movie",
+  "year": 1969
  },
  "proglasenje katalonske republike|1931": {
   "checked": "2026-10-01",
