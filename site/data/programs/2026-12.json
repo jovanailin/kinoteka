@@ -635,9 +635,9 @@
      "films": []
     },
     {
-     "id": "2026-12-08-2030-stevo-zigon-to-je-bilo-to",
+     "id": "2026-12-08-2000-stevo-zigon-to-je-bilo-to",
      "times": [
-      "20:30"
+      "20:00"
      ],
      "end": null,
      "section": "СТЕВО ЖИГОН – 100 година од рођења",
@@ -2775,6 +2775,6 @@
  "id": "2026-12",
  "source_pdf": "https://www.kinoteka.org.rs/wp-content/uploads/2026/12/KINOTEKA_DECEMBAR_2026_PROGRAM.pdf",
  "source_page": "https://www.kinoteka.org.rs/repertoar-programi/",
- "pdf_sha256": "8e24dbfc976fa6f3c7fb61a0695761845b8c72d5c1d18f7af3a52da028c326e2",
- "parsed_at": "2026-12-04T14:54:04+00:00"
+ "pdf_sha256": "c1afa6040b161c7ee97cfb3cb9b53667811426da528d6301e86a98f445a9f782",
+ "parsed_at": "2026-12-04T22:31:34+00:00"
 }
