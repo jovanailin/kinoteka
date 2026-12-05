@@ -252,6 +252,7 @@ dialog .close { position: sticky; top: 12px; float: right; margin: 12px 12px 0 0
 .m-head { padding: 22px 24px 6px; }
 .m-when { font: 500 20px/1.2 var(--display); letter-spacing: .02em; text-transform: uppercase; }
 .m-when .time { font-size: 20px; color: var(--accent-text); }
+.m-hall { margin-top: 4px; font-size: 14px; color: var(--muted); }
 .m-sec { margin-top: 8px; display: inline-flex; }
 .m-sec .chip { cursor: default; }
 .m-label { margin: 12px 0 0; font: 500 22px/1.2 var(--display); text-transform: uppercase; }

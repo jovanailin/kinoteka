@@ -29,10 +29,10 @@ STATE_PATH = CACHE / "state.json"
 OVERRIDES_PATH = ROOT / "scraper" / "imdb_overrides.json"
 PAGE_URL = "https://www.kinoteka.org.rs/repertoar-programi/"
 MEDIA_URL = "https://www.kinoteka.org.rs/wp-json/wp/v2/media?mime_type=application/pdf&per_page=20"
-# main program only: other halls (KINOTEKA_UZUN-MIRKOVA_JUN_2025_PROGRAM.pdf) and festivals have their own PDFs
+# main program only: it covers all halls, while KINOTEKA_KOSOVSKA_JUN_2025_PROGRAM.pdf and the like are parts of it
 MONTHLY_PDF_RE = re.compile(r"/kinoteka_(januar|februar|mart|april|maj|jun|jul|leto|avgust|septembar|oktobar|novembar"
                             r"|decembar)_\d{2,4}_program(-\d+)?\.pdf$")
-PARSER_VERSION = 1  # bump to re-parse the current PDF after parser changes
+PARSER_VERSION = 2  # bump to re-parse the current PDF after parser changes
 RATINGS_EVERY_DAYS = 7
 
 http = requests.Session()
@@ -136,7 +136,7 @@ def build_screenings(programs: dict[str, dict]) -> list[dict]:
         for s in day["slots"]:
             out.append({
                 "id": s["id"], "date": d, "times": s["times"], "end": s["end"], "section": s["section"],
-                "label": s["label"],
+                "hall": s.get("hall"), "label": s["label"],
                 "films": [{
                     "title": f["title"], "original_title": f["original_title"], "year": f["year"],
                     "imdb_id": (f.get("imdb") or {}).get("id"), "imdb_title": (f.get("imdb") or {}).get("title"),

@@ -172,6 +172,16 @@ def classify(line: str) -> str:
     return "text"
 
 
+def hall_name(line: str) -> str | None:
+    """"САЛА „МАКАВЕЈЕВ” / УЗУН МИРКОВА 1" or "САЛА У КОСОВСКОЈ 11" (the heading of a hall's program) -> hall."""
+    key = fold(line)
+    if re.fullmatch(r"(sala .*/ )?uzun mirkova 1", key):
+        return "Узун Миркова 1"
+    if re.fullmatch(r"(sala u )?kosovsk(a|oj) 11", key):
+        return "Косовска 11"
+    return None
+
+
 def resolve_date(year: int, month: int, day: int, weekday: int | None, after: date | None, line: str,
                  program: dict) -> date:
     """Build the date; fix obvious typos ("Недеља, 9. 7." between Aug 8 and Aug 10) using the weekday name."""
@@ -213,7 +223,7 @@ def parse_program(lines: list[str], fallback_year: int | None = None) -> dict:
     program = {"title": title, "venue": None, "intro": [], "days": {}, "warnings": []}
     days = program["days"]
     st = {
-        "dates": [], "section": None, "slot": None, "film": None,
+        "dates": [], "section": None, "slot": None, "film": None, "hall": None,
         "phase": None,        # "head" right after a film line (original title may follow), "credits" afterwards
         "last_credit": None,  # (dict, key) of the last credit value, for wrapped credit lines
         "prev": "start",      # kind of the previous non-empty line, or "blank"
@@ -230,8 +240,11 @@ def parse_program(lines: list[str], fallback_year: int | None = None) -> dict:
                 return j
         return None
 
+    def after_title(i: int) -> bool:
+        return next((l for l in reversed(lines[:i]) if l), None) == title
+
     def new_slot(times, end, label=None):
-        slot = {"times": times, "end": end, "section": st["section"], "label": label,
+        slot = {"times": times, "end": end, "section": st["section"], "hall": st["hall"], "label": label,
                 "notes": [], "credits": [], "films": []}
         for d in st["dates"]:
             days[d]["slots"].append(slot)
@@ -308,6 +321,14 @@ def parse_program(lines: list[str], fallback_year: int | None = None) -> dict:
         if is_noise(i):
             i += 1
             continue
+        hall = hall_name(line) if after_title(i) else None
+        if hall:
+            st["hall"] = hall
+            if st["dates"]:  # the next hall's program starts over from the first day
+                st.update(dates=[], section=None, slot=None, film=None, phase=None, last_credit=None, prev="start",
+                          prev_month=None, year=year, last_date=None)
+                i += 1
+                continue
         kind = classify(line)
 
         if kind == "day":
@@ -424,6 +445,8 @@ def parse_program(lines: list[str], fallback_year: int | None = None) -> dict:
                 s_id += "-2"
             seen.add(s_id)
             slots.append({"id": s_id, **s})
+        if len({s["hall"] for s in slots}) > 1:  # each hall comes from its own part of the PDF
+            slots.sort(key=lambda s: s["times"][:1])
         final_days.append({**days[d], "slots": slots})
     program["days"] = final_days
     if final_days:

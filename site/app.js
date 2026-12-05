@@ -5,7 +5,7 @@
 
   const CFG = window.KINOTEKA_CONFIG || {};
   const TZ = "Europe/Belgrade";
-  const VENUE = "Jugoslovenska kinoteka, Uzun Mirkova 1, Beograd";
+  const DEFAULT_HALL = "Узун Миркова 1"; // older programs have no hall per slot
   const MONTHS = ["januar", "februar", "mart", "april", "maj", "jun", "jul", "avgust", "septembar", "oktobar", "novembar", "decembar"];
   const WEEKDAYS = ["ponedeljak", "utorak", "sreda", "četvrtak", "petak", "subota", "nedelja"];
   const WD_SHORT = ["Pon", "Uto", "Sre", "Čet", "Pet", "Sub", "Ned"];
@@ -73,7 +73,7 @@
   const state = {
     index: null, programs: new Map(), months: [], month: null,
     view: store.get("view") || "grid", script: store.get("script") || "lat",
-    query: "", section: null, showPast: false, today: todayISO(),
+    query: "", section: null, showPast: false, showHalls: false, today: todayISO(),
   };
   const $ = (id) => document.getElementById(id);
   let mergedDaysCache = new Map();
@@ -105,6 +105,7 @@
   const thumb = (url, w) => (url ? url.replace(/UX\d+_/, `UX${w}_`) : "");
   const firstPoster = (s) => (s.films.find((f) => f.imdb && f.imdb.poster) || {}).imdb?.poster || "";
   const slotTitle = (s) => (s.films.length === 1 ? s.films[0].title : s.label || (s.films[0] && s.films[0].title) || "");
+  const hallOf = (s) => s.hall || DEFAULT_HALL;
 
   /** Smallest number of typos (extra/missing/wrong letter, swapped neighbours) between q and a part of t
       that starts at the beginning of a word with the same letter as q. Same as fuzzyDistance_ in Code.gs. */
@@ -180,13 +181,14 @@
     const rating = s.films.length === 1 ? ratingBadge(film.imdb) : "";
     const posterHtml = isEvent ? "" : `<img class="poster" alt="" loading="lazy" decoding="async" ${poster ? `src="${esc(thumb(poster, inList ? 160 : 100))}"` : ""} onerror="this.removeAttribute('src')">`;
     const secLine = inList && s.section ? `<div class="sec-name">${esc(tx(s.section))}</div>` : "";
+    const hallLine = state.showHalls ? `<div class="sec-name">${esc(tx(hallOf(s)))}</div>` : "";
     return `<button class="slot${isEvent ? " event" : ""}${hue == null ? " no-sec" : ""}" style="${hue != null ? `--h:${hue}` : ""}"
       data-date="${date}" data-id="${esc(s.id)}" title="${esc(tx(title))}">
       ${posterHtml}
       <div class="slot-body">
         <div class="slot-top">${s.times.length ? `<span class="time">${esc(slotTime(s))}</span>` : ""}${rating}</div>
         <div class="title">${esc(tx(title))}</div>
-        ${sub}${secLine}
+        ${sub}${secLine}${hallLine}
       </div></button>`;
   }
 
@@ -218,6 +220,7 @@
     const dates = monthDates(ym);
     const entries = monthEntries(ym);
     const hues = sectionHues(entries);
+    state.showHalls = new Set(entries.flatMap(({ day }) => day.slots.map(hallOf))).size > 1;
     if (state.section && !hues.has(state.section)) state.section = null;
     renderSections(entries, hues);
 
@@ -330,7 +333,7 @@
     const details = [s.section && latinize(s.section), ...s.films.map((f) => [latinize(f.title), f.original_title, f.year].filter(Boolean).join(" · ")), location.href.split("#")[0]].filter(Boolean).join("\n");
     const p = new URLSearchParams({
       action: "TEMPLATE", text: `Kinoteka: ${title}`, dates: `${d}T${pad(h)}${pad(m)}00/${d}T${pad(endH)}${pad(endM)}00`,
-      ctz: TZ, location: VENUE, details,
+      ctz: TZ, location: `Jugoslovenska kinoteka, ${latinize(hallOf(s))}, Beograd`, details,
     });
     return "https://calendar.google.com/calendar/render?" + p.toString();
   }
@@ -369,6 +372,7 @@
     $("modal-body").innerHTML = `
       <header class="m-head">
         <div class="m-when" id="modal-title">${esc(dayLong(date))}${s.times.length ? ` · <span class="time">${esc(slotTime(s))}</span>` : ""}</div>
+        <div class="m-hall">${esc(tx(hallOf(s)))}</div>
         ${sec}
         ${s.label ? `<h2 class="m-label">${esc(tx(s.label))}</h2>` : ""}
         ${notes}

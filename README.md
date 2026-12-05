@@ -63,7 +63,7 @@ da menjaš) u Google tabeli.
 
 ## Kako radi
 
-- **Parser** (`scraper/kinoteka_pdf.py`) čita PDF red po red: dan („Четвртак, 1. 10.” ili raspon dana),
+- **Parser** (`scraper/kinoteka_pdf.py`) čita PDF red po red: salu (zaglavlje ispod naslova programa), dan („Четвртак, 1. 10.” ili raspon dana),
   ciklus (tekst neposredno iznad termina), termin (`16.00 НАСЛОВ (ЗЕМЉА, ГОДИНА)`), originalni naslov,
   uloge/režija i napomene. Ume da spoji prelomljene redove, blokove kratkih filmova u istom terminu
   i da ispravi očiglednu grešku u datumu pomoću dana u nedelji (npr. „Недеља, 9. 7.” umesto 9. 8.).
