@@ -78,6 +78,21 @@ da menjaš) u Google tabeli.
   1 za nazive od 5–8 slova, 2 za 9–14, 3 za duže („taksita”, „to kill a mokingbird”). Kratki nazivi
   (do 4 slova) moraju biti tačni, a prvo slovo mora da se poklopi – da „Majka” ne bi javila „Hajku”.
   Za svaku projekciju stiže najviše jedan email; prijava važi dok se ne odjaviš.
+- **Odjava**: link iz emaila vodi na sajt (`…/kinoteka/#odjava=<id>`), gde se odjava potvrđuje
+  dugmetom – tako je ne mogu slučajno aktivirati programi koji automatski otvaraju linkove iz emailova.
+
+## Ako obaveštenja idu u spam
+
+Emailovi koje šalje Apps Script sa novog pošiljaoca često prvih puta završe u spamu. Email je zato
+namerno jednostavan: ima i tekstualnu verziju, nema slika sa tuđih servera, a svi linkovi (i odjava)
+vode na sajt. Ipak, Gmail najbrže uči od samog primaoca:
+
+1. Otvori email u folderu **Spam** → **Report not spam** („Nije spam”).
+2. Gmail → ⚙ **See all settings → Filters and Blocked Addresses → Create a new filter** →
+   u polje *From* upiši adresu pošiljaoca → **Create filter** → štikliraj **Never send it to Spam** → **Create filter**.
+   (Isto postiže i dodavanje pošiljaoca u Kontakte.)
+
+Svako ko se prijavi treba to da uradi jednom, u svom sandučetu.
 
 ## Održavanje
 

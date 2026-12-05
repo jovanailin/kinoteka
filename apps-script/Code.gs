@@ -15,7 +15,7 @@ const SITE_URL = "https://jovanailin.github.io/kinoteka/"; // ← adresa sajta (
 
 const SHEET_NAME = "Pretplate";
 const TZ = "Europe/Belgrade";
-const MAX_PER_EMAIL = 30; // najviše aktivnih prijava po adresi
+const MAX_PER_EMAIL = 30; // najviše aktivnih prijava po adresi (osim za adrese iz BEZ_OGRANICENJA, vidi unlimited_)
 const MAX_NEW_PER_DAY = 80; // zaštita dnevne kvote Gmail-a (100 emailova/dan)
 const HEADERS = ["id", "email", "film", "kljuc", "aktivna", "prijavljeno", "obavesteno_o", "poslednje_obavestenje"];
 
@@ -61,26 +61,29 @@ function checkProgram() {
 // ---------------------------------------------------------------- web app
 
 function doPost(e) {
-  rememberUrl_();
   let data;
   try {
     data = JSON.parse((e && e.postData && e.postData.contents) || "{}");
   } catch (err) {
     return json_({ ok: false, error: "Neispravan zahtev." });
   }
-  if (data.action === "subscribe") {
-    try {
-      return json_(subscribe_(data));
-    } catch (err) {
-      console.error(err);
-      return json_({ ok: false, error: "Greška na serveru, pokušajte kasnije." });
+  try {
+    if (data.action === "subscribe") return json_(subscribe_(data));
+    if (data.action === "unsubscribe") {
+      // poziva ga sajt (stranica za odjavu) – link iz emaila vodi na sajt, ne direktno ovde
+      const r = unsubscribe_(String(data.id || ""));
+      return json_(r
+        ? { ok: true, message: `Odjavljeni ste – više nećete dobijati obaveštenja za „${r.film}”.` }
+        : { ok: false, error: "Prijava nije pronađena (možda je već otkazana)." });
     }
+  } catch (err) {
+    console.error(err);
+    return json_({ ok: false, error: "Greška na serveru, pokušajte kasnije." });
   }
   return json_({ ok: false, error: "Nepoznata akcija." });
 }
 
 function doGet(e) {
-  rememberUrl_();
   const p = (e && e.parameter) || {};
   if (p.action === "unsubscribe" && p.id) {
     const row = readRows_(getSheet_()).find((r) => r.id === p.id);
@@ -94,20 +97,36 @@ function doGet(e) {
   return page_("<p>Kinoteka obaveštenja rade ✔</p>");
 }
 
-/** Poziva se iz stranice za odjavu (dugme), da email skeneri ne bi odjavili korisnika samim otvaranjem linka. */
+/** Dugme na staroj stranici za odjavu (linkovi iz prvih emailova vodili su direktno na skriptu). */
 function confirmUnsubscribe(id) {
+  const r = unsubscribe_(id);
+  return r ? `Odjavljeni ste – više nećete dobijati obaveštenja za <b>${esc_(r.film)}</b>.` : "Prijava nije pronađena.";
+}
+
+/** Gasi prijavu (aktivna = FALSE). Vraća red prijave ili null ako ne postoji. */
+function unsubscribe_(id) {
+  if (!id) return null;
   const lock = LockService.getScriptLock();
   lock.waitLock(20000);
   try {
     const sh = getSheet_();
     const r = readRows_(sh).find((x) => x.id === id);
-    if (!r) return "Prijava nije pronađena.";
+    if (!r) return null;
     r.aktivna = false;
     writeRow_(sh, r);
-    return `Odjavljeni ste – više nećete dobijati obaveštenja za <b>${esc_(r.film)}</b>.`;
+    return r;
   } finally {
     lock.releaseLock();
   }
+}
+
+/**
+ * Adrese bez ograničenja broja prijava. Čuvaju se van koda (repozitorijum je javan):
+ * Project Settings → Script Properties → BEZ_OGRANICENJA, više adresa odvojiti zarezom.
+ */
+function unlimited_(email) {
+  const list = PropertiesService.getScriptProperties().getProperty("BEZ_OGRANICENJA") || "";
+  return list.toLowerCase().split(/[\s,;]+/).filter(Boolean).includes(email);
 }
 
 function subscribe_(d) {
@@ -116,7 +135,7 @@ function subscribe_(d) {
   const film = String(d.film || "").trim().replace(/\s+/g, " ").slice(0, 120);
   if (!/^[^\s@<>]+@[^\s@<>]+\.[^\s@<>]{2,}$/.test(email)) return { ok: false, error: "Email adresa nije ispravna." };
   const kljuc = key_(film);
-  if (kljuc.length < 2) return { ok: false, error: "Upišite naziv filma." };
+  if (stripConnectors_(kljuc).length < 2) return { ok: false, error: "Upišite naziv filma." };
 
   const lock = LockService.getScriptLock();
   lock.waitLock(20000);
@@ -127,7 +146,7 @@ function subscribe_(d) {
     if (mine.some((r) => r.kljuc === kljuc)) {
       return { ok: true, message: `Već ste prijavljeni za „${film}”.` };
     }
-    if (mine.length >= MAX_PER_EMAIL) return { ok: false, error: "Dostignut je maksimalan broj prijava za ovu adresu." };
+    if (mine.length >= MAX_PER_EMAIL && !unlimited_(email)) return { ok: false, error: "Dostignut je maksimalan broj prijava za ovu adresu." };
     const today = today_();
     const newToday = rows.filter((r) => r.prijavljeno && Utilities.formatDate(new Date(r.prijavljeno), TZ, "yyyy-MM-dd") === today).length;
     if (newToday >= MAX_NEW_PER_DAY || MailApp.getRemainingDailyQuota() < 5) {
@@ -184,6 +203,15 @@ function filmMatches_(kljuc, f) {
  * 1 greška za nazive od 5–8 slova, 2 za 9–14, 3 za duže; prvo slovo mora da se poklopi.
  */
 function titleMatch_(q, t) {
+  return matchKeys_(q, t) || matchKeys_(stripConnectors_(q), stripConnectors_(t));
+}
+
+/** "fanny and alexander" -> "fanny alexander": "&" već nestaje u key_, pa veznici ne smeju da prave razliku. */
+function stripConnectors_(s) {
+  return s.replace(/(^| )(?:and|i|och|und|et|y|e)(?= |$)/g, " ").replace(/ +/g, " ").trim();
+}
+
+function matchKeys_(q, t) {
   if (!q || !t) return false;
   const padded = " " + t + " ";
   if (padded.indexOf(" " + q + " ") !== -1) return true;
@@ -217,41 +245,54 @@ function fuzzyDistance_(q, t) {
 
 // ---------------------------------------------------------------- email
 
+/**
+ * Jednostavan email koji spam filteri ne smatraju sumnjivim: tekstualna + HTML verzija, bez slika sa
+ * tuđih servera, i svi linkovi vode na sajt (odjava ide preko sajta, ne preko script.google.com).
+ */
 function sendMail_(row, hits, isNew) {
   const site = SITE_URL.replace(/\/?$/, "/");
-  const unsub = webAppUrl_() + "?action=unsubscribe&id=" + encodeURIComponent(row.id);
+  const unsub = site + "#odjava=" + encodeURIComponent(row.id);
   const subject = hits.length
     ? `Kinoteka: „${row.film}” je na repertoaru`
     : `Kinoteka: prijava za „${row.film}”`;
+  const text = [];
   let html = '<div style="font-family:Helvetica,Arial,sans-serif;font-size:15px;line-height:1.5;color:#1c1915;max-width:560px">';
   if (hits.length) {
-    html += `<p>Film koji pratite – <b>${esc_(row.film)}</b> – je na repertoaru Jugoslovenske kinoteke (Uzun Mirkova 1):</p>`;
-    html += '<table cellpadding="0" cellspacing="0" style="border-collapse:collapse;width:100%">';
-    for (const s of hits) html += screeningRow_(s, row.kljuc);
-    html += "</table>";
+    text.push(`Film koji pratite – ${row.film} – je na repertoaru Jugoslovenske kinoteke (Uzun Mirkova 1, Beograd):`, "");
+    html += `<p>Film koji pratite – <b>${esc_(row.film)}</b> – je na repertoaru Jugoslovenske kinoteke (Uzun Mirkova 1, Beograd):</p><ul style="padding-left:20px">`;
+    for (const s of hits) {
+      const r = screeningInfo_(s, row.kljuc);
+      text.push(`* ${r.when}: ${r.title}`, ...r.details.map((d) => `  ${d}`), "");
+      html += `<li style="margin:0 0 12px"><b>${esc_(r.when)}</b><br>${esc_(r.title)}` +
+        r.details.map((d) => `<br><span style="color:#666;font-size:13px">${esc_(d)}</span>`).join("") + "</li>";
+    }
+    html += "</ul>";
   } else if (isNew) {
+    text.push(`Prijavili ste se za obaveštenje o filmu „${row.film}”.`,
+      "Čim se pojavi na repertoaru Jugoslovenske kinoteke, stići će vam email sa terminima.", "");
     html += `<p>Prijavili ste se za obaveštenje o filmu <b>${esc_(row.film)}</b>.</p>
              <p>Čim se pojavi na repertoaru Jugoslovenske kinoteke, stići će vam email sa terminima.</p>`;
   }
-  html += `<p><a href="${site}" style="color:#8c6700">Ceo program u kalendaru →</a></p>
-           <p style="color:#888;font-size:12px;margin-top:24px">Ne želite više obaveštenja za ovaj film?
-           <a href="${unsub}" style="color:#888">Odjavite se</a>.</p></div>`;
-  MailApp.sendEmail({ to: row.email, subject: subject, htmlBody: html, name: "Kinoteka repertoar" });
+  text.push("Ceo program: " + site, "",
+    `Ovaj email ste dobili jer ste se na ${site} prijavili za obaveštenja o filmu „${row.film}”.`,
+    "Odjava: " + unsub);
+  html += `<p><a href="${site}" style="color:#8c6700">Ceo program u kalendaru</a></p>
+           <p style="color:#888;font-size:12px;margin-top:24px">Ovaj email ste dobili jer ste se na
+           <a href="${site}" style="color:#888">${site}</a> prijavili za obaveštenja o filmu „${esc_(row.film)}”.
+           <a href="${unsub}" style="color:#888">Odjava</a></p></div>`;
+  MailApp.sendEmail({ to: row.email, subject: subject, body: text.join("\n"), htmlBody: html, name: "Kinoteka repertoar" });
 }
 
-function screeningRow_(s, kljuc) {
+/** Termin za email: kada, koji film i par detalja (originalni naslov, godina, IMDb ocena, ciklus). */
+function screeningInfo_(s, kljuc) {
   const film = s.films.find((f) => filmMatches_(kljuc, f)) || s.films[0];
   const when = longDate_(s.date) + (s.times.length ? " u " + s.times.join(" i ") + (s.end ? "–" + s.end : "") : "");
-  const poster = film.poster ? film.poster.replace(/UX\d+_/, "UX120_") : "";
   const meta = [film.original_title, film.year, film.rating ? "IMDb " + film.rating.toFixed(1) : ""].filter(Boolean).join(" · ");
-  return `<tr>
-    <td style="padding:10px 12px 10px 0;vertical-align:top;width:60px">${poster ? `<img src="${poster}" width="60" style="border-radius:4px;display:block" alt="">` : ""}</td>
-    <td style="padding:10px 0;vertical-align:top;border-bottom:1px solid #eee">
-      <div style="font-weight:bold">${esc_(when)}</div>
-      <div>${esc_(latinize_(film.title))}${s.label ? " – " + esc_(latinize_(s.label)) : ""}</div>
-      ${meta ? `<div style="color:#666;font-size:13px">${esc_(meta)}</div>` : ""}
-      ${s.section ? `<div style="color:#666;font-size:13px">${esc_(latinize_(s.section))}</div>` : ""}
-    </td></tr>`;
+  return {
+    when: when,
+    title: latinize_(film.title) + (s.label ? " – " + latinize_(s.label) : ""),
+    details: [meta, s.section ? latinize_(s.section) : ""].filter(Boolean),
+  };
 }
 
 // ---------------------------------------------------------------- sheet helpers
@@ -291,17 +332,6 @@ function parseIds_(s) {
 }
 
 // ---------------------------------------------------------------- misc helpers
-
-function rememberUrl_() {
-  try {
-    const url = ScriptApp.getService().getUrl();
-    if (url && /\/exec$/.test(url)) PropertiesService.getScriptProperties().setProperty("WEB_APP_URL", url);
-  } catch (e) { /* ignore */ }
-}
-
-function webAppUrl_() {
-  return PropertiesService.getScriptProperties().getProperty("WEB_APP_URL") || ScriptApp.getService().getUrl();
-}
 
 function json_(obj) {
   return ContentService.createTextOutput(JSON.stringify(obj)).setMimeType(ContentService.MimeType.JSON);

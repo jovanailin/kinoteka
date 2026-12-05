@@ -130,6 +130,13 @@
 
   /** Whole words, a word beginning (4+ letters), or a few typos: 1 for 5–8 letters, 2 for 9–14, 3 for longer. */
   function titleMatch(q, t) {
+    return matchKeys(q, t) || matchKeys(stripConnectors(q), stripConnectors(t));
+  }
+
+  /** "fanny and alexander" -> "fanny alexander": "&" is already dropped by key(), so connectors must not count. */
+  const stripConnectors = (s) => s.replace(/(^| )(?:and|i|och|und|et|y|e)(?= |$)/g, " ").replace(/ +/g, " ").trim();
+
+  function matchKeys(q, t) {
     if (!q || !t) return false;
     const padded = " " + t + " ";
     if (padded.includes(" " + q + " ")) return true;
@@ -394,6 +401,50 @@
     return { month: /^\d{4}-\d{2}$/.test(month) ? month : null, id: id || null, date: id ? id.slice(0, 10) : null };
   }
 
+  // ---------- unsubscribe: links in e-mails point here (#odjava=<id>), not to script.google.com ----------
+  const unsubscribeId = () => (location.hash.match(/^#odjava=([\w-]+)/) || [])[1];
+
+  function showUnsubscribe(id) {
+    $("modal-body").innerHTML = `
+      <header class="m-head">
+        <div class="m-when" id="modal-title">Odjava sa obaveštenja</div>
+        <p>Da li želite da više ne dobijate obaveštenja za ovu prijavu?</p>
+        <p class="notify-msg" id="unsub-msg" role="status" aria-live="polite"></p>
+      </header>
+      <footer class="m-actions">
+        <button class="btn primary" id="unsub-yes">Da, odjavi me</button>
+        <button class="btn ghost" id="unsub-no">Odustani</button>
+      </footer>`;
+    const dlg = $("modal");
+    if (!dlg.open) dlg.showModal();
+    $("unsub-no").onclick = () => dlg.close();
+    $("unsub-yes").onclick = async (e) => {
+      const btn = e.currentTarget;
+      const msg = $("unsub-msg");
+      btn.disabled = true;
+      msg.className = "notify-msg";
+      msg.textContent = "Šaljem…";
+      try {
+        if (!CFG.notifyUrl) throw new Error("obaveštenja nisu podešena.");
+        const r = await fetch(CFG.notifyUrl, {
+          method: "POST",
+          headers: { "Content-Type": "text/plain;charset=utf-8" },
+          body: JSON.stringify({ action: "unsubscribe", id }),
+        });
+        const data = await r.json();
+        if (!data.ok) throw new Error(data.error || "Greška");
+        msg.classList.add("ok");
+        msg.textContent = data.message;
+        btn.remove();
+        $("unsub-no").textContent = "Zatvori";
+      } catch (err) {
+        msg.classList.add("err");
+        msg.textContent = "Odjava nije uspela: " + (err && err.message ? err.message : "pokušajte ponovo.");
+        btn.disabled = false;
+      }
+    };
+  }
+
   // ---------- notifications ----------
   function upcomingMatches(film) {
     const q = key(film);
@@ -513,6 +564,7 @@
     $("notify-form").addEventListener("submit", onSubscribe);
     narrow.addEventListener("change", render);
     window.addEventListener("hashchange", async () => {
+      if (unsubscribeId()) return showUnsubscribe(unsubscribeId());
       const h = parseHash();
       if (h.month && h.month !== state.month) await goto(h.month, false);
       if (h.id) openSlot(h.date, h.id);
@@ -537,8 +589,10 @@
     const cutoff = new Date(Date.now() - 40 * 864e5).toISOString().slice(0, 10);
     await ensurePrograms(state.index.programs.filter((p) => p.last_date >= cutoff));
     const h = parseHash();
-    await goto(initialMonth(), !h.id);
-    if (h.id && h.month === state.month) openSlot(h.date, h.id);
+    const unsubId = unsubscribeId(); // read before goto() rewrites the hash
+    await goto(initialMonth(), !h.id && !unsubId);
+    if (unsubId) showUnsubscribe(unsubId);
+    else if (h.id && h.month === state.month) openSlot(h.date, h.id);
   }
 
   init();
