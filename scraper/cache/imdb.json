@@ -319,6 +319,14 @@
   "type": "movie",
   "year": 1976
  },
+ "corsokak|1966": {
+  "checked": "2026-12-17",
+  "id": "tt0060268",
+  "poster": "https://m.media-amazon.com/images/M/MV5BNGFiYTVhMDItZWZhMi00NmY4LWE2YjEtYzU4NmVjZDRhMDA1XkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+  "title": "Cul-de-sac",
+  "type": "movie",
+  "year": 1966
+ },
  "covek coveku|1970": {
   "checked": "2026-10-01",
   "id": "tt0238279",
@@ -814,6 +822,14 @@
   "title": "Eufemia",
   "type": "short",
   "year": 2025
+ },
+ "evita|1996": {
+  "checked": "2026-12-17",
+  "id": "tt0116250",
+  "poster": "https://m.media-amazon.com/images/M/MV5BODNjMWViYzUtMzk4ZC00NjU4LTlmNjItNzc1ZjRiZGE3Y2E1XkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+  "title": "Evita",
+  "type": "movie",
+  "year": 1996
  },
  "fani i aleksander|1982": {
   "checked": "2026-12-02",
@@ -1424,7 +1440,7 @@
   "year": 1972
  },
  "kriminalisticka hronika sa divljeg zapada|1966": {
-  "checked": "2026-12-02",
+  "checked": "2026-12-17",
   "id": null
  },
  "krv i vino|1996": {
@@ -3241,7 +3257,7 @@
   "year": 1962
  },
  "stevo zigon to je bilo to|1996": {
-  "checked": "2026-12-02",
+  "checked": "2026-12-17",
   "id": null
  },
  "stranac|1967": {
