@@ -1,0 +1,2834 @@
+{
+ "title": "ЈУГОСЛОВЕНСКА КИНОТЕКА – ЈАНУАР 2027.",
+ "venue": "УЗУН МИРКОВА 1",
+ "intro": [],
+ "days": [
+  {
+   "date": "2027-01-01",
+   "notes": [
+    "Слободни дани"
+   ],
+   "slots": []
+  },
+  {
+   "date": "2027-01-02",
+   "notes": [
+    "Слободни дани"
+   ],
+   "slots": []
+  },
+  {
+   "date": "2027-01-03",
+   "notes": [
+    "Слободни дани"
+   ],
+   "slots": []
+  },
+  {
+   "date": "2027-01-04",
+   "notes": [],
+   "slots": [
+    {
+     "id": "2027-01-04-1700-parlog",
+     "times": [
+      "17:00"
+     ],
+     "end": null,
+     "section": "СТЕВО ЖИГОН – 100 година од рођења",
+     "hall": "Узун Миркова 1",
+     "label": null,
+     "notes": [],
+     "credits": [],
+     "films": [
+      {
+       "title": "ПАРЛОГ",
+       "original_title": null,
+       "countries": [
+        "ЈУГ"
+       ],
+       "year": 1974,
+       "kind": null,
+       "cast": "Стево Жигон, Берталан Шолти (Bertalan Solti)",
+       "director": "Карољ Вичек",
+       "credits": [],
+       "extra": [],
+       "imdb": {
+        "id": "tt0180899",
+        "title": "Parlog",
+        "year": 1974,
+        "poster": "https://m.media-amazon.com/images/M/MV5BZjhkOTNlZDctYjczNS00OGU4LTljYTYtNTNhNjA1Y2RhNDVmXkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+        "rating": 5.4,
+        "votes": 14
+       }
+      }
+     ]
+    },
+    {
+     "id": "2027-01-04-1900-okupacija-u-26-slika",
+     "times": [
+      "19:00"
+     ],
+     "end": null,
+     "section": "СТЕВО ЖИГОН – 100 година од рођења",
+     "hall": "Узун Миркова 1",
+     "label": null,
+     "notes": [],
+     "credits": [],
+     "films": [
+      {
+       "title": "ОКУПАЦИЈА У 26 СЛИКА",
+       "original_title": null,
+       "countries": [
+        "ЈУГ"
+       ],
+       "year": 1978,
+       "kind": null,
+       "cast": "Франо Ласић, Стево Жигон",
+       "director": "Лордан Зафрановић",
+       "credits": [],
+       "extra": [],
+       "imdb": {
+        "id": "tt0079659",
+        "title": "Occupation in 26 Pictures",
+        "year": 1978,
+        "poster": "https://m.media-amazon.com/images/M/MV5BNTQ3MDQxNjAtMWE0My00MjEzLTkyMzYtMmM1Y2Q3ZTk1NWJhXkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+        "rating": 7.5,
+        "votes": 1234
+       }
+      }
+     ]
+    },
+    {
+     "id": "2027-01-04-2100-povratak-otpisanih",
+     "times": [
+      "21:00"
+     ],
+     "end": null,
+     "section": "СТЕВО ЖИГОН – 100 година од рођења",
+     "hall": "Узун Миркова 1",
+     "label": null,
+     "notes": [],
+     "credits": [],
+     "films": [
+      {
+       "title": "ПОВРАТАК ОТПИСАНИХ",
+       "original_title": null,
+       "countries": [
+        "ЈУГ"
+       ],
+       "year": 1976,
+       "kind": null,
+       "cast": "Павле Вуисић, Стево Жигон",
+       "director": "Александар Ђорђевић",
+       "credits": [],
+       "extra": [],
+       "imdb": {
+        "id": "tt0075094",
+        "title": "The Written Off Return",
+        "year": 1976,
+        "poster": "https://m.media-amazon.com/images/M/MV5BN2MxMzhiNzUtYmIwMS00MzJlLWFiZmMtMGZmMGM3ZWIxYTY2XkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+        "rating": 8.1,
+        "votes": 1306
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2027-01-05",
+   "notes": [],
+   "slots": [
+    {
+     "id": "2027-01-05-1700-sesta-brzina",
+     "times": [
+      "17:00"
+     ],
+     "end": null,
+     "section": "СТЕВО ЖИГОН – 100 година од рођења",
+     "hall": "Узун Миркова 1",
+     "label": null,
+     "notes": [],
+     "credits": [],
+     "films": [
+      {
+       "title": "ШЕСТА БРЗИНА",
+       "original_title": null,
+       "countries": [
+        "ЈУГ"
+       ],
+       "year": 1981,
+       "kind": null,
+       "cast": "Зоран Радмиловић, Стево Жигон",
+       "director": "Здравко Шотра",
+       "credits": [],
+       "extra": [],
+       "imdb": {
+        "id": "tt0180139",
+        "title": "Sesta brzina",
+        "year": 1981,
+        "poster": "https://m.media-amazon.com/images/M/MV5BZGMxMjFkZjgtMTQ0NC00MDlhLTgyMTgtNjI2Mjc5YmUzOTlhXkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+        "rating": 8.0,
+        "votes": 819
+       }
+      }
+     ]
+    },
+    {
+     "id": "2027-01-05-1900-kako-sam-sistematski-unisten-od",
+     "times": [
+      "19:00"
+     ],
+     "end": null,
+     "section": "СТЕВО ЖИГОН – 100 година од рођења",
+     "hall": "Узун Миркова 1",
+     "label": null,
+     "notes": [],
+     "credits": [],
+     "films": [
+      {
+       "title": "КАКО САМ СИСТЕМАТСКИ УНИШТЕН ОД ИДИОТА",
+       "original_title": null,
+       "countries": [
+        "ЈУГ"
+       ],
+       "year": 1983,
+       "kind": null,
+       "cast": "Данило Бата Стојковић, Стево Жигон",
+       "director": "Слободан Шијан",
+       "credits": [],
+       "extra": [],
+       "imdb": {
+        "id": "tt0085769",
+        "title": "How I Was Systematically Destroyed by an Idiot",
+        "year": 1983,
+        "poster": "https://m.media-amazon.com/images/M/MV5BNmY2NTY5NGYtNzlkNC00ZWVkLWE4YzktNzI3NDIzNzJlYjAzXkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+        "rating": 7.4,
+        "votes": 1228
+       }
+      }
+     ]
+    },
+    {
+     "id": "2027-01-05-2100-slucaj-harms",
+     "times": [
+      "21:00"
+     ],
+     "end": null,
+     "section": "СТЕВО ЖИГОН – 100 година од рођења",
+     "hall": "Узун Миркова 1",
+     "label": null,
+     "notes": [],
+     "credits": [],
+     "films": [
+      {
+       "title": "СЛУЧАЈ ХАРМС",
+       "original_title": null,
+       "countries": [
+        "ЈУГ"
+       ],
+       "year": 1987,
+       "kind": null,
+       "cast": "Франо Ласић, Стево Жигон",
+       "director": "Слободан Д. Пешић",
+       "credits": [],
+       "extra": [],
+       "imdb": {
+        "id": "tt0140100",
+        "title": "The Harms Case",
+        "year": 1987,
+        "poster": "https://m.media-amazon.com/images/M/MV5BOTdjNGUzODUtNDZlOC00Njk1LTk0NjAtN2I0NTdlMWQwNzU5XkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+        "rating": 6.7,
+        "votes": 156
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2027-01-06",
+   "notes": [
+    "Слободни дани"
+   ],
+   "slots": []
+  },
+  {
+   "date": "2027-01-07",
+   "notes": [
+    "Слободни дани"
+   ],
+   "slots": []
+  },
+  {
+   "date": "2027-01-08",
+   "notes": [],
+   "slots": [
+    {
+     "id": "2027-01-08-1700-ostrva",
+     "times": [
+      "17:00"
+     ],
+     "end": null,
+     "section": "Сећање на: ЕЛКЕ ЗОМЕР",
+     "hall": "Узун Миркова 1",
+     "label": null,
+     "notes": [],
+     "credits": [],
+     "films": [
+      {
+       "title": "ОСТРВА",
+       "original_title": "Verführung am Meer",
+       "countries": [
+        "СРН",
+        "ЈУГ"
+       ],
+       "year": 1963,
+       "kind": null,
+       "cast": "Елке Зомер (Elke Sommer), Петер ван Ајк (Peter van Eyck)",
+       "director": "Јован Живановић",
+       "credits": [],
+       "extra": [],
+       "imdb": {
+        "id": "tt0057644",
+        "title": "Seduction by the Sea",
+        "year": 1963,
+        "poster": "https://m.media-amazon.com/images/M/MV5BM2E0NGE0M2QtMWMxMi00YjUzLWJmOTYtYmIyODJkODEwN2EyXkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+        "rating": 5.9,
+        "votes": 82
+       }
+      }
+     ]
+    },
+    {
+     "id": "2027-01-08-1900-pucanj-u-tami",
+     "times": [
+      "19:00"
+     ],
+     "end": null,
+     "section": "Сећање на: ЕЛКЕ ЗОМЕР",
+     "hall": "Узун Миркова 1",
+     "label": null,
+     "notes": [],
+     "credits": [],
+     "films": [
+      {
+       "title": "ПУЦАЊ У ТАМИ",
+       "original_title": "A Shot in the Dark",
+       "countries": [
+        "ВБ",
+        "САД"
+       ],
+       "year": 1964,
+       "kind": null,
+       "cast": "Питер Селерс (Peter Sellers), Елке Зомер (Elke Sommer)",
+       "director": "Блејк Едвардс (Blake Edwards)",
+       "credits": [],
+       "extra": [],
+       "imdb": {
+        "id": "tt0058586",
+        "title": "A Shot in the Dark",
+        "year": 1964,
+        "poster": "https://m.media-amazon.com/images/M/MV5BNDE5Njk1NDQ5MF5BMl5BanBnXkFtZTcwNjAyMTMyNA@@._V1_QL75_UX300_.jpg",
+        "rating": 7.3,
+        "votes": 34836
+       }
+      }
+     ]
+    },
+    {
+     "id": "2027-01-08-2100-zvezdane-staze-prvi-kontakt",
+     "times": [
+      "21:00"
+     ],
+     "end": null,
+     "section": "Сећање на: ПАТРИК СТЈУАРТ",
+     "hall": "Узун Миркова 1",
+     "label": null,
+     "notes": [],
+     "credits": [],
+     "films": [
+      {
+       "title": "ЗВЕЗДАНЕ СТАЗЕ: ПРВИ КОНТАКТ",
+       "original_title": "Star Trek: First Contact",
+       "countries": [
+        "САД"
+       ],
+       "year": 1996,
+       "kind": null,
+       "cast": "Патрик Стјуарт (Patrick Stewart), Џонатан Фрејкс (Jonathan Frakes)",
+       "director": "Џонатан Фрејкс (Jonathan Frakes)",
+       "credits": [],
+       "extra": [],
+       "imdb": {
+        "id": "tt0117731",
+        "title": "Star Trek: First Contact",
+        "year": 1996,
+        "poster": "https://m.media-amazon.com/images/M/MV5BZjc0OWE1NDMtNjRmMi00ZDc2LWI2ZmQtNzEwNWU4Nzg4NDA5XkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+        "rating": 7.6,
+        "votes": 140165
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2027-01-09",
+   "notes": [],
+   "slots": [
+    {
+     "id": "2027-01-09-1700-zavodnice",
+     "times": [
+      "17:00"
+     ],
+     "end": null,
+     "section": "Сећање на: ЕЛКЕ ЗОМЕР",
+     "hall": "Узун Миркова 1",
+     "label": null,
+     "notes": [],
+     "credits": [],
+     "films": [
+      {
+       "title": "ЗАВОДНИЦЕ",
+       "original_title": "Le bambole",
+       "countries": [
+        "ИТА",
+        "ФРА"
+       ],
+       "year": 1965,
+       "kind": null,
+       "cast": "Елке Зомер (Elke Sommer), Ђина Лолобриђида (Gina Lollobrigida)",
+       "director": "Мауро Болоњини (Mauro Bolognini), Луиђи Коменчини (Luigi Comencini), Дино Ризи (Dino Risi)",
+       "credits": [],
+       "extra": [],
+       "imdb": null
+      }
+     ]
+    },
+    {
+     "id": "2027-01-09-1900-mat-helm-sredjuje-racune",
+     "times": [
+      "19:00"
+     ],
+     "end": null,
+     "section": "Сећање на: ЕЛКЕ ЗОМЕР",
+     "hall": "Узун Миркова 1",
+     "label": null,
+     "notes": [],
+     "credits": [],
+     "films": [
+      {
+       "title": "МАТ ХЕЛМ СРЕЂУЈЕ РАЧУНЕ",
+       "original_title": "The Wrecking Crew",
+       "countries": [
+        "САД"
+       ],
+       "year": 1968,
+       "kind": null,
+       "cast": "Елке Зомер (Elke Sommer), Дин Мартин (Dean Martin)",
+       "director": "Фил Карлсон (Phil Karlson)",
+       "credits": [],
+       "extra": [],
+       "imdb": {
+        "id": "tt0065225",
+        "title": "The Wrecking Crew",
+        "year": 1968,
+        "poster": "https://m.media-amazon.com/images/M/MV5BNDgyNWI5NTYtZmM3MS00NTg0LTk1NDktNjQxYWM3ZmY5NzRlXkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+        "rating": 5.5,
+        "votes": 4338
+       }
+      }
+     ]
+    },
+    {
+     "id": "2027-01-09-2100-iks-men",
+     "times": [
+      "21:00"
+     ],
+     "end": null,
+     "section": "Сећање на: ПАТРИК СТЈУАРТ",
+     "hall": "Узун Миркова 1",
+     "label": null,
+     "notes": [],
+     "credits": [],
+     "films": [
+      {
+       "title": "ИКС-МЕН",
+       "original_title": "X-Men",
+       "countries": [
+        "САД"
+       ],
+       "year": 2000,
+       "kind": null,
+       "cast": "Патрик Стјуарт (Patrick Stewart), Хју Џекман (Hugh Jackman)",
+       "director": "Брајан Сингер (Bryan Singer)",
+       "credits": [],
+       "extra": [],
+       "imdb": {
+        "id": "tt0120903",
+        "title": "X-Men",
+        "year": 2000,
+        "poster": "https://m.media-amazon.com/images/M/MV5BNzNjZjQwOTAtNWQ3NC00MmJlLThlZDEtZmUyMWQ3NmE4Y2Y5XkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+        "rating": 7.3,
+        "votes": 719169
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2027-01-10",
+   "notes": [],
+   "slots": [
+    {
+     "id": "2027-01-10-1700-alfi",
+     "times": [
+      "17:00"
+     ],
+     "end": null,
+     "section": "Сећање на: МАЈКЛ КЕЈН",
+     "hall": "Узун Миркова 1",
+     "label": null,
+     "notes": [],
+     "credits": [],
+     "films": [
+      {
+       "title": "АЛФИ",
+       "original_title": "Alfie",
+       "countries": [
+        "ВБ"
+       ],
+       "year": 1966,
+       "kind": null,
+       "cast": "Мајкл Кејн (Michael Caine), Шели Винтерс (Shelley Winters)",
+       "director": "Луис Гилберт (Lewis Gilbert)",
+       "credits": [],
+       "extra": [],
+       "imdb": {
+        "id": "tt0060086",
+        "title": "Alfie",
+        "year": 1966,
+        "poster": "https://m.media-amazon.com/images/M/MV5BNjI1NGFmODQtNTUyNS00Yzk5LWE1MmMtOWZhODA3ZTY1YzAxXkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+        "rating": 7.0,
+        "votes": 17535
+       }
+      }
+     ]
+    },
+    {
+     "id": "2027-01-10-1900-prljava-igra",
+     "times": [
+      "19:00"
+     ],
+     "end": null,
+     "section": "Сећање на: МАЈКЛ КЕЈН",
+     "hall": "Узун Миркова 1",
+     "label": null,
+     "notes": [],
+     "credits": [],
+     "films": [
+      {
+       "title": "ПРЉАВА ИГРА",
+       "original_title": "Play Dirty",
+       "countries": [
+        "ВБ"
+       ],
+       "year": 1968,
+       "kind": null,
+       "cast": "Мајкл Кејн (Michael Caine), Најџел Давенпорт (Nigel Davenport)",
+       "director": "Андре де Тот (Andre De Toth)",
+       "credits": [],
+       "extra": [],
+       "imdb": {
+        "id": "tt0063443",
+        "title": "Play Dirty",
+        "year": 1969,
+        "poster": "https://m.media-amazon.com/images/M/MV5BOGY1M2Q3M2QtZmVmNi00ZWJmLWIyZTAtYTE2YTdhNDBiYjUyXkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+        "rating": 6.8,
+        "votes": 4354
+       }
+      }
+     ]
+    },
+    {
+     "id": "2027-01-10-2100-marketa-lazarova",
+     "times": [
+      "21:00"
+     ],
+     "end": null,
+     "section": "ЗАМРЗНУТИ КАДАР",
+     "hall": "Узун Миркова 1",
+     "label": null,
+     "notes": [],
+     "credits": [],
+     "films": [
+      {
+       "title": "МАРКЕТА ЛАЗАРОВА",
+       "original_title": "Marketa Lazarová",
+       "countries": [
+        "ЧССР"
+       ],
+       "year": 1967,
+       "kind": null,
+       "cast": "Магда Вашарјова (Magda Vášáryová), Франтишек Велецки (Frantisek Velecký)",
+       "director": "Франтишек Влачил (František Vláčil)",
+       "credits": [],
+       "extra": [],
+       "imdb": {
+        "id": "tt0063278",
+        "title": "Marketa Lazarová",
+        "year": 1967,
+        "poster": "https://m.media-amazon.com/images/M/MV5BYjM3YzRkNjYtY2FiOS00M2E1LWE4ZTUtODIyZmQyMTk5YTQ3XkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+        "rating": 7.8,
+        "votes": 6897
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2027-01-11",
+   "notes": [],
+   "slots": [
+    {
+     "id": "2027-01-11-1700-pocasni-konzul",
+     "times": [
+      "17:00"
+     ],
+     "end": null,
+     "section": "Сећање на: МАЈКЛ КЕЈН",
+     "hall": "Узун Миркова 1",
+     "label": null,
+     "notes": [],
+     "credits": [],
+     "films": [
+      {
+       "title": "ПОЧАСНИ КОНЗУЛ",
+       "original_title": "Beyond the Limit",
+       "countries": [
+        "САД"
+       ],
+       "year": 1983,
+       "kind": null,
+       "cast": "Мајкл Кејн (Michael Caine), Ричард Гир (Richard Gere)",
+       "director": "Џон Макензи (John Mackenzie)",
+       "credits": [],
+       "extra": [],
+       "imdb": {
+        "id": "tt0085236",
+        "title": "Beyond the Limit",
+        "year": 1983,
+        "poster": "https://m.media-amazon.com/images/M/MV5BYzM0M2ZhNDktNzQ1OC00ZDZlLThkMGMtZmZmZjRkNWRhMzNlXkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+        "rating": 5.7,
+        "votes": 1822
+       }
+      }
+     ]
+    },
+    {
+     "id": "2027-01-11-1900-hana-i-njene-sestre",
+     "times": [
+      "19:00"
+     ],
+     "end": null,
+     "section": "Сећање на: МАЈКЛ КЕЈН",
+     "hall": "Узун Миркова 1",
+     "label": null,
+     "notes": [],
+     "credits": [],
+     "films": [
+      {
+       "title": "ХАНА И ЊЕНЕ СЕСТРЕ",
+       "original_title": "Hannah and her Sisters",
+       "countries": [
+        "САД"
+       ],
+       "year": 1986,
+       "kind": null,
+       "cast": "Мија Фароу (Mia Farrow), Мајкл Кејн (Michael Caine)",
+       "director": "Вуди Ален (Woody Alen)",
+       "credits": [],
+       "extra": [],
+       "imdb": {
+        "id": "tt0091167",
+        "title": "Hannah and Her Sisters",
+        "year": 1986,
+        "poster": "https://m.media-amazon.com/images/M/MV5BNTdmOWViYWMtMjVjNC00MDI5LTk3ZmEtM2MxMzFkMzQ5NzNjXkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+        "rating": 7.8,
+        "votes": 83438
+       }
+      }
+     ]
+    },
+    {
+     "id": "2027-01-11-2100-orlovsko-gnezdo",
+     "times": [
+      "21:00"
+     ],
+     "end": null,
+     "section": "ЗАМРЗНУТИ КАДАР",
+     "hall": "Узун Миркова 1",
+     "label": null,
+     "notes": [],
+     "credits": [],
+     "films": [
+      {
+       "title": "ОРЛОВСКО ГНЕЗДО",
+       "original_title": "Where Eagles Dare",
+       "countries": [
+        "ВБ",
+        "САД"
+       ],
+       "year": 1968,
+       "kind": null,
+       "cast": "Клинт Иствуд (Clint Eastwood), Ричард Бартон (Richard Burton)",
+       "director": "Брајан Г. Хатон (Brian G. Hutton)",
+       "credits": [],
+       "extra": [],
+       "imdb": {
+        "id": "tt0065207",
+        "title": "Where Eagles Dare",
+        "year": 1968,
+        "poster": "https://m.media-amazon.com/images/M/MV5BNzY1YjdjM2EtOThhOS00YzUyLWFjODUtZTNjNmJmNTFjNWVmXkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+        "rating": 7.6,
+        "votes": 68317
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2027-01-12",
+   "notes": [],
+   "slots": [
+    {
+     "id": "2027-01-12-1700-krv-i-vino",
+     "times": [
+      "17:00"
+     ],
+     "end": null,
+     "section": "Сећање на: МАЈКЛ КЕЈН",
+     "hall": "Узун Миркова 1",
+     "label": null,
+     "notes": [],
+     "credits": [],
+     "films": [
+      {
+       "title": "КРВ И ВИНО",
+       "original_title": "Blood and Wine",
+       "countries": [
+        "ВБ",
+        "САД"
+       ],
+       "year": 1996,
+       "kind": null,
+       "cast": "Џек Николсон (Jack Nicholson), Мајкл Кејн (Michael Caine)",
+       "director": "Боб Рафелсон (Bob Rafelson)",
+       "credits": [],
+       "extra": [],
+       "imdb": {
+        "id": "tt0115710",
+        "title": "Blood and Wine",
+        "year": 1996,
+        "poster": "https://m.media-amazon.com/images/M/MV5BMDE2ZTE1MTctN2Y3Mi00MTgzLThjZmMtZDk4YTkyYmMzMGZjXkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+        "rating": 6.0,
+        "votes": 11778
+       }
+      }
+     ]
+    },
+    {
+     "id": "2027-01-12-1900-prestiz",
+     "times": [
+      "19:00"
+     ],
+     "end": null,
+     "section": "Сећање на: МАЈКЛ КЕЈН",
+     "hall": "Узун Миркова 1",
+     "label": null,
+     "notes": [],
+     "credits": [],
+     "films": [
+      {
+       "title": "ПРЕСТИЖ",
+       "original_title": "Prestige",
+       "countries": [
+        "САД"
+       ],
+       "year": 2006,
+       "kind": null,
+       "cast": "Кристијан Бејл (Christian Bale), Мајкл Кејн (Michael Caine)",
+       "director": "Кристофер Нолан (Christopher Nolan)",
+       "credits": [],
+       "extra": [],
+       "imdb": {
+        "id": "tt0482571",
+        "title": "The Prestige",
+        "year": 2006,
+        "poster": "https://m.media-amazon.com/images/M/MV5BZWU0NWZhYzMtZmNlYy00MjA1LTgyZWEtYmNjNzdjYmRkOTkzXkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+        "rating": 8.5,
+        "votes": 1651466
+       }
+      }
+     ]
+    },
+    {
+     "id": "2027-01-12-2115-krvavo-zlato",
+     "times": [
+      "21:15"
+     ],
+     "end": null,
+     "section": "ЗАМРЗНУТИ КАДАР",
+     "hall": "Узун Миркова 1",
+     "label": null,
+     "notes": [],
+     "credits": [],
+     "films": [
+      {
+       "title": "КРВАВО ЗЛАТО",
+       "original_title": "Goyôkin",
+       "countries": [
+        "ЈАП"
+       ],
+       "year": 1969,
+       "kind": null,
+       "cast": "Тацуја Накадај (Tatsuya Nakadai), Тецуро Танба (Tetsurô Tanba)",
+       "director": "Хидео Гоша (Hideo Gosha)",
+       "credits": [],
+       "extra": [],
+       "imdb": {
+        "id": "tt0064387",
+        "title": "The Steel Edge of Revenge",
+        "year": 1969,
+        "poster": "https://m.media-amazon.com/images/M/MV5BMmEzNDJlYzEtY2U2NS00M2Q3LTk4YmUtOWE2ZTUzZTYxMzNmXkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+        "rating": 7.6,
+        "votes": 2968
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2027-01-13",
+   "notes": [],
+   "slots": [
+    {
+     "id": "2027-01-13-1700-petar-veliki",
+     "times": [
+      "17:00"
+     ],
+     "end": null,
+     "section": "АНДРИЈА МАУРОВИЋ",
+     "hall": "Узун Миркова 1",
+     "label": null,
+     "notes": [],
+     "credits": [],
+     "films": [
+      {
+       "title": "ПЕТАР ВЕЛИКИ",
+       "original_title": "Пётр Первый I",
+       "countries": [
+        "СССР"
+       ],
+       "year": 1937,
+       "kind": null,
+       "cast": "Николај Симонов (Николай Симонов), Николај Черкасов (Николай Черкасов)",
+       "director": "Владимир Петров",
+       "credits": [],
+       "extra": [],
+       "imdb": {
+        "id": "tt0029405",
+        "title": "Peter the First",
+        "year": 1937,
+        "poster": "https://m.media-amazon.com/images/M/MV5BMjQ2MjA5NDctM2Y4Mi00YTNjLWFmMTAtYWU1NWEyMDUyZmI1XkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+        "rating": 7.1,
+        "votes": 289
+       }
+      }
+     ]
+    },
+    {
+     "id": "2027-01-13-1900-petar-i-katarina",
+     "times": [
+      "19:00"
+     ],
+     "end": null,
+     "section": "АНДРИЈА МАУРОВИЋ",
+     "hall": "Узун Миркова 1",
+     "label": null,
+     "notes": [],
+     "credits": [],
+     "films": [
+      {
+       "title": "ПЕТАР И КАТАРИНА",
+       "original_title": "Пётр Первый II",
+       "countries": [
+        "СССР"
+       ],
+       "year": 1939,
+       "kind": null,
+       "cast": "Николај Симонов (Николай Симонов), Ала Тарасова (Алла Тарасова)",
+       "director": "Владимир Петров",
+       "credits": [],
+       "extra": [],
+       "imdb": {
+        "id": "tt0030011",
+        "title": "Conquest of Peter the Great",
+        "year": 1939,
+        "poster": "https://m.media-amazon.com/images/M/MV5BMDczZDBkYTItZDBkZi00NGI3LTg3MjMtYjM1YWRjNTFkNjNiXkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+        "rating": 7.0,
+        "votes": 179
+       }
+      }
+     ]
+    },
+    {
+     "id": "2027-01-13-2100-kockar-i-bludnica",
+     "times": [
+      "21:00"
+     ],
+     "end": null,
+     "section": "ЗАМРЗНУТИ КАДАР",
+     "hall": "Узун Миркова 1",
+     "label": null,
+     "notes": [],
+     "credits": [],
+     "films": [
+      {
+       "title": "КОЦКАР И БЛУДНИЦА",
+       "original_title": "McCabe & Mrs. Miller",
+       "countries": [
+        "САД"
+       ],
+       "year": 1971,
+       "kind": null,
+       "cast": "Ворен Бити (Warren Beatty), Џули Кристи (Julie Christie)",
+       "director": "Роберт Алтман (Robert Altman)",
+       "credits": [],
+       "extra": [],
+       "imdb": {
+        "id": "tt0067411",
+        "title": "McCabe & Mrs. Miller",
+        "year": 1971,
+        "poster": "https://m.media-amazon.com/images/M/MV5BYmMyMDIyMWEtOWQ1ZC00NzFiLTk2NWEtZWRiZmZkNjQ2MGI3XkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+        "rating": 7.6,
+        "votes": 31167
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2027-01-14",
+   "notes": [],
+   "slots": [
+    {
+     "id": "2027-01-14-1700-barba-zvane",
+     "times": [
+      "17:00"
+     ],
+     "end": null,
+     "section": "АНДРИЈА МАУРОВИЋ",
+     "hall": "Узун Миркова 1",
+     "label": null,
+     "notes": [],
+     "credits": [],
+     "films": [
+      {
+       "title": "БАРБА ЖВАНЕ",
+       "original_title": null,
+       "countries": [
+        "ЈУГ"
+       ],
+       "year": 1949,
+       "kind": null,
+       "cast": "Драгомир Фелба, Владимир Медар",
+       "director": "Вјекослав Афрић",
+       "credits": [],
+       "extra": [],
+       "imdb": {
+        "id": "tt0179666",
+        "title": "Uncle Zvane",
+        "year": 1949,
+        "poster": "https://m.media-amazon.com/images/M/MV5BNjA5OThiMTEtODBiOC00MWM3LWE2ZjgtYTczY2QwMWJhZGRmXkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+        "rating": 5.2,
+        "votes": 55
+       }
+      }
+     ]
+    },
+    {
+     "id": "2027-01-14-1900-tri-boje-plavo",
+     "times": [
+      "19:00"
+     ],
+     "end": null,
+     "section": "ЦИКЛУС ФИЛМОВА И ДИСКУСИЈА О МЕНТАЛНОМ ЗДРАВЉУ",
+     "hall": "Узун Миркова 1",
+     "label": null,
+     "notes": [
+      "Разговор након пројекције филма"
+     ],
+     "credits": [],
+     "films": [
+      {
+       "title": "ТРИ БОЈЕ: ПЛАВО",
+       "original_title": "Trois couleurs: Bleu",
+       "countries": [
+        "ФРА",
+        "ПОЉ",
+        "ШВЕ"
+       ],
+       "year": 1993,
+       "kind": null,
+       "cast": "Жилијет Бинош (Juliette Binoche), Беноа Режан (Benoît Régent)",
+       "director": "Кшиштоф Кјешловски (Krzysztof Kieslowski)",
+       "credits": [],
+       "extra": [],
+       "imdb": {
+        "id": "tt0108394",
+        "title": "Three Colors: Blue",
+        "year": 1993,
+        "poster": "https://m.media-amazon.com/images/M/MV5BNWMxNWE2NGYtMzYwOS00NmJhLTgwNjAtNGM3ODIwNjU5MTZiXkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+        "rating": 7.8,
+        "votes": 120582
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2027-01-15",
+   "notes": [],
+   "slots": [
+    {
+     "id": "2027-01-15-1700-solaja",
+     "times": [
+      "17:00"
+     ],
+     "end": null,
+     "section": "АНДРИЈА МАУРОВИЋ",
+     "hall": "Узун Миркова 1",
+     "label": null,
+     "notes": [],
+     "credits": [],
+     "films": [
+      {
+       "title": "ШОЛАЈА",
+       "original_title": null,
+       "countries": [
+        "ЈУГ"
+       ],
+       "year": 1955,
+       "kind": null,
+       "cast": "Миливоје Живановић, Раде Марковић",
+       "director": "Војислав Нановић",
+       "credits": [],
+       "extra": [],
+       "imdb": {
+        "id": "tt0180182",
+        "title": "Solaja",
+        "year": 1955,
+        "poster": "https://m.media-amazon.com/images/M/MV5BNTU1ZDE3NDItZmEzMi00NjkyLTkwNmEtNDY3YzNjMmFhMzM5XkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+        "rating": 5.8,
+        "votes": 50
+       }
+      }
+     ]
+    },
+    {
+     "id": "2027-01-15-1900-pesma-sa-kumbare",
+     "times": [
+      "19:00"
+     ],
+     "end": null,
+     "section": "АНДРИЈА МАУРОВИЋ",
+     "hall": "Узун Миркова 1",
+     "label": null,
+     "notes": [],
+     "credits": [],
+     "films": [
+      {
+       "title": "ПЕСМА СА КУМБАРЕ",
+       "original_title": null,
+       "countries": [
+        "ЈУГ"
+       ],
+       "year": 1955,
+       "kind": null,
+       "cast": "Северин Бијелић, Милена Дапчевић",
+       "director": "Радош Новаковић",
+       "credits": [],
+       "extra": [],
+       "imdb": {
+        "id": "tt0180050",
+        "title": "Pesma sa Kumbare",
+        "year": 1955,
+        "poster": "https://m.media-amazon.com/images/M/MV5BMTYwYjg1N2UtOTE2NC00YTZkLWI2ODMtYTE3N2EwYzBkZWM2XkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+        "rating": 7.1,
+        "votes": 77
+       }
+      }
+     ]
+    },
+    {
+     "id": "2027-01-15-2100-doktor-zivago",
+     "times": [
+      "21:00"
+     ],
+     "end": null,
+     "section": "ЗАМРЗНУТИ КАДАР",
+     "hall": "Узун Миркова 1",
+     "label": null,
+     "notes": [],
+     "credits": [],
+     "films": [
+      {
+       "title": "ДОКТОР ЖИВАГО",
+       "original_title": "Doctor Zhivago",
+       "countries": [
+        "ВБ",
+        "САД",
+        "ИТА"
+       ],
+       "year": 1965,
+       "kind": null,
+       "cast": "Омар Шариф (Omar Sharif), Џули Кристи (Julie Christie)",
+       "director": "Дејвид Лин (David Lean)",
+       "credits": [],
+       "extra": [],
+       "imdb": {
+        "id": "tt0059113",
+        "title": "Doctor Zhivago",
+        "year": 1965,
+        "poster": "https://m.media-amazon.com/images/M/MV5BNWQyZGNmZWItNjc0OS00M2YyLWJkZmYtZWNlNDE2MzMwYzUzXkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+        "rating": 7.9,
+        "votes": 88758
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2027-01-16",
+   "notes": [],
+   "slots": [
+    {
+     "id": "2027-01-16-1700-konjuh-planinom",
+     "times": [
+      "17:00"
+     ],
+     "end": null,
+     "section": "АНДРИЈА МАУРОВИЋ",
+     "hall": "Узун Миркова 1",
+     "label": null,
+     "notes": [],
+     "credits": [],
+     "films": [
+      {
+       "title": "КОЊУХ ПЛАНИНОМ",
+       "original_title": null,
+       "countries": [
+        "ЈУГ"
+       ],
+       "year": 1966,
+       "kind": null,
+       "cast": "Павле Вуисић, Душан Булајић",
+       "director": "Фадил Хаџић",
+       "credits": [],
+       "extra": [],
+       "imdb": {
+        "id": "tt0171448",
+        "title": "Konjuh planinom",
+        "year": 1966,
+        "poster": "https://m.media-amazon.com/images/M/MV5BODMwYzkzZTUtNmQ2OC00YWYwLWE2NTUtNmQxMGQ3NmFmNmE0XkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+        "rating": 6.4,
+        "votes": 62
+       }
+      }
+     ]
+    },
+    {
+     "id": "2027-01-16-1900-hajducka-vremena",
+     "times": [
+      "19:00"
+     ],
+     "end": null,
+     "section": "АНДРИЈА МАУРОВИЋ",
+     "hall": "Узун Миркова 1",
+     "label": null,
+     "notes": [],
+     "credits": [],
+     "films": [
+      {
+       "title": "ХАЈДУЧКА ВРЕМЕНА",
+       "original_title": null,
+       "countries": [
+        "ЈУГ"
+       ],
+       "year": 1977,
+       "kind": null,
+       "cast": "Борис Дворник, Ружица Сокић",
+       "director": "Владимир Тадеј",
+       "credits": [],
+       "extra": [],
+       "imdb": null
+      }
+     ]
+    },
+    {
+     "id": "2027-01-16-2100-dersu-uzala",
+     "times": [
+      "21:00"
+     ],
+     "end": null,
+     "section": "ЗАМРЗНУТИ КАДАР",
+     "hall": "Узун Миркова 1",
+     "label": null,
+     "notes": [],
+     "credits": [],
+     "films": [
+      {
+       "title": "ДЕРСУ УЗАЛА",
+       "original_title": "Dersu Uzala",
+       "countries": [
+        "СССР",
+        "ЈАП"
+       ],
+       "year": 1975,
+       "kind": null,
+       "cast": "Максим Мунзук (Максим Мунзук), Јуриј Соломин (Ю́ рий Соло́мин)",
+       "director": "Акира Куросава (Akira Kurosawa)",
+       "credits": [],
+       "extra": [],
+       "imdb": {
+        "id": "tt0071411",
+        "title": "Dersu Uzala",
+        "year": 1975,
+        "poster": "https://m.media-amazon.com/images/M/MV5BYTliYTFhNDQtMjQ5NS00MTdlLWFiMjMtZjBkNDdiMGNhNGI1XkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+        "rating": 8.1,
+        "votes": 37307
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2027-01-17",
+   "notes": [],
+   "slots": [
+    {
+     "id": "2027-01-17-1500-ivan-vasiljevic-menja-profesiju",
+     "times": [
+      "15:00"
+     ],
+     "end": null,
+     "section": "БЕБИ-БИОСКОП",
+     "hall": "Узун Миркова 1",
+     "label": null,
+     "notes": [],
+     "credits": [],
+     "films": [
+      {
+       "title": "ИВАН ВАСИЉЕВИЧ МЕЊА ПРОФЕСИЈУ",
+       "original_title": "Иван Васильевич меняет профессию",
+       "countries": [
+        "СССР"
+       ],
+       "year": 1973,
+       "kind": null,
+       "cast": "Јуриј Јаковљев (Юрий Яковлев), Леонид Курављов (Леонид Куравлёв)",
+       "director": "Леонид Гајдај (Леонид Гайдай)",
+       "credits": [],
+       "extra": [],
+       "imdb": {
+        "id": "tt0070233",
+        "title": "Ivan Vasilyevich Changes His Profession",
+        "year": 1973,
+        "poster": "https://m.media-amazon.com/images/M/MV5BNDRiNDlhNDItZjI0YS00MTVmLThhMTAtYzhlN2EzNGUxM2M3XkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+        "rating": 8.2,
+        "votes": 21159
+       }
+      }
+     ]
+    },
+    {
+     "id": "2027-01-17-1700-begunac",
+     "times": [
+      "17:00"
+     ],
+     "end": null,
+     "section": "ЗАМРЗНУТИ КАДАР",
+     "hall": "Узун Миркова 1",
+     "label": null,
+     "notes": [],
+     "credits": [],
+     "films": [
+      {
+       "title": "БЕГУНАЦ",
+       "original_title": "Odd Man Out",
+       "countries": [
+        "ВБ"
+       ],
+       "year": 1947,
+       "kind": null,
+       "cast": "Џејмс Мејсон (James Mason), Роберт Њутон (Robert Newton)",
+       "director": "Керол Рид (Carol Reed)",
+       "credits": [],
+       "extra": [],
+       "imdb": {
+        "id": "tt0039677",
+        "title": "Odd Man Out",
+        "year": 1947,
+        "poster": "https://m.media-amazon.com/images/M/MV5BNjkxZDQ4ODktNTE3OS00YTQ2LWJiZWItYzk0YWZkNWZhZTFkXkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+        "rating": 7.6,
+        "votes": 13505
+       }
+      }
+     ]
+    },
+    {
+     "id": "2027-01-17-1900-ljubav-i-feredza",
+     "times": [
+      "19:00"
+     ],
+     "end": null,
+     "section": "АНДРИЈА МАУРОВИЋ",
+     "hall": "Узун Миркова 1",
+     "label": null,
+     "notes": [],
+     "credits": [],
+     "films": [
+      {
+       "title": "ЉУБАВ И ФЕРЕЏА",
+       "original_title": "Arşin mal alan",
+       "countries": [
+        "СССР"
+       ],
+       "year": 1965,
+       "kind": null,
+       "cast": "Хасан Мамадов (Häsän Mämmädov), Лејла Шиклинскаја (Leila Shikhinskaya)",
+       "director": "Тофиг Тагизаде (Tofig Taghizade)",
+       "credits": [],
+       "extra": [],
+       "imdb": {
+        "id": "tt1573789",
+        "title": "Arshin Mal Alan",
+        "year": 1965,
+        "poster": "https://m.media-amazon.com/images/M/MV5BOGNkOGEzZTctYWMyYS00NTc3LTg4N2QtNjFjZmI5YTgzYTJlXkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+        "rating": 8.0,
+        "votes": 322
+       }
+      }
+     ]
+    },
+    {
+     "id": "2027-01-17-2100-balada-o-svirepom",
+     "times": [
+      "21:00"
+     ],
+     "end": null,
+     "section": "ЗАМРЗНУТИ КАДАР",
+     "hall": "Узун Миркова 1",
+     "label": null,
+     "notes": [],
+     "credits": [],
+     "films": [
+      {
+       "title": "БАЛАДА О СВИРЕПОМ",
+       "original_title": null,
+       "countries": [
+        "ЈУГ"
+       ],
+       "year": 1971,
+       "kind": null,
+       "cast": "Љуба Тадић, Петар Прличко",
+       "director": "Радивоје Лола Ђукић",
+       "credits": [],
+       "extra": [],
+       "imdb": {
+        "id": "tt0181304",
+        "title": "Balada o svirepom...",
+        "year": 1971,
+        "poster": "https://m.media-amazon.com/images/M/MV5BMmZhZjc4MjEtMjdhNi00ZmYxLWFhYjAtYzc5MDQ4MjI0NjA2XkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+        "rating": 7.8,
+        "votes": 239
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2027-01-18",
+   "notes": [],
+   "slots": [
+    {
+     "id": "2027-01-18-1700-bela-kosuta",
+     "times": [
+      "17:00"
+     ],
+     "end": null,
+     "section": "ЗАМРЗНУТИ КАДАР",
+     "hall": "Узун Миркова 1",
+     "label": null,
+     "notes": [],
+     "credits": [],
+     "films": [
+      {
+       "title": "БЕЛА КОШУТА",
+       "original_title": "Valkoinen peura",
+       "countries": [
+        "ФИН"
+       ],
+       "year": 1952,
+       "kind": null,
+       "cast": "Мирјами Куосманен (Mirjami Kuosmanen), Калерво Нисиле (Kalervo Nissilä)",
+       "director": "Ерик Бломберг (Erik Blomberg)",
+       "credits": [],
+       "extra": [],
+       "imdb": {
+        "id": "tt0045283",
+        "title": "The White Reindeer",
+        "year": 1952,
+        "poster": "https://m.media-amazon.com/images/M/MV5BMjMzZTA5M2QtYmY5ZS00YzU5LWExMmYtMDMxZDA1YTZlZDMwXkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+        "rating": 6.9,
+        "votes": 3267
+       }
+      }
+     ]
+    },
+    {
+     "id": "2027-01-18-1900-uspon",
+     "times": [
+      "19:00"
+     ],
+     "end": null,
+     "section": "ЗАМРЗНУТИ КАДАР",
+     "hall": "Узун Миркова 1",
+     "label": null,
+     "notes": [],
+     "credits": [],
+     "films": [
+      {
+       "title": "УСПОН",
+       "original_title": "Восхождение",
+       "countries": [
+        "СССР"
+       ],
+       "year": 1976,
+       "kind": null,
+       "cast": "Борис Плотњиков (Борис Плотников), Владимир Гостјухин (Владимир Гостюхин)",
+       "director": "Лариса Шепитко (Лариса Шепитько)",
+       "credits": [],
+       "extra": [],
+       "imdb": null
+      }
+     ]
+    },
+    {
+     "id": "2027-01-18-2100-isijavanje",
+     "times": [
+      "21:00"
+     ],
+     "end": null,
+     "section": "ЗАМРЗНУТИ КАДАР",
+     "hall": "Узун Миркова 1",
+     "label": null,
+     "notes": [],
+     "credits": [],
+     "films": [
+      {
+       "title": "ИСИЈАВАЊЕ",
+       "original_title": "The Shining",
+       "countries": [
+        "ВБ",
+        "САД"
+       ],
+       "year": 1980,
+       "kind": null,
+       "cast": "Џек Николсон (Jack Nicholson), Шели Дувал (Shelley Duvall)",
+       "director": "Стенли Кјубрик (Stanley Kubrick)",
+       "credits": [],
+       "extra": [],
+       "imdb": {
+        "id": "tt0081505",
+        "title": "The Shining",
+        "year": 1980,
+        "poster": "https://m.media-amazon.com/images/M/MV5BNmM5ZThhY2ItOGRjOS00NzZiLWEwYTItNDgyMjFkOTgxMmRiXkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+        "rating": 8.4,
+        "votes": 1259748
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2027-01-19",
+   "notes": [],
+   "slots": [
+    {
+     "id": "2027-01-19-1700-pomahnitali-voz",
+     "times": [
+      "17:00"
+     ],
+     "end": null,
+     "section": "ЗАМРЗНУТИ КАДАР",
+     "hall": "Узун Миркова 1",
+     "label": null,
+     "notes": [],
+     "credits": [],
+     "films": [
+      {
+       "title": "ПОМАХНИТАЛИ ВОЗ",
+       "original_title": "Runaway Train",
+       "countries": [
+        "САД"
+       ],
+       "year": 1985,
+       "kind": null,
+       "cast": "Џон Војт (Jon Voight), Ерик Робертс (Eric Roberts)",
+       "director": "Андреј Кончаловски (Андрей Кончаловский)",
+       "credits": [],
+       "extra": [],
+       "imdb": {
+        "id": "tt0089941",
+        "title": "Runaway Train",
+        "year": 1985,
+        "poster": "https://m.media-amazon.com/images/M/MV5BODMwNThlYmItNDEzOC00NGE1LTk0YzgtZjFkMGVhOTgzMTI0XkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+        "rating": 7.1,
+        "votes": 38050
+       }
+      }
+     ]
+    },
+    {
+     "id": "2027-01-19-1900-stvor",
+     "times": [
+      "19:00"
+     ],
+     "end": null,
+     "section": "ЗАМРЗНУТИ КАДАР",
+     "hall": "Узун Миркова 1",
+     "label": null,
+     "notes": [],
+     "credits": [],
+     "films": [
+      {
+       "title": "СТВОР",
+       "original_title": "The Thing",
+       "countries": [
+        "САД"
+       ],
+       "year": 1982,
+       "kind": null,
+       "cast": "Курт Расел (Kurt Russell), Кит Дејвид (Keith David)",
+       "director": "Џон Карпентер (John Carpenter)",
+       "credits": [],
+       "extra": [],
+       "imdb": {
+        "id": "tt0084787",
+        "title": "The Thing",
+        "year": 1982,
+        "poster": "https://m.media-amazon.com/images/M/MV5BYTA3NDU5MWEtNTk4Yy00ZDNkLThmZTQtMjU3ZGVhYzAyMzU4XkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+        "rating": 8.2,
+        "votes": 546080
+       }
+      }
+     ]
+    },
+    {
+     "id": "2027-01-19-2100-mizeri",
+     "times": [
+      "21:00"
+     ],
+     "end": null,
+     "section": "ЗАМРЗНУТИ КАДАР",
+     "hall": "Узун Миркова 1",
+     "label": null,
+     "notes": [],
+     "credits": [],
+     "films": [
+      {
+       "title": "МИЗЕРИ",
+       "original_title": "Misery",
+       "countries": [
+        "САД"
+       ],
+       "year": 1990,
+       "kind": null,
+       "cast": "Џејмс Кан (James Caan), Кети Бејтс (Kathy Bates)",
+       "director": "Роб Рајнер (Rob Reiner)",
+       "credits": [],
+       "extra": [],
+       "imdb": {
+        "id": "tt0100157",
+        "title": "Misery",
+        "year": 1990,
+        "poster": "https://m.media-amazon.com/images/M/MV5BNzY0ODQ3MTMxN15BMl5BanBnXkFtZTgwMDkwNTg4NjE@._V1_QL75_UX300_.jpg",
+        "rating": 7.8,
+        "votes": 273834
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2027-01-20",
+   "notes": [],
+   "slots": [
+    {
+     "id": "2027-01-20-1700-fargo",
+     "times": [
+      "17:00"
+     ],
+     "end": null,
+     "section": "ЗАМРЗНУТИ КАДАР",
+     "hall": "Узун Миркова 1",
+     "label": null,
+     "notes": [],
+     "credits": [],
+     "films": [
+      {
+       "title": "ФАРГО",
+       "original_title": "Fargo",
+       "countries": [
+        "САД",
+        "ВБ"
+       ],
+       "year": 1996,
+       "kind": null,
+       "cast": "Стив Бушеми (Steve Buscemi), Френсис Макдорманд (Frances McDormand)",
+       "director": "Џоел и Итан Коен (Joel & Ethan Coen)",
+       "credits": [],
+       "extra": [],
+       "imdb": {
+        "id": "tt0116282",
+        "title": "Fargo",
+        "year": 1996,
+        "poster": "https://m.media-amazon.com/images/M/MV5BNjg4MWE0MjEtODFhNy00MjA5LTg5ODktMzgwNWFmZTAwNjBlXkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+        "rating": 8.1,
+        "votes": 806606
+       }
+      }
+     ]
+    },
+    {
+     "id": "2027-01-20-1900-ledena-oluja",
+     "times": [
+      "19:00"
+     ],
+     "end": null,
+     "section": "ЗАМРЗНУТИ КАДАР",
+     "hall": "Узун Миркова 1",
+     "label": null,
+     "notes": [],
+     "credits": [],
+     "films": [
+      {
+       "title": "ЛЕДЕНА ОЛУЈА",
+       "original_title": "The Ice Storm",
+       "countries": [
+        "САД"
+       ],
+       "year": 1997,
+       "kind": null,
+       "cast": "Кевин Клајн (Kevin Kline), Џоун Ален (Joan Allen)",
+       "director": "Анг Ли (Ang Lee)",
+       "credits": [],
+       "extra": [],
+       "imdb": {
+        "id": "tt0119349",
+        "title": "The Ice Storm",
+        "year": 1997,
+        "poster": "https://m.media-amazon.com/images/M/MV5BMzljZTk2MzMtOTAwNi00MTBlLWI0ODYtODgwYTE4NmM1YWIwXkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+        "rating": 7.3,
+        "votes": 64604
+       }
+      }
+     ]
+    },
+    {
+     "id": "2027-01-20-2100-nesanica",
+     "times": [
+      "21:00"
+     ],
+     "end": null,
+     "section": "ЗАМРЗНУТИ КАДАР",
+     "hall": "Узун Миркова 1",
+     "label": null,
+     "notes": [],
+     "credits": [],
+     "films": [
+      {
+       "title": "НЕСАНИЦА",
+       "original_title": "Insomnia",
+       "countries": [
+        "САД"
+       ],
+       "year": 2002,
+       "kind": null,
+       "cast": "Ал Паћино (Al Pacino), Робин Вилијамс (Robin Williams)",
+       "director": "Кристофер Нолан (Christopher Nolan)",
+       "credits": [],
+       "extra": [],
+       "imdb": {
+        "id": "tt0278504",
+        "title": "Insomnia",
+        "year": 2002,
+        "poster": "https://m.media-amazon.com/images/M/MV5BOTE2NzQ0MzQtMDRmZi00ZWRiLWE4MDEtY2M1Mjc3OGY5N2JkXkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+        "rating": 7.2,
+        "votes": 356001
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2027-01-21",
+   "notes": [],
+   "slots": [
+    {
+     "id": "2027-01-21-1700-sedam-smrtnih-grehova",
+     "times": [
+      "17:00"
+     ],
+     "end": null,
+     "section": "Сећање на: МАРИНА ВЛАДИ",
+     "hall": "Узун Миркова 1",
+     "label": null,
+     "notes": [],
+     "credits": [],
+     "films": [
+      {
+       "title": "СЕДАМ СМРТНИХ ГРЕХОВА",
+       "original_title": "Les sept péchés capitaux",
+       "countries": [
+        "ИТА",
+        "ФРА"
+       ],
+       "year": 1962,
+       "kind": null,
+       "cast": "Марина Влади (Marina Vlady), Семи Фреј (Sami Frey)",
+       "director": "Жан-Лик Годар (Jean-Luc Goddard), Клод Шаброл (Claude Chabrol), Жак Деми (Jacques Demy), Едуар Молинаро (Édouard Molinaro), Роже Вадим (Roger Vadim), Филип де Брока (Philippe de Broca)",
+       "credits": [],
+       "extra": [],
+       "imdb": null
+      }
+     ]
+    },
+    {
+     "id": "2027-01-21-1900-udar-macem",
+     "times": [
+      "19:00"
+     ],
+     "end": null,
+     "section": "РЕВИЈА СТАРИХ ЈАПАНСКИХ САМУРАЈСКИХ ФИЛМОВА",
+     "hall": "Узун Миркова 1",
+     "label": null,
+     "notes": [],
+     "credits": [],
+     "films": [
+      {
+       "title": "УДАР МАЧЕМ",
+       "original_title": "Kiru",
+       "countries": [
+        "ЈАП"
+       ],
+       "year": 1962,
+       "kind": null,
+       "cast": "Раизо Ичикава (Raizô Ichikawa), Шихо Фуџимура (Shiho Fujimura)",
+       "director": "Кенџи Мисуми (Kenji Misumi)",
+       "credits": [],
+       "extra": [],
+       "imdb": {
+        "id": "tt0056144",
+        "title": "Destiny's Son",
+        "year": 1962,
+        "poster": "https://m.media-amazon.com/images/M/MV5BMTRkYjNjYmYtODNkZC00MTIwLTk2ZDYtZGE4MWI5NTZlZDRhXkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+        "rating": 7.1,
+        "votes": 778
+       }
+      }
+     ]
+    },
+    {
+     "id": "2027-01-21-2100-velika-iluzija",
+     "times": [
+      "21:00"
+     ],
+     "end": null,
+     "section": "90 ГОДИНА ОД ПРЕМИЈЕРЕ",
+     "hall": "Узун Миркова 1",
+     "label": null,
+     "notes": [],
+     "credits": [],
+     "films": [
+      {
+       "title": "ВЕЛИКА ИЛУЗИЈА",
+       "original_title": "La grande illusion",
+       "countries": [
+        "ФРА"
+       ],
+       "year": 1937,
+       "kind": null,
+       "cast": "Дита Парло (Dita Parlo), Ерих фон Штрохајм (Erich von Stroheim)",
+       "director": "Жан Реноар (Jean Renoir)",
+       "credits": [],
+       "extra": [],
+       "imdb": {
+        "id": "tt0028950",
+        "title": "Grand Illusion",
+        "year": 1937,
+        "poster": "https://m.media-amazon.com/images/M/MV5BMTg3MTI5NTk0N15BMl5BanBnXkFtZTgwMjU1MDM5MTE@._V1_QL75_UX300_.jpg",
+        "rating": 8.0,
+        "votes": 41661
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2027-01-22",
+   "notes": [],
+   "slots": [
+    {
+     "id": "2027-01-22-1700-avanture-kazanove",
+     "times": [
+      "17:00"
+     ],
+     "end": null,
+     "section": "Сећање на: МАРИНА ВЛАДИ",
+     "hall": "Узун Миркова 1",
+     "label": null,
+     "notes": [],
+     "credits": [],
+     "films": [
+      {
+       "title": "АВАНТУРЕ КАЗАНОВЕ",
+       "original_title": "Le avventure di Giacomo Casanova",
+       "countries": [
+        "ИТА",
+        "ФРА"
+       ],
+       "year": 1955,
+       "kind": null,
+       "cast": "Марина Влади (Marina Vlady), Габријеле Ферцети (Gabriele Ferzetti)",
+       "director": "Стено (Steno)",
+       "credits": [],
+       "extra": [],
+       "imdb": {
+        "id": "tt0046737",
+        "title": "Sins of Casanova",
+        "year": 1955,
+        "poster": "https://m.media-amazon.com/images/M/MV5BOGU2MzFiYWYtNDZkZC00OTI2LTlmNzItYzg3OTA0N2IxN2NjXkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+        "rating": 6.1,
+        "votes": 127
+       }
+      }
+     ]
+    },
+    {
+     "id": "2027-01-22-1900-prevoj-velikog-bodisatve-i-deo",
+     "times": [
+      "19:00"
+     ],
+     "end": null,
+     "section": "РЕВИЈА СТАРИХ ЈАПАНСКИХ САМУРАЈСКИХ ФИЛМОВА",
+     "hall": "Узун Миркова 1",
+     "label": null,
+     "notes": [],
+     "credits": [],
+     "films": [
+      {
+       "title": "ПРЕВОЈ ВЕЛИКОГ БОДИСАТВЕ I ДЕО",
+       "original_title": "Daibosatsu tôge",
+       "countries": [
+        "ЈАП"
+       ],
+       "year": 1960,
+       "kind": null,
+       "cast": "Раизо Ичикава (Raizô Ichikawa), Коџиро Хонго (Kôjirô Hongô)",
+       "director": "Кенџи Мисуми (Kenji Misumi)",
+       "credits": [],
+       "extra": [],
+       "imdb": {
+        "id": "tt0409866",
+        "title": "Satan's Sword",
+        "year": 1960,
+        "poster": "https://m.media-amazon.com/images/M/MV5BNmMxMTFmMjUtNGI4Yy00YzI4LTlkNjAtMjUwYjEzMWMxYmZmXkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+        "rating": 6.6,
+        "votes": 368
+       }
+      }
+     ]
+    },
+    {
+     "id": "2027-01-22-2100-samo-jednom-se-zivi",
+     "times": [
+      "21:00"
+     ],
+     "end": null,
+     "section": "90 ГОДИНА ОД ПРЕМИЈЕРЕ",
+     "hall": "Узун Миркова 1",
+     "label": null,
+     "notes": [],
+     "credits": [],
+     "films": [
+      {
+       "title": "САМО ЈЕДНОМ СЕ ЖИВИ",
+       "original_title": "You Only Live Once",
+       "countries": [
+        "САД"
+       ],
+       "year": 1937,
+       "kind": null,
+       "cast": "Хенри Фонда (Henry Fonda), Силвија Сидни (Sylvia Sidney)",
+       "director": "Фриц Ланг (Fritz Lang)",
+       "credits": [],
+       "extra": [],
+       "imdb": {
+        "id": "tt0029808",
+        "title": "You Only Live Once",
+        "year": 1937,
+        "poster": "https://m.media-amazon.com/images/M/MV5BNGM4ZTA5MzgtNTI4Mi00MWViLTlkNDUtZTI2YzRkNDhiODVkXkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+        "rating": 7.2,
+        "votes": 8518
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2027-01-23",
+   "notes": [],
+   "slots": [
+    {
+     "id": "2027-01-23-1700-zlocin-i-kazna",
+     "times": [
+      "17:00"
+     ],
+     "end": null,
+     "section": "Сећање на: МАРИНА ВЛАДИ",
+     "hall": "Узун Миркова 1",
+     "label": null,
+     "notes": [],
+     "credits": [],
+     "films": [
+      {
+       "title": "ЗЛОЧИН И КАЗНА",
+       "original_title": "Crime et châtiment",
+       "countries": [
+        "ФРА"
+       ],
+       "year": 1956,
+       "kind": null,
+       "cast": "Марина Влади (Marina Vlady), Жан Габен (Jean Gabin)",
+       "director": "Жорж Лампен (Georges Lampin)",
+       "credits": [],
+       "extra": [],
+       "imdb": {
+        "id": "tt0049106",
+        "title": "Crime and Punishment",
+        "year": 1956,
+        "poster": "https://m.media-amazon.com/images/M/MV5BZTM5OWUxNTAtMDQwNy00ZjkyLTg5OWItOGQ3YzRmNzk2Y2U1XkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+        "rating": 6.6,
+        "votes": 409
+       }
+      }
+     ]
+    },
+    {
+     "id": "2027-01-23-1900-prevoj-velikog-bodisatve-ii-deo",
+     "times": [
+      "19:00"
+     ],
+     "end": null,
+     "section": "РЕВИЈА СТАРИХ ЈАПАНСКИХ САМУРАЈСКИХ ФИЛМОВА",
+     "hall": "Узун Миркова 1",
+     "label": null,
+     "notes": [],
+     "credits": [],
+     "films": [
+      {
+       "title": "ПРЕВОЈ ВЕЛИКОГ БОДИСАТВЕ II ДЕО",
+       "original_title": "Daibosatsu toge: Ryujin no maki",
+       "countries": [
+        "ЈАП"
+       ],
+       "year": 1960,
+       "kind": null,
+       "cast": "Раизо Ичикава (Raizô Ichikawa), Коџиро Хонго (Kôjirô Hongô)",
+       "director": "Кенџи Мисуми (Kenji Misumi)",
+       "credits": [],
+       "extra": [],
+       "imdb": {
+        "id": "tt0199444",
+        "title": "Satan's Sword II",
+        "year": 1960,
+        "poster": "https://m.media-amazon.com/images/M/MV5BM2I2ZTlmNGMtYjMyZS00ZTcyLWIwMjYtYzQwZTAxODZjOGUyXkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+        "rating": 6.6,
+        "votes": 247
+       }
+      }
+     ]
+    },
+    {
+     "id": "2027-01-23-2100-zvezda-je-rodjena",
+     "times": [
+      "21:00"
+     ],
+     "end": null,
+     "section": "90 ГОДИНА ОД ПРЕМИЈЕРЕ",
+     "hall": "Узун Миркова 1",
+     "label": null,
+     "notes": [],
+     "credits": [],
+     "films": [
+      {
+       "title": "ЗВЕЗДА ЈЕ РОЂЕНА",
+       "original_title": "A Star Is Born",
+       "countries": [
+        "САД"
+       ],
+       "year": 1937,
+       "kind": null,
+       "cast": "Џенет Гејнор (Janet Gaynor), Фредрик Марч (Fredric March)",
+       "director": "Вилијам А. Велман (William A. Wellman), Џек Конвеј (Jack Conway), Виктор Флеминг (Victor Fleming)",
+       "credits": [],
+       "extra": [],
+       "imdb": {
+        "id": "tt0029606",
+        "title": "A Star Is Born",
+        "year": 1937,
+        "poster": "https://m.media-amazon.com/images/M/MV5BMjFmNGE5NzItZTI1Mi00MzFkLTg1YTctNGUxZjlmMGZiNDMwXkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+        "rating": 7.3,
+        "votes": 12156
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2027-01-24",
+   "notes": [],
+   "slots": [
+    {
+     "id": "2027-01-24-1700-devojka-u-izlogu",
+     "times": [
+      "17:00"
+     ],
+     "end": null,
+     "section": "Сећање на: МАРИНА ВЛАДИ",
+     "hall": "Узун Миркова 1",
+     "label": null,
+     "notes": [],
+     "credits": [],
+     "films": [
+      {
+       "title": "ДЕВОЈКА У ИЗЛОГУ",
+       "original_title": "La ragazza in vetrina",
+       "countries": [
+        "ИТА",
+        "ФРА"
+       ],
+       "year": 1961,
+       "kind": null,
+       "cast": "Лино Вентура (Lino Ventura), Марина Влади (Marina Vlady)",
+       "director": "Лучано Емер (Luciano Emmer)",
+       "credits": [],
+       "extra": [],
+       "imdb": {
+        "id": "tt0055352",
+        "title": "La ragazza in vetrina",
+        "year": 1961,
+        "poster": "https://m.media-amazon.com/images/M/MV5BMjVjMWVmYjUtYjY5MS00NDRlLTkyYjgtODdmM2IyYTA1ODg2XkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+        "rating": 7.0,
+        "votes": 501
+       }
+      }
+     ]
+    },
+    {
+     "id": "2027-01-24-1900-sogunov-samuraj",
+     "times": [
+      "19:00"
+     ],
+     "end": null,
+     "section": "РЕВИЈА СТАРИХ ЈАПАНСКИХ САМУРАЈСКИХ ФИЛМОВА",
+     "hall": "Узун Миркова 1",
+     "label": null,
+     "notes": [],
+     "credits": [],
+     "films": [
+      {
+       "title": "ШОГУНОВ САМУРАЈ",
+       "original_title": "Yagyû ichizoku no inbô",
+       "countries": [
+        "ЈАП"
+       ],
+       "year": 1978,
+       "kind": null,
+       "cast": "Сони Чиба (Sonny Chiba), Јорозуја Киносуке (Yorozuya Kinnosuke)",
+       "director": "Кинџи Фукасаку (Kinji Fukasaku)",
+       "credits": [],
+       "extra": [],
+       "imdb": {
+        "id": "tt0078513",
+        "title": "Yagyu Clan Conspiracy",
+        "year": 1978,
+        "poster": "https://m.media-amazon.com/images/M/MV5BY2VkNThhNWMtYzEwYi00MzIwLTg0NjYtMjUzZThlOWUyNWUzXkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+        "rating": 7.1,
+        "votes": 1914
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2027-01-25",
+   "notes": [],
+   "slots": [
+    {
+     "id": "2027-01-25-1700-stepa",
+     "times": [
+      "17:00"
+     ],
+     "end": null,
+     "section": "Сећање на: МАРИНА ВЛАДИ",
+     "hall": "Узун Миркова 1",
+     "label": null,
+     "notes": [],
+     "credits": [],
+     "films": [
+      {
+       "title": "СТЕПА",
+       "original_title": "La steppa",
+       "countries": [
+        "ИТА",
+        "ФРА",
+        "ЈУГ"
+       ],
+       "year": 1962,
+       "kind": null,
+       "cast": "Шарл Ванел (Charles Vanel), Марина Влади (Marina Vlady)",
+       "director": "Алберто Латуада (Alberto Lattuada)",
+       "credits": [],
+       "extra": [],
+       "imdb": {
+        "id": "tt0057529",
+        "title": "The Steppe",
+        "year": 1962,
+        "poster": "https://m.media-amazon.com/images/M/MV5BNGIxMzQzMGYtYjMwMC00YWFjLThhMWQtODc0MjE2YmEzN2E4XkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+        "rating": 5.9,
+        "votes": 38
+       }
+      }
+     ]
+    },
+    {
+     "id": "2027-01-25-1900-podneblja",
+     "times": [
+      "19:00"
+     ],
+     "end": null,
+     "section": "Сећање на: МАРИНА ВЛАДИ",
+     "hall": "Узун Миркова 1",
+     "label": null,
+     "notes": [],
+     "credits": [],
+     "films": [
+      {
+       "title": "ПОДНЕБЉА",
+       "original_title": "Climats",
+       "countries": [
+        "ФРА"
+       ],
+       "year": 1962,
+       "kind": null,
+       "cast": "Мишел Пиколи (Michel Piccoli), Марина Влади (Marina Vlady)",
+       "director": "Стелио Лоренци (Stellio Lorenzi)",
+       "credits": [],
+       "extra": [],
+       "imdb": {
+        "id": "tt0055854",
+        "title": "Climats",
+        "year": 1962,
+        "poster": "https://m.media-amazon.com/images/M/MV5BZjUwMDg4ZjItMjRmMy00YmM2LTk2MzktOTliNDk3ZDc5ZTM2XkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+        "rating": 6.1,
+        "votes": 75
+       }
+      }
+     ]
+    },
+    {
+     "id": "2027-01-25-2100-jutro",
+     "times": [
+      "21:00"
+     ],
+     "end": null,
+     "section": "60 ГОДИНА ОД ПРЕМИЈЕРЕ",
+     "hall": "Узун Миркова 1",
+     "label": null,
+     "notes": [],
+     "credits": [],
+     "films": [
+      {
+       "title": "ЈУТРО",
+       "original_title": null,
+       "countries": [
+        "ЈУГ"
+       ],
+       "year": 1967,
+       "kind": null,
+       "cast": "Милена Дравић, Љубиша Самарџић",
+       "director": "Младомир Пуриша Ђорђевић",
+       "credits": [],
+       "extra": [],
+       "imdb": {
+        "id": "tt0061854",
+        "title": "Jutro",
+        "year": 1967,
+        "poster": "https://m.media-amazon.com/images/M/MV5BMjYwOTM5NjctNzg3YS00ZDUyLTlkODUtNzJkZDUzZWJhYTBmXkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+        "rating": 7.1,
+        "votes": 255
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2027-01-26",
+   "notes": [],
+   "slots": [
+    {
+     "id": "2027-01-26-1700-bracna-postelja",
+     "times": [
+      "17:00"
+     ],
+     "end": null,
+     "section": "Сећање на: МАРИНА ВЛАДИ",
+     "hall": "Узун Миркова 1",
+     "label": null,
+     "notes": [],
+     "credits": [],
+     "films": [
+      {
+       "title": "БРАЧНА ПОСТЕЉА",
+       "original_title": "Una storia moderna – L'ape regina",
+       "countries": [
+        "ИТА",
+        "ФРА"
+       ],
+       "year": 1963,
+       "kind": null,
+       "cast": "Марина Влади (Marina Vlady), Уго Тоњаци (Ugo Tognazzi)",
+       "director": "Марко Ферери (Marco Ferreri)",
+       "credits": [],
+       "extra": [],
+       "imdb": {
+        "id": "tt0057532",
+        "title": "The Conjugal Bed",
+        "year": 1963,
+        "poster": "https://m.media-amazon.com/images/M/MV5BNzI1MGQ4MDgtYzk2Yi00ZGVlLTliNDgtNjBkYjdjYTZlYTU4XkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+        "rating": 6.9,
+        "votes": 941
+       }
+      }
+     ]
+    },
+    {
+     "id": "2027-01-26-1900-granica",
+     "times": [
+      "19:00"
+     ],
+     "end": null,
+     "section": "ГАУДИ – ЦИКЛУС КАТАЛОНСКОГ ФИЛМА",
+     "hall": "Узун Миркова 1",
+     "label": null,
+     "notes": [],
+     "credits": [],
+     "films": [
+      {
+       "title": "ГРАНИЦА",
+       "original_title": "Frontera",
+       "countries": [
+        "ШПА",
+        "БЕЛ"
+       ],
+       "year": 2025,
+       "kind": null,
+       "cast": "Мики Еспарбе (Miki Esparbé), Марија Родригез Сото (Maria Rodríguez Soto)",
+       "director": "Жудит Колел (Judith Colell)",
+       "credits": [],
+       "extra": [],
+       "imdb": {
+        "id": "tt33658124",
+        "title": "Frontier",
+        "year": 2025,
+        "poster": "https://m.media-amazon.com/images/M/MV5BMWU0MTIxNzItNGU1OS00NmYwLWIwZjktNzJiZDE1OTBlNTk0XkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+        "rating": 5.9,
+        "votes": 273
+       }
+      }
+     ]
+    },
+    {
+     "id": "2027-01-26-2100-ponocna-zvona",
+     "times": [
+      "21:00"
+     ],
+     "end": null,
+     "section": "Сећање на: МАРИНА ВЛАДИ",
+     "hall": "Узун Миркова 1",
+     "label": null,
+     "notes": [],
+     "credits": [],
+     "films": [
+      {
+       "title": "ПОНОЋНА ЗВОНА",
+       "original_title": "Campanadas a medianoche / Falstaff",
+       "countries": [
+        "ШВА",
+        "ФРА",
+        "ШПА"
+       ],
+       "year": 1965,
+       "kind": null,
+       "cast": "Орсон Велс (Orson Welles), Марина Влади (Marina Vlady)",
+       "director": "Орсон Велс (Orson Welles)",
+       "credits": [],
+       "extra": [],
+       "imdb": {
+        "id": "tt0059012",
+        "title": "Chimes at Midnight",
+        "year": 1965,
+        "poster": "https://m.media-amazon.com/images/M/MV5BNzUyNTUyMTktM2U3Ny00NjE5LTk3NDktOTllNDRlNzMxYTIyXkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+        "rating": 7.6,
+        "votes": 11475
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2027-01-27",
+   "notes": [],
+   "slots": [
+    {
+     "id": "2027-01-27-1700-andrej-rubljov",
+     "times": [
+      "17:00"
+     ],
+     "end": null,
+     "section": null,
+     "hall": "Узун Миркова 1",
+     "label": null,
+     "notes": [],
+     "credits": [],
+     "films": [
+      {
+       "title": "АНДРЕЈ РУБЉОВ",
+       "original_title": "Андрей Рублёв",
+       "countries": [
+        "СССР"
+       ],
+       "year": 1966,
+       "kind": null,
+       "cast": "Анатолиј Солоњицин (Анатолий Солоницын), Иван Лапиков (Иван Лапиков)",
+       "director": "Андреј Тарковски (Андрей Тарковский)",
+       "credits": [],
+       "extra": [],
+       "imdb": {
+        "id": "tt0060107",
+        "title": "Andrei Rublev",
+        "year": 1966,
+        "poster": "https://m.media-amazon.com/images/M/MV5BY2I4YzZjZDgtNWQzNC00MDdhLWFiZTItZTAwODY2ZmQzMDQwXkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+        "rating": 8.0,
+        "votes": 61737
+       }
+      }
+     ]
+    },
+    {
+     "id": "2027-01-27-2100-drustvo-mrtvih-pesnika",
+     "times": [
+      "21:00"
+     ],
+     "end": null,
+     "section": null,
+     "hall": "Узун Миркова 1",
+     "label": null,
+     "notes": [],
+     "credits": [],
+     "films": [
+      {
+       "title": "ДРУШТВО МРТВИХ ПЕСНИКА",
+       "original_title": "Dead Poets Society",
+       "countries": [
+        "САД"
+       ],
+       "year": 1989,
+       "kind": null,
+       "cast": "Робин Вилијамс (Robin Williams), Итан Хок (Ethan Hawke)",
+       "director": "Питер Вир (Peter Weir)",
+       "credits": [],
+       "extra": [],
+       "imdb": {
+        "id": "tt0097165",
+        "title": "Dead Poets Society",
+        "year": 1989,
+        "poster": "https://m.media-amazon.com/images/M/MV5BMDYwNGVlY2ItMWYxMS00YjZiLWE5MTAtYWM5NWQ2ZWJjY2Q3XkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+        "rating": 8.1,
+        "votes": 681466
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2027-01-28",
+   "notes": [
+    "Резервисан термин"
+   ],
+   "slots": []
+  },
+  {
+   "date": "2027-01-29",
+   "notes": [],
+   "slots": [
+    {
+     "id": "2027-01-29-1700-dama-iz-sangaja",
+     "times": [
+      "17:00"
+     ],
+     "end": null,
+     "section": "80 ГОДИНА ОД ПРЕМИЈЕРЕ",
+     "hall": "Узун Миркова 1",
+     "label": null,
+     "notes": [],
+     "credits": [],
+     "films": [
+      {
+       "title": "ДАМА ИЗ ШАНГАЈА",
+       "original_title": "The Lady from Shanghai",
+       "countries": [
+        "САД"
+       ],
+       "year": 1947,
+       "kind": null,
+       "cast": "Рита Хејворт (Rita Haywarth), Орсон Велс (Orson Welles)",
+       "director": "Орсон Велс (Orson Welles)",
+       "credits": [],
+       "extra": [],
+       "imdb": {
+        "id": "tt0040525",
+        "title": "The Lady from Shanghai",
+        "year": 1947,
+        "poster": "https://m.media-amazon.com/images/M/MV5BYzg0MjA0OTAtYzA5YS00ZWNhLThiODQtMThhMjY2ZTVlMjhiXkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+        "rating": 7.5,
+        "votes": 37385
+       }
+      }
+     ]
+    },
+    {
+     "id": "2027-01-29-1900-staro-sajmiste",
+     "times": [
+      "19:00"
+     ],
+     "end": null,
+     "section": "80 ГОДИНА ОД ПРЕМИЈЕРЕ",
+     "hall": "Узун Миркова 1",
+     "label": null,
+     "notes": [],
+     "credits": [],
+     "films": [
+      {
+       "title": "СТАРО САЈМИШТЕ",
+       "original_title": null,
+       "countries": [
+        "СРБ"
+       ],
+       "year": 2026,
+       "kind": "документарни филм",
+       "cast": null,
+       "director": "Никола Ђуровић, Александра Митић",
+       "credits": [],
+       "extra": [],
+       "imdb": {
+        "id": "tt51011251",
+        "title": "Staro Sajmiste",
+        "year": 2026,
+        "poster": "https://m.media-amazon.com/images/M/MV5BYmIzNTUzMzItY2JhZi00ZTIyLTg2ZGQtYzE1MDE3NzlkMjExXkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+        "rating": null,
+        "votes": null
+       }
+      }
+     ]
+    },
+    {
+     "id": "2027-01-29-2100-kaligula",
+     "times": [
+      "21:00"
+     ],
+     "end": null,
+     "section": "Сећање на: ТИНТО БРАС",
+     "hall": "Узун Миркова 1",
+     "label": null,
+     "notes": [],
+     "credits": [],
+     "films": [
+      {
+       "title": "КАЛИГУЛА",
+       "original_title": "Caligola",
+       "countries": [
+        "ИТА",
+        "САД"
+       ],
+       "year": 1979,
+       "kind": null,
+       "cast": "Малком Макдауел (Malcolm McDowell), Хелен Мирен (Helen Mirren)",
+       "director": "Тинто Брас (Tinto Brass)",
+       "credits": [],
+       "extra": [],
+       "imdb": {
+        "id": "tt0080491",
+        "title": "Caligula",
+        "year": 1979,
+        "poster": "https://m.media-amazon.com/images/M/MV5BYjllZjhiZWUtMTM1OC00YWJkLWJkOWUtMWZlNzBhNjM2M2QxXkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+        "rating": 5.4,
+        "votes": 42688
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2027-01-30",
+   "notes": [],
+   "slots": [
+    {
+     "id": "2027-01-30-1700-svedok-optuzbe",
+     "times": [
+      "17:00"
+     ],
+     "end": null,
+     "section": "70 ГОДИНА ОД ПРЕМИЈЕРЕ",
+     "hall": "Узун Миркова 1",
+     "label": null,
+     "notes": [],
+     "credits": [],
+     "films": [
+      {
+       "title": "СВЕДОК ОПТУЖБЕ",
+       "original_title": "Witness for the Prosecution",
+       "countries": [
+        "САД"
+       ],
+       "year": 1957,
+       "kind": null,
+       "cast": "Тајрон Пауер (Tyrone Power), Марлен Дитрих (Marlene Dietrich)",
+       "director": "Били Вајлдер (Billy Wilder)",
+       "credits": [],
+       "extra": [],
+       "imdb": {
+        "id": "tt0051201",
+        "title": "Witness for the Prosecution",
+        "year": 1957,
+        "poster": "https://m.media-amazon.com/images/M/MV5BNjRhNTQzMzQtMWViMi00ODQ1LTg0MTEtYWE4ZWZlYjM4YjJhXkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+        "rating": 8.4,
+        "votes": 166828
+       }
+      }
+     ]
+    },
+    {
+     "id": "2027-01-30-1900-krvavi-presto",
+     "times": [
+      "19:00"
+     ],
+     "end": null,
+     "section": "70 ГОДИНА ОД ПРЕМИЈЕРЕ",
+     "hall": "Узун Миркова 1",
+     "label": null,
+     "notes": [],
+     "credits": [],
+     "films": [
+      {
+       "title": "КРВАВИ ПРЕСТО",
+       "original_title": "Kumonosu-jô",
+       "countries": [
+        "ЈАП"
+       ],
+       "year": 1957,
+       "kind": null,
+       "cast": "Тоширо Мифуне (Toshirô Mifune), Исузу Јамада (Isuzu Yamada)",
+       "director": "Акира Куросава (Akira Kurosawa)",
+       "credits": [],
+       "extra": [],
+       "imdb": {
+        "id": "tt0050613",
+        "title": "Throne of Blood",
+        "year": 1957,
+        "poster": "https://m.media-amazon.com/images/M/MV5BYTdlYjFlZTAtMTA5Yy00Y2UzLWI0ZjEtYWI2Njk0NTI4OGZlXkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+        "rating": 8.0,
+        "votes": 61531
+       }
+      }
+     ]
+    },
+    {
+     "id": "2027-01-30-2100-nedostaje-mi-sonja-heni",
+     "times": [
+      "21:00"
+     ],
+     "end": null,
+     "section": "Сећање на: ТИНТО БРАС",
+     "hall": "Узун Миркова 1",
+     "label": null,
+     "notes": [
+      "Ђорђевић, Душан Макавејев, Бак Хенри (Buck Henry), Пол Мориси (Paul Morrissey), Фредерик Вајзман (Frederick",
+      "Wiseman)"
+     ],
+     "credits": [],
+     "films": [
+      {
+       "title": "НЕДОСТАЈЕ МИ СОЊА ХЕНИ",
+       "original_title": "I Miss Sonia Henie (кратки играни филм)",
+       "countries": [
+        "ЈУГ"
+       ],
+       "year": 1971,
+       "kind": null,
+       "cast": "Соња Хени (Sonja Henie), Брук Хејвард (Brooke Hayward)",
+       "director": "Милош Форман (Milos Forman), Карпо Аћимовић Година, Тинто Брас (Tinto Brass), Младомир Пуриша",
+       "credits": [],
+       "extra": [],
+       "imdb": {
+        "id": "tt0067230",
+        "title": "I Miss Sonia Henie",
+        "year": 1972,
+        "poster": "https://m.media-amazon.com/images/M/MV5BNjM3MzIxODEtNjZmMS00OWVkLWEwNjYtMjAyMGQ4YWNmNjlkXkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+        "rating": 5.4,
+        "votes": 498
+       }
+      },
+      {
+       "title": "КЉУЧ",
+       "original_title": "La chiave",
+       "countries": [
+        "ИТА"
+       ],
+       "year": 1983,
+       "kind": null,
+       "cast": "Френк Финли (Frank Finlay), Стефанија Сандрели (Stefania Sandrelli)",
+       "director": "Тинто Брас (Tinto Brass)",
+       "credits": [],
+       "extra": [],
+       "imdb": {
+        "id": "tt0085328",
+        "title": "The Key",
+        "year": 1983,
+        "poster": "https://m.media-amazon.com/images/M/MV5BZWVhYjk2ZDQtYWFiNS00ZWI1LTkxNTYtYzVhMjVmNWY4ZWNmXkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+        "rating": 5.4,
+        "votes": 3858
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2027-01-31",
+   "notes": [],
+   "slots": [
+    {
+     "id": "2027-01-31-1500-konjic-grbonjic",
+     "times": [
+      "15:00"
+     ],
+     "end": null,
+     "section": "БЕБИ-БИОСКОП",
+     "hall": "Узун Миркова 1",
+     "label": null,
+     "notes": [],
+     "credits": [],
+     "films": [
+      {
+       "title": "КОЊИЋ ГРБОЊИЋ",
+       "original_title": "Конек-горбунок",
+       "countries": [
+        "СССР"
+       ],
+       "year": 1975,
+       "kind": "анимирани филм",
+       "cast": null,
+       "director": "Иван Иванов Вано, Борис Бутаков",
+       "credits": [],
+       "extra": [],
+       "imdb": null
+      }
+     ]
+    },
+    {
+     "id": "2027-01-31-1700-dvanaest-gnevnih-ljudi",
+     "times": [
+      "17:00"
+     ],
+     "end": null,
+     "section": "70 ГОДИНА ОД ПРЕМИЈЕРЕ",
+     "hall": "Узун Миркова 1",
+     "label": null,
+     "notes": [],
+     "credits": [],
+     "films": [
+      {
+       "title": "ДВАНАЕСТ ГНЕВНИХ ЉУДИ",
+       "original_title": "12 Angry Men",
+       "countries": [
+        "САД"
+       ],
+       "year": 1957,
+       "kind": null,
+       "cast": "Хенри Фонда (Henry Fonda), Ли Џ. Коб (Lee J. Cobb)",
+       "director": "Сидни Лумет (Sidney Lumet)",
+       "credits": [],
+       "extra": [],
+       "imdb": {
+        "id": "tt0050083",
+        "title": "12 Angry Men",
+        "year": 1957,
+        "poster": "https://m.media-amazon.com/images/M/MV5BYjE4NzdmOTYtYjc5Yi00YzBiLWEzNDEtNTgxZGQ2MWVkN2NiXkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+        "rating": 9.0,
+        "votes": 1018577
+       }
+      }
+     ]
+    },
+    {
+     "id": "2027-01-31-1900-kabirijine-noci",
+     "times": [
+      "19:00"
+     ],
+     "end": null,
+     "section": "70 ГОДИНА ОД ПРЕМИЈЕРЕ",
+     "hall": "Узун Миркова 1",
+     "label": null,
+     "notes": [],
+     "credits": [],
+     "films": [
+      {
+       "title": "КАБИРИЈИНЕ НОЋИ",
+       "original_title": "Le notti di Cabiria",
+       "countries": [
+        "ИТА",
+        "ФРА"
+       ],
+       "year": 1957,
+       "kind": null,
+       "cast": "Ђулијета Мазина (Giulietta Masina), Франсоа Перије (François Périer)",
+       "director": "Федерико Фелини (Federico Fellini)",
+       "credits": [],
+       "extra": [],
+       "imdb": {
+        "id": "tt0050783",
+        "title": "Nights of Cabiria",
+        "year": 1957,
+        "poster": "https://m.media-amazon.com/images/M/MV5BYmM0NDA3MzUtYzA1OC00ZDc0LWFlNWUtYjJmOTIxYjkyNGY4XkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+        "rating": 8.1,
+        "votes": 58155
+       }
+      }
+     ]
+    },
+    {
+     "id": "2027-01-31-2100-nedostaje-mi-sonja-heni",
+     "times": [
+      "21:00"
+     ],
+     "end": null,
+     "section": "Сећање на: ТИНТО БРАС",
+     "hall": "Узун Миркова 1",
+     "label": null,
+     "notes": [
+      "Ђорђевић, Душан Макавејев, Бак Хенри (Buck Henry), Пол Мориси (Paul Morrissey), Фредерик Вајзман (Frederick",
+      "Wiseman)"
+     ],
+     "credits": [],
+     "films": [
+      {
+       "title": "НЕДОСТАЈЕ МИ СОЊА ХЕНИ",
+       "original_title": "I Miss Sonia Henie (кратки играни филм)",
+       "countries": [
+        "ЈУГ"
+       ],
+       "year": 1971,
+       "kind": null,
+       "cast": "Соња Хени (Sonja Henie), Брук Хејвард (Brooke Hayward)",
+       "director": "Милош Форман (Milos Forman), Карпо Аћимовић Година, Тинто Брас (Tinto Brass), Младомир Пуриша",
+       "credits": [],
+       "extra": [],
+       "imdb": {
+        "id": "tt0067230",
+        "title": "I Miss Sonia Henie",
+        "year": 1972,
+        "poster": "https://m.media-amazon.com/images/M/MV5BNjM3MzIxODEtNjZmMS00OWVkLWEwNjYtMjAyMGQ4YWNmNjlkXkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+        "rating": 5.4,
+        "votes": 498
+       }
+      },
+      {
+       "title": "МИРАНДА",
+       "original_title": "Miranda",
+       "countries": [
+        "ИТА"
+       ],
+       "year": 1985,
+       "kind": null,
+       "cast": "Серена Гранди (Serena Grandi), Франко Интерленги (Franco Interlenghi)",
+       "director": "Тинто Брас (Tinto Brass)",
+       "credits": [],
+       "extra": [],
+       "imdb": {
+        "id": "tt0089598",
+        "title": "Miranda",
+        "year": 1985,
+        "poster": "https://m.media-amazon.com/images/M/MV5BNDBiYjliYmEtMDM1My00NGE1LWFhMDYtYWY3YTljNWY5OWFiXkEyXkFqcGc@._V1_QL75_UX300_.jpg",
+        "rating": 4.9,
+        "votes": 2961
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "first_date": "2027-01-01",
+ "last_date": "2027-01-31",
+ "id": "2027-01",
+ "source_pdf": "https://www.kinoteka.org.rs/wp-content/uploads/2026/12/KINOTEKA_JANUAR_2027_PROGRAM.pdf",
+ "source_page": "https://www.kinoteka.org.rs/repertoar-programi/",
+ "pdf_sha256": "272b903b777c8d94ea796b8142639ac0c2596374ae896951df4d1e8dfb1324f0",
+ "parsed_at": "2026-12-30T19:34:58+00:00"
+}

@@ -53,6 +53,15 @@
    "file": "programs/2026-12.json",
    "source_pdf": "https://www.kinoteka.org.rs/wp-content/uploads/2026/12/KINOTEKA_DECEMBAR_2026_PROGRAM.pdf",
    "parsed_at": "2026-12-17T17:55:56+00:00"
+  },
+  {
+   "id": "2027-01",
+   "title": "ЈУГОСЛОВЕНСКА КИНОТЕКА – ЈАНУАР 2027.",
+   "first_date": "2027-01-01",
+   "last_date": "2027-01-31",
+   "file": "programs/2027-01.json",
+   "source_pdf": "https://www.kinoteka.org.rs/wp-content/uploads/2026/12/KINOTEKA_JANUAR_2027_PROGRAM.pdf",
+   "parsed_at": "2026-12-30T19:34:58+00:00"
   }
  ]
 }
